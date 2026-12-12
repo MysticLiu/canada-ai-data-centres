@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1621">
+<title>Canada AI Data Centres · Infrastructure Atlas</title>
+<meta name="description" content="Explore Canadian AI data centre sites and phases, electrical capacity, owners, compute providers and annual economics. Research snapshot of December 11, 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 42" width="39" height="41" fill="none" aria-hidden="true"><path d="M2 27 20 37 38 27V32L20 42 2 32Z" fill="#219e99"/><path d="M2 18 20 28 38 18V23L20 33 2 23Z" fill="#3bdbc3"/><path d="M2 10 20 0 38 10 20 20Z" fill="#85ffe0"/><path d="M2 10 20 20V25L2 15Z" fill="#25bbad"/><path d="M20 20 38 10V15L20 25Z" fill="#50e7c9"/></svg>
+<div><h1>Canada AI Data Centres</h1><div class="dateline">Infrastructure atlas <i></i> 11 Dec 2026</div></div></div>
+<div class="switch" id="views"><button id="mapMode" aria-pressed="true"><span data-i="map"></span>Map</button><button id="tableMode" aria-pressed="false"><span data-i="table"></span>Table</button></div>
+<div class="actions"><button id="method" class="subtle" aria-label="Methodology and model assumptions"><span data-i="book"></span><span>Methodology</span></button><button id="export" class="primary" aria-label="Export filtered data as CSV"><span data-i="download"></span><span>Export CSV</span></button></div>
+</header>
+<nav aria-label="Filter records">
+<div id="stageFilters"></div>
+<div class="selectors">
+<select id="province" aria-label="Province or territory"><option value="">All regions</option></select>
+<select id="kind" aria-label="Type of infrastructure"><option value="">AI + research</option><option value="all">All types</option><option value="core">Commercial AI</option><option value="facilities">Mapped facilities</option><option value="AI">Dedicated AI</option><option value="Mixed">Mixed use</option><option value="Research">Research</option><option value="Ready">Watchlist</option><option value="deals">Site financials</option></select>
+<button class="bare" id="reset" title="Clear all filters"><span data-i="reset"></span>Reset</button>
+</div>
+</nav>
+<main id="layout">
+<section id="maparea">
+<canvas id="map" tabindex="0" aria-label="3D map of Canadian AI infrastructure. Select a marker or use the site directory. Drag to pan, use plus or minus to zoom, and keys A and D to rotate."></canvas>
+<div class="vignette"></div>
+<div id="legend">
+<div class="overline" id="legendTitle">Reported capacity</div>
+<div class="scale"><i style="height:10px"></i>10 MW<i style="height:21px"></i>100 MW<i style="height:35px"></i>1 GW<i class="hollow"></i>Unknown</div>
+<p>Largest rating per stage · Counts show records</p></div>
+<div id="maptools">
+<button id="home" aria-label="Fit Canada" title="Fit Canada"><span data-i="expand"></span></button>
+<div><button id="zin" aria-label="Zoom in" title="Zoom in"><span data-i="plus"></span></button><button id="zout" aria-label="Zoom out" title="Zoom out"><span data-i="minus"></span></button></div>
+</div>
+<div class="mapbottom">
+<div class="switch" id="dim"><button aria-pressed="true" id="three">3D</button><button aria-pressed="false" id="two">2D</button></div>
+<div class="orbit"><button id="leftturn" title="Rotate left" aria-label="Rotate left"><span data-i="left"></span></button>
+<button id="compass" title="North up" aria-label="North up"><svg width="21" height="29" viewBox="0 0 24 34"><text x="12" y="10" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">N</text><path d="M12 13 4 31 12 27Z" fill="#82ffe1"/><path d="M12 13 20 31 12 27Z" fill="#518882"/></svg></button>
+<button id="rightturn" title="Rotate right" aria-label="Rotate right"><span data-i="right"></span></button>
+<label id="pitchLabel">Tilt <input id="pitch" type="range" min="10" max="68" step="1" value="37" aria-label="Tilt angle"></label></div>
+</div>
+<div id="hint">Drag to move · Scroll to zoom · Select a group to explore</div>
+<div id="tip" hidden></div>
+</section>
+<aside id="sidebar">
+<div id="directory">
+<div id="find"><div class="searchbox"><span data-i="search"></span><input type="search" id="search" aria-label="Search sites, cities, companies" placeholder="Search sites, cities, companies"></div></div>
+<div id="listheader"><h2>Directory <span id="count"></span></h2><select id="sort" aria-label="Sort directory"><option value="feature">Featured</option><option value="mw">Capacity</option><option value="stage">Stage</option><option value="name">Name</option><option value="prov">Province</option></select></div>
+<div id="limits" hidden></div><div id="subset" hidden></div>
+<div id="list"></div>
+</div>
+<article id="detail" hidden></article>
+</aside>
+<section id="grid" hidden>
+<div class="gridbar"><div id="tableSearch"></div><span id="gridCount"></span><button class="bare" id="editAssumptions"><span data-i="sliders"></span>Model assumptions</button></div>
+<div id="tablewrap"><table><thead></thead><tbody></tbody></table></div>
+</section>
+</main>
+<dialog id="methodDialog"><div class="dialogtitle"><h2>Coverage & methodology</h2><button aria-label="Close methodology" class="close"><span data-i="x"></span></button></div>
+<div class="dialogbody">
+<h3>What the map covers</h3>
+<p id="coverage"></p><button class="bare" id="fullExport"><span data-i="download"></span>Download all 152 records · Original assumptions</button><p>Entries include identified campuses, phases, hosted deployments and research systems. A cloud region can span multiple buildings, and several systems can share one. Locations include supplied street addresses, municipalities and approximate regions. Entries without a mappable locality appear only in the directory and table.</p>
+<p>Search covers names, cities, provinces, owners, providers and notes. Choose <b>Commercial AI</b> to exclude research and facilities marketed only as AI-ready. Choose <b>Site financials</b> to see entries with site-specific dollar figures or targets. Each record links to its evidence.</p>
+<div id="stageDefs"></div>
+<h3>How to read capacity</h3>
+<p><b>IT</b> measures computing hardware load. <b>Facility</b> includes overhead such as cooling. <b>Power</b> can mean utility service, reserved electricity or a generator rating. <b>System</b> covers an individual machine. <b>Unspecified</b> means a rating was published without a clear measurement basis. Unknowns are never counted as zero. Where only a GPU count is known, a few profiles give hardware design power as a separate reference. This does not establish site capacity.</p>
+<p>3D columns use a compressed, non-linear scale. Each shows the largest disclosed rating in a nearby group for one stage. Rings mark missing ratings. The 2D view uses dots. Click a group for every constituent record. Groups are named for a nearby location and can span multiple municipalities. A rating can be a future ceiling or cover mixed workloads. Read the site notes before comparing figures. Combining phases, regions, power plants and IT loads would overstate capacity.</p>
+<h3 id="assumptions">Annual economics</h3>
+<p>All headline amounts are in Canadian dollars. The conversions use C$1.4371 per US$1 from the <a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&amp;startRange=2026-12-11&amp;endRange=2026-12-11" target="_blank" rel="noopener">Bank of Canada</a> on December 11, 2026. Source notes preserve original currencies. A full contract year can differ from cash receipts or recognized revenue. A target requires delivery and customers.</p>
+<p><b>Rent</b> pays the property owner. <b>Colocation</b> pays the facility operator for space, cooling, power infrastructure and sometimes electricity. It can materially exceed property rent. <b>Compute revenue</b> pays for access to servers or accelerators. These cash flows can overlap. Do not sum them.</p>
+<h3>Adjust the scenario</h3>
+<p>For sites with a usable load, test hypothetical annual revenue at steady state. The model leaves published amounts unchanged. The default assumes full take-up of the eligible IT block. Change the share to reflect utilization, leasing or an assumed AI allocation.</p>
+<form id="inputs"></form>
+<button id="defaults" class="bare"><span data-i="reset"></span>Restore defaults</button>
+<p>Facility MW divided by power usage effectiveness (PUE) gives IT MW. Published IT load takes precedence. The model excludes power-only projects without an identifiable facility load, research systems, unlocated cloud capacity, and sites with insufficient data. Mixed sites use the whole eligible block as an upper scenario unless a smaller AI block is identified.</p>
+<p>Annual shell rent or colocation equals IT MW × share × 1,000 × monthly rate × 12. Annual GPU cloud sales equal IT MW × share × annual sales per IT MW. For selected projects with a published data-centre rating but no clear IT basis, the profile explicitly treats the rating as gross for the illustration. The two property cases represent alternative service levels. Owner-occupied sites have no third-party building lease assumed. A cloud-equivalent case does not estimate a model developer’s software sales.</p>
+<p>Defaults use <a href="https://www.sec.gov/Archives/edgar/data/2011053/000149315226049190/ex99-1.htm" target="_blank" rel="noopener">PowerBank’s Ontario shell illustration</a> of C$2M on 1.77 MW IT, and <a href="https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15" target="_blank" rel="noopener">HIVE’s November 2026 presentation</a> at US$150/kW/month for colocation and approximately US$15M per IT MW for GPU cloud. PUE of 1.25 is an illustrative assumption. Hardware, power pass-throughs, contract tenor and utilization vary. The outputs are gross revenue scenarios before costs, with no probability weighting.</p>
+<h3>Map credits</h3><p>Provincial outlines, lakes and shaded relief from <a href="https://www.naturalearthdata.com/downloads/" target="_blank" rel="noopener">Natural Earth</a> at 1:50 million, reprojected with a Lambert conformal conic projection. Locations are indicative, with no parcel-level precision.</p></div></dialog>
+<script src="data.js?v=verified1"></script><script src="map.js"></script><script src="app.js?v=verified1"></script>
+</body></html>
