@@ -1,0 +1,57 @@
+{
+  "watcher": "iaac-registry",
+  "source_url": "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA",
+  "fetched_at": "2026-12-14T04:13:21.927Z",
+  "total_scanned": 54,
+  "matched_count": 4,
+  "records": {
+    "IAAC-90036": {
+      "key": "IAAC-90036",
+      "iaac_id": "90036",
+      "atlas_site_id": "ab9",
+      "name": "Mihta Askiy Data Center Project",
+      "title": "Mihta Askiy Data Center Project",
+      "document_count": 5,
+      "latest_doc_id": 165286,
+      "latest_date": "2026-04-17",
+      "milestone_hash": "177e387bfc6b7610",
+      "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90036?culture=en-CA"
+    },
+    "IAAC-90762": {
+      "key": "IAAC-90762",
+      "iaac_id": "90762",
+      "atlas_site_id": "other7",
+      "name": "Spruce Lake AI Data Centre Project",
+      "title": "Spruce Lake AI Data Centre Project",
+      "document_count": 1,
+      "latest_doc_id": 168536,
+      "latest_date": "2026-12-07",
+      "milestone_hash": "7fb03e26360fa4bd",
+      "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA"
+    },
+    "IAAC-90873": {
+      "key": "IAAC-90873",
+      "iaac_id": "90873",
+      "atlas_site_id": "ab3",
+      "name": "Sturgeon Data Centre Project",
+      "title": "Sturgeon Data Centre Project",
+      "document_count": 2,
+      "latest_doc_id": 168347,
+      "latest_date": "2026-11-10",
+      "milestone_hash": "be1b357afde212cb",
+      "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90873?culture=en-CA"
+    },
+    "IAAC-90892": {
+      "key": "IAAC-90892",
+      "iaac_id": "90892",
+      "atlas_site_id": "ab8",
+      "name": "Wonder Valley Data Centre Project",
+      "title": "Wonder Valley Data Centre Project",
+      "document_count": 1,
+      "latest_doc_id": 168397,
+      "latest_date": "2026-11-17",
+      "milestone_hash": "d89a6788631c2d86",
+      "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892?culture=en-CA"
+    }
+  }
+}

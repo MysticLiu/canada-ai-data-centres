@@ -1,0 +1,512 @@
+#!/usr/bin/env node
+/**
+ * Weekly LLM-Assisted Triage Pipeline for Unstructured Canadian AI Data Centre Filings
+ *
+ * 1. Discovers recent unstructured disclosures from:
+ *    - SEC EDGAR Full-Text Search API (8-K, 6-K, 10-Q, 10-K mentioning Canadian data centres)
+ *    - Public RSS feeds covering Canadian municipal council portals (CivicWeb, eScribe, AUC, Régie) & newswires
+ * 2. Deduplicates against data/watchers/triage-seen.json.
+ * 3. Uses a zero-cost/BYOK LLM (GEMINI_API_KEY, OPENAI_API_KEY, or free GitHub Models via GITHUB_TOKEN)
+ *    to extract candidate updates into a strict JSON diff requiring a VERBATIM QUOTE + PRIMARY URL.
+ * 4. Verifies every verbatim quote against the actual fetched source text (anti-hallucination gate),
+ *    applies verified patches to data/sites/*.json + data/changelog.json, runs scripts/validate.js + scripts/build.js,
+ *    and opens a Draft Pull Request (`needs-review`, `automated-triage`) for 60-second human approval.
+ *
+ * Flags:
+ *   --dry-run    Run discovery and print candidates without calling LLM or writing files
+ *   --apply      Apply verified LLM patches locally & run validate/build
+ *   --open-pr    Create branch `triage/weekly-YYYY-MM-DD`, push, and open a Draft PR (requires GITHUB_TOKEN)
+ *   --days=14    Lookback window in days for SEC EDGAR search (default: 14)
+ */
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const { USER_AGENT, SEC_USER_AGENT, decodeXmlEntities, classifySource } = require('../lib/zip-xlsx');
+const { loadSnapshot, saveSnapshot, loadAtlasSites } = require('../lib/diff');
+const { openDraftPr } = require('../lib/github');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const SEEN_PATH = path.join(ROOT, 'data', 'watchers', 'triage-seen.json');
+
+const ALLOWED_STAGES = new Set(['Online', 'Construction', 'Planning & permits', 'Proposed']);
+const ALLOWED_BASES = new Set(['IT', 'Facility', 'Power', 'System', 'Unspecified', 'Unknown']);
+
+const RSS_FEEDS = [
+  {
+    name: 'Canadian Municipal & Regulatory Portals',
+    url: 'https://news.google.com/rss/search?q=(site:civicweb.net+OR+site:escribemeetings.com+OR+site:auc.ab.ca+OR+site:regie-energie.qc.ca+OR+site:oakville.ca+OR+site:vaughan.ca+OR+site:toronto.ca)+("data+centre"+OR+"data+center"+OR+"centre+de+données")&hl=en-CA&gl=CA&ceid=CA:en'
+  },
+  {
+    name: 'Canadian AI Data Centre Wires & Filings',
+    url: 'https://news.google.com/rss/search?q=("AI+data+centre"+OR+"AI+data+center"+OR+"sovereign+AI"+OR+"hyperscale+data+centre")+(Alberta+OR+Ontario+OR+Quebec+OR+"British+Columbia"+OR+Saskatchewan+OR+"Nova+Scotia")+when:14d&hl=en-CA&gl=CA&ceid=CA:en'
+  }
+];
+
+function normalizeForQuoteMatch(s) {
+  return String(s || '')
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u201C\u201D]/g, '"')
+    .replace(/[\u2013\u2014]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+function htmlToPlainText(html) {
+  return decodeXmlEntities(
+    String(html || '')
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+  ).replace(/\s+/g, ' ').trim();
+}
+
+// ---------------------------------------------------------------------------
+// 1. Discovery: SEC EDGAR EFTS + Public RSS Feeds
+// ---------------------------------------------------------------------------
+async function discoverSecFilings(days = 14) {
+  const end = new Date().toISOString().slice(0, 10);
+  const start = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
+  const q = encodeURIComponent('("data center" OR "data centre" OR "AI compute" OR "GPU") ("Alberta" OR "Ontario" OR "Quebec" OR "British Columbia" OR "Nova Scotia" OR "Saskatchewan")');
+  const url = `https://efts.sec.gov/LATEST/search-index?q=${q}&dateRange=custom&startdt=${start}&enddt=${end}&forms=8-K,6-K,10-Q,10-K`;
+
+  const res = await fetch(url, {
+    headers: { 'User-Agent': SEC_USER_AGENT, 'Accept': 'application/json' },
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!res.ok) throw new Error(`SEC EDGAR EFTS returned HTTP ${res.status}`);
+  const data = await res.json();
+  const hits = data?.hits?.hits || [];
+  const items = [];
+
+  for (const h of hits.slice(0, 12)) {
+    const src = h._source || {};
+    const cik = String((src.ciks || [])[0] || '').replace(/^0+/, '');
+    const adsh = String(src.adsh || '').replace(/-/g, '');
+    const docFile = String(h._id || '').split(':')[1] || '';
+    if (!cik || !adsh || !docFile) continue;
+    const docUrl = `https://www.sec.gov/Archives/edgar/data/${cik}/${adsh}/${docFile}`;
+    items.push({
+      id: `sec:${h._id}`,
+      channel: 'SEC EDGAR',
+      title: `${(src.display_names || [])[0] || 'SEC Issuer'} · ${src.form || 'Filing'} (${src.file_date || ''})`,
+      url: docUrl,
+      date: src.file_date || end,
+      fetchHeaders: { 'User-Agent': SEC_USER_AGENT }
+    });
+  }
+  return items;
+}
+
+async function discoverRssItems() {
+  const items = [];
+  for (const feed of RSS_FEEDS) {
+    try {
+      const res = await fetch(feed.url, {
+        headers: { 'User-Agent': USER_AGENT },
+        signal: AbortSignal.timeout(15000)
+      });
+      if (!res.ok) continue;
+      const xml = await res.text();
+      for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)) {
+        const block = m[1];
+        const title = decodeXmlEntities((block.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, '').trim();
+        const link = decodeXmlEntities((block.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '').trim();
+        const pubDate = ((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '').trim();
+        const desc = htmlToPlainText((block.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
+        if (!title || !link || !link.startsWith('http')) continue;
+        items.push({
+          id: `rss:${link}`,
+          channel: feed.name,
+          title,
+          url: link,
+          date: pubDate ? new Date(pubDate).toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10),
+          snippet: desc,
+          fetchHeaders: { 'User-Agent': USER_AGENT }
+        });
+      }
+    } catch {
+      // Continue across feeds
+    }
+  }
+  return items.slice(0, 16);
+}
+
+async function fetchCandidateText(item) {
+  try {
+    const res = await fetch(item.url, {
+      headers: item.fetchHeaders || { 'User-Agent': USER_AGENT },
+      redirect: 'follow',
+      signal: AbortSignal.timeout(15000)
+    });
+    if (!res.ok) return item.snippet || '';
+    const ct = (res.headers.get('content-type') || '').toLowerCase();
+    if (!ct.includes('text') && !ct.includes('json') && !ct.includes('xml')) return item.snippet || '';
+    const raw = await res.text();
+    const plain = htmlToPlainText(raw);
+    return plain.slice(0, 12000);
+  } catch {
+    return item.snippet || '';
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 2. Provider-Agnostic LLM Extraction (Gemini / OpenAI / Free GitHub Models)
+// ---------------------------------------------------------------------------
+function selectLlmProvider() {
+  if (process.env.GEMINI_API_KEY) return { provider: 'gemini', key: process.env.GEMINI_API_KEY };
+  if (process.env.OPENAI_API_KEY) return { provider: 'openai', key: process.env.OPENAI_API_KEY };
+  if (process.env.GITHUB_TOKEN) return { provider: 'github-models', key: process.env.GITHUB_TOKEN };
+  return null;
+}
+
+async function callLlmExtractor(llm, promptPayload) {
+  const systemPrompt = [
+    'You are an institutional Canadian infrastructure analyst maintaining the Canada AI Data Centre Living Registry.',
+    'Given a compact index of existing atlas sites and a batch of newly fetched primary filings/articles, extract ONLY concrete, verifiable updates to existing Canadian AI data centre records.',
+    'STRICT RULES:',
+    '1. Every update MUST include an exact `verbatim_quote` copied character-for-character (minimum 30 characters) from the provided document text.',
+    '2. Every update MUST cite the exact `primary_url` provided in the input batch. Never invent URLs.',
+    '3. Only update fields that are explicitly supported by the verbatim quote: `stage` (Online|Construction|Planning & permits|Proposed), `mw` (number), `basis` (IT|Facility|Power|System|Unspecified|Unknown), `cod_year` (integer), `target_cod_initial` (e.g. 2027-Q4), `cod_label`, and `notes_append` (1 crisp factual sentence).',
+    '4. If a document is irrelevant, promotional fluff with no concrete milestone/capacity/date change, or does not match an existing site with certainty, return an empty `updates` array.',
+    'Return strictly valid JSON: {"updates":[{"site_id":"...","primary_url":"...","source_title":"...","verbatim_quote":"...","summary":"...","fields":{},"regulatory_id":null}]}'
+  ].join('\n');
+
+  const userContent = JSON.stringify(promptPayload);
+
+  if (llm.provider === 'gemini') {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(llm.key)}`;
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        contents: [{ role: 'user', parts: [{ text: userContent }] }],
+        generationConfig: { temperature: 0, responseMimeType: 'application/json' }
+      }),
+      signal: AbortSignal.timeout(45000)
+    });
+    if (!res.ok) throw new Error(`Gemini API failed [${res.status}]: ${(await res.text()).slice(0, 250)}`);
+    const json = await res.json();
+    const text = json?.candidates?.[0]?.content?.parts?.[0]?.text || '{"updates":[]}';
+    return JSON.parse(text);
+  }
+
+  const endpoint = llm.provider === 'openai'
+    ? 'https://api.openai.com/v1/chat/completions'
+    : 'https://models.inference.ai.azure.com/chat/completions';
+  const model = llm.provider === 'openai' ? 'gpt-4o-mini' : 'gpt-4o-mini';
+
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${llm.key}`,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      model,
+      temperature: 0,
+      response_format: { type: 'json_object' },
+      messages: [
+        { role: 'system', content: systemPrompt },
+        { role: 'user', content: userContent }
+      ]
+    }),
+    signal: AbortSignal.timeout(45000)
+  });
+  if (!res.ok) throw new Error(`${llm.provider} API failed [${res.status}]: ${(await res.text()).slice(0, 250)}`);
+  const json = await res.json();
+  const text = json?.choices?.[0]?.message?.content || '{"updates":[]}';
+  return JSON.parse(text);
+}
+
+// ---------------------------------------------------------------------------
+// 3. Anti-Hallucination Gate & Non-Destructive Patch Application
+// ---------------------------------------------------------------------------
+function verifyAndApplyUpdates(updates, candidatesByUrl, atlasMap) {
+  const verified = [];
+  const rejected = [];
+  const today = new Date().toISOString().slice(0, 10);
+  const ym = today.slice(0, 7);
+
+  for (const u of updates || []) {
+    const cand = candidatesByUrl.get(u.primary_url);
+    if (!cand) {
+      rejected.push({ reason: 'primary_url not in fetched candidate batch', update: u });
+      continue;
+    }
+    const site = atlasMap.get(u.site_id);
+    if (!site) {
+      rejected.push({ reason: `unknown site_id "${u.site_id}"`, update: u });
+      continue;
+    }
+    const quoteNorm = normalizeForQuoteMatch(u.verbatim_quote);
+    const bodyNorm = normalizeForQuoteMatch(cand.text);
+    if (quoteNorm.length < 25 || !bodyNorm.includes(quoteNorm)) {
+      rejected.push({ reason: 'verbatim_quote failed exact substring check against fetched primary document', update: u });
+      continue;
+    }
+
+    const fields = u.fields || {};
+    const appliedDiffs = [];
+
+    if (fields.stage && ALLOWED_STAGES.has(fields.stage) && fields.stage !== site.stage) {
+      appliedDiffs.push(`stage: ${site.stage} → ${fields.stage}`);
+      site.stage = fields.stage;
+    }
+    if (typeof fields.mw === 'number' && fields.mw > 0 && fields.mw !== site.capacity.mw) {
+      appliedDiffs.push(`mw: ${site.capacity.mw ?? 'null'} → ${fields.mw}`);
+      site.capacity.mw = fields.mw;
+    }
+    if (fields.basis && ALLOWED_BASES.has(fields.basis) && fields.basis !== site.capacity.basis && site.capacity.mw !== null) {
+      appliedDiffs.push(`basis: ${site.capacity.basis} → ${fields.basis}`);
+      site.capacity.basis = fields.basis;
+    }
+    if (typeof fields.cod_year === 'number' && fields.cod_year >= 2025 && fields.cod_year <= 2035 && fields.cod_year !== site.timeline.cod_year) {
+      appliedDiffs.push(`cod_year: ${site.timeline.cod_year ?? 'null'} → ${fields.cod_year}`);
+      site.timeline.cod_year = fields.cod_year;
+      if (fields.target_cod_initial) site.timeline.target_cod_initial = String(fields.target_cod_initial);
+      if (fields.cod_label) site.timeline.cod_label = String(fields.cod_label);
+      site.timeline.cod_status = site.stage === 'Online' ? 'Commissioned' : 'Targeted';
+    }
+    if (fields.notes_append && typeof fields.notes_append === 'string') {
+      const cleanNote = fields.notes_append.trim();
+      if (cleanNote && !site.notes.includes(cleanNote)) {
+        site.notes = `${site.notes} ${cleanNote}`.trim();
+        appliedDiffs.push('notes updated');
+      }
+    }
+
+    if (!appliedDiffs.length) {
+      rejected.push({ reason: 'no net field changes after validation', update: u });
+      continue;
+    }
+
+    // Deterministic source classification (never trusting LLM tier claims)
+    const srcTitle = String(u.source_title || cand.title).slice(0, 120);
+    const classified = classifySource(srcTitle, u.primary_url);
+    if (!site.evidence.sources.some(s => s.url === u.primary_url)) {
+      site.evidence.sources.push({
+        title: srcTitle,
+        url: u.primary_url,
+        tier: classified.tier,
+        kind: classified.kind
+      });
+    }
+    const tierLabels = {
+      1: 'Tier 1 · Regulatory / Public Filing',
+      2: 'Tier 2 · Audited Securities Filing',
+      3: 'Tier 3 · Proponent / Official Release',
+      4: 'Tier 4 · Third-Party / Secondary Estimate'
+    };
+    const bestTier = Math.min(...site.evidence.sources.map(s => s.tier));
+    site.evidence.verification_tier = bestTier;
+    site.evidence.verification_label = tierLabels[bestTier];
+    site.evidence.review_month = ym;
+    site.evidence.last_verified = today;
+
+    if (u.regulatory_id && u.regulatory_id.authority && u.regulatory_id.id) {
+      const exists = site.evidence.regulatory_ids.some(r => r.id === u.regulatory_id.id);
+      if (!exists) {
+        site.evidence.regulatory_ids.push({
+          authority: String(u.regulatory_id.authority),
+          id: String(u.regulatory_id.id),
+          kind: String(u.regulatory_id.kind || classified.kind),
+          url: u.primary_url
+        });
+      }
+    }
+
+    site.status_history.unshift({
+      date: today,
+      stage: site.stage,
+      summary: String(u.summary || appliedDiffs.join('; ')),
+      source_url: u.primary_url
+    });
+
+    verified.push({
+      site_id: site.id,
+      site_name: site.name,
+      tier: classified.tier,
+      diffs: appliedDiffs,
+      summary: u.summary || appliedDiffs.join('; '),
+      verbatim_quote: u.verbatim_quote,
+      primary_url: u.primary_url,
+      updatedSite: site
+    });
+  }
+
+  return { verified, rejected };
+}
+
+function buildPrBody(verified, rejected, providerName) {
+  const lines = [
+    '## Weekly Automated LLM Triage — Draft PR (`needs-review`)',
+    '',
+    `Extracted via **${providerName}** with strict verbatim-quote verification and deterministic Primary-Filing-First tiering.`,
+    '',
+    '### 60-Second Verification Checklist',
+    '- [ ] Click each **Primary URL** below and confirm the verbatim quote matches the official disclosure.',
+    '- [ ] Review the diff under `data/sites/*.json` and `data/changelog.json`.',
+    '- [ ] Mark Ready for Review and **Merge** (CI validates schema & compiled `data.js` / `feed.xml` / `changes.json` automatically).',
+    '',
+    '### Proposed Verified Updates',
+    '| Site | Deterministic Tier | Field Diffs | Primary Source |',
+    '| :--- | :---: | :--- | :--- |'
+  ];
+
+  for (const v of verified) {
+    lines.push(`| \`${v.site_id}\` **${v.site_name}** | **T${v.tier}** | ${v.diffs.join('<br>')} | [Primary Source](${v.primary_url}) |`);
+  }
+
+  lines.push('', '### Verbatim Evidence Quotes');
+  for (const v of verified) {
+    lines.push(`#### \`${v.site_id}\` — ${v.site_name}`);
+    lines.push(`> "${v.verbatim_quote}"`);
+    lines.push(`— [Primary URL](${v.primary_url}) · *${v.summary}*`, '');
+  }
+
+  if (rejected.length) {
+    lines.push(`<details><summary>Rejected / filtered candidates (${rejected.length})</summary>\n`);
+    for (const r of rejected) {
+      lines.push(`- \`${r.update?.site_id || '?'}\`: ${r.reason}`);
+    }
+    lines.push('\n</details>');
+  }
+
+  return lines.join('\n');
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
+  const applyFlag = args.includes('--apply') || args.includes('--open-pr');
+  const openPr = args.includes('--open-pr');
+  const daysArg = args.find(a => a.startsWith('--days='));
+  const days = daysArg ? Number(daysArg.slice(7)) : 14;
+
+  const seenSnap = loadSnapshot(SEEN_PATH) || { seen_ids: [] };
+  const seenSet = new Set(seenSnap.seen_ids || []);
+
+  // Step 1: Discover recent unstructured candidates
+  const [secItems, rssItems] = await Promise.all([
+    discoverSecFilings(days).catch(e => { console.warn('SEC EFTS warning:', e.message); return []; }),
+    discoverRssItems().catch(e => { console.warn('RSS warning:', e.message); return []; })
+  ]);
+
+  const fresh = [...secItems, ...rssItems].filter(item => !seenSet.has(item.id));
+  console.log(`Discovered ${secItems.length} SEC EDGAR filings + ${rssItems.length} RSS items (${fresh.length} unseen).`);
+
+  if (dryRun) {
+    for (const item of fresh.slice(0, 12)) {
+      console.log(`  [${item.channel}] ${item.date} · ${item.title} -> ${item.url}`);
+    }
+    return;
+  }
+
+  if (fresh.length === 0) {
+    console.log('No new unseen unstructured candidates to triage.');
+    return;
+  }
+
+  const llm = selectLlmProvider();
+  if (!llm) {
+    console.log('No LLM credential (GEMINI_API_KEY, OPENAI_API_KEY, or GITHUB_TOKEN) set. Skipping extraction.');
+    return;
+  }
+
+  // Fetch plain text for top 10 fresh candidates
+  const batch = fresh.slice(0, 10);
+  const candidatesByUrl = new Map();
+  const docsForLlm = [];
+  for (const item of batch) {
+    const text = await fetchCandidateText(item);
+    if (text.length < 80) continue;
+    const enriched = { ...item, text };
+    candidatesByUrl.set(item.url, enriched);
+    docsForLlm.push({
+      channel: item.channel,
+      date: item.date,
+      title: item.title,
+      primary_url: item.url,
+      text: text.slice(0, 5000)
+    });
+  }
+
+  const atlasSites = loadAtlasSites(ROOT);
+  const atlasMap = new Map(atlasSites.map(s => [s.id, s]));
+  const siteIndex = atlasSites.map(s => ({
+    id: s.id,
+    name: s.name,
+    city: s.location.city,
+    prov: s.location.province,
+    stage: s.stage,
+    mw: s.capacity.mw,
+    owner: s.ownership.landlord_developer
+  }));
+
+  console.log(`Sending ${docsForLlm.length} documents to LLM extractor (${llm.provider})...`);
+  const extracted = await callLlmExtractor(llm, { existing_sites: siteIndex, documents: docsForLlm });
+  const { verified, rejected } = verifyAndApplyUpdates(extracted.updates, candidatesByUrl, atlasMap);
+
+  console.log(`Extraction finished: ${verified.length} verified updates, ${rejected.length} rejected by guardrails.`);
+  if (verified.length === 0) {
+    if (applyFlag) {
+      for (const item of batch) seenSet.add(item.id);
+      saveSnapshot(SEEN_PATH, { updated_at: new Date().toISOString(), seen_ids: [...seenSet].slice(-500) });
+    }
+    return;
+  }
+
+  if (!applyFlag) {
+    console.log(JSON.stringify(verified.map(v => ({ site_id: v.site_id, diffs: v.diffs, quote: v.verbatim_quote, url: v.primary_url })), null, 2));
+    return;
+  }
+
+  // Write verified site updates + changelog + seen cache
+  const today = new Date().toISOString().slice(0, 10);
+  const changelogPath = path.join(ROOT, 'data', 'changelog.json');
+  const changelog = JSON.parse(fs.readFileSync(changelogPath, 'utf8'));
+
+  for (const v of verified) {
+    fs.writeFileSync(path.join(ROOT, 'data', 'sites', `${v.site_id}.json`), JSON.stringify(v.updatedSite, null, 2) + '\n', 'utf8');
+    changelog.unshift({
+      id: `chg-${today}-triage-${v.site_id}`,
+      date: today,
+      type: v.tier <= 2 ? 'filing' : 'milestone',
+      site_id: v.site_id,
+      title: `${v.site_name}: ${v.summary}`,
+      summary: `${v.diffs.join('; ')} — "${v.verbatim_quote.slice(0, 180)}"`,
+      source_url: v.primary_url
+    });
+  }
+  fs.writeFileSync(changelogPath, JSON.stringify(changelog, null, 2) + '\n', 'utf8');
+  for (const item of batch) seenSet.add(item.id);
+  saveSnapshot(SEEN_PATH, { updated_at: new Date().toISOString(), seen_ids: [...seenSet].slice(-500) });
+
+  // Strict validation & compile gate before opening PR
+  execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'validate.js')], { cwd: ROOT, stdio: 'inherit' });
+  execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'build.js')], { cwd: ROOT, stdio: 'inherit' });
+
+  if (openPr) {
+    const branch = `triage/weekly-${today}`;
+    execFileSync('git', ['checkout', '-B', branch], { cwd: ROOT, stdio: 'inherit' });
+    execFileSync('git', ['add', 'data/', 'data.js', 'dataset.csv', 'feed.xml', 'changes.json'], { cwd: ROOT, stdio: 'inherit' });
+    execFileSync('git', ['commit', '-m', `Triage(${today}): ${verified.length} candidate filing update(s) for verification`], { cwd: ROOT, stdio: 'inherit' });
+    execFileSync('git', ['push', '-f', 'origin', branch], { cwd: ROOT, stdio: 'inherit' });
+
+    const pr = await openDraftPr({
+      head: branch,
+      base: 'main',
+      title: `[Triage] Weekly filing updates (${today}) — ${verified.length} site(s)`,
+      body: buildPrBody(verified, rejected, llm.provider),
+      labels: ['needs-review', 'automated-triage']
+    });
+    console.log(`✓ Opened Draft PR #${pr.number}: ${pr.url}`);
+  }
+}
+
+main().catch(err => {
+  console.error(err);
+  process.exit(1);
+});

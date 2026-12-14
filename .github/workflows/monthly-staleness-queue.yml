@@ -1,0 +1,27 @@
+name: Monthly 60-Day Staleness Verification Queue
+
+on:
+  schedule:
+    # 1st of every month at 13:00 UTC
+    - cron: '0 13 1 * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  staleness-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Flag Construction/Planning records past 60-day SLA and open verification queue issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/staleness-audit.js --days=60 --open-issue

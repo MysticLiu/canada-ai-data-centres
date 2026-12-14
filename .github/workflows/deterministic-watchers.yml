@@ -1,0 +1,47 @@
+name: Scheduled Deterministic Government Watchers
+
+on:
+  schedule:
+    # Twice weekly: Mondays & Thursdays at 13:00 UTC
+    - cron: '0 13 * * 1,4'
+  workflow_dispatch:
+    inputs:
+      watchers:
+        description: "Comma-separated watchers (amp,aeso,ieso,iaac,lobbying)"
+        required: false
+        default: "amp,aeso,ieso,iaac,lobbying"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run deterministic public government watchers & open issues on diffs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          LIST="${{ github.event.inputs.watchers || 'amp,aeso,ieso,iaac,lobbying' }}"
+          node scripts/watchers/run-watchers.js --only="$LIST" --write --open-issues
+
+      - name: Commit updated watcher baseline snapshots
+        run: |
+          if [ -n "$(git status --porcelain data/watchers/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/watchers/
+            git commit -m "chore(watchers): update deterministic government queue snapshots"
+            git push
+          else
+            echo "No snapshot changes."
+          fi

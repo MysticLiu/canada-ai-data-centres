@@ -1,0 +1,45 @@
+name: Weekly LLM-Assisted Triage Draft PR
+
+on:
+  schedule:
+    # Weekly Tuesdays at 14:00 UTC
+    - cron: '0 14 * * 2'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "SEC EDGAR lookback window in days"
+        required: false
+        default: "14"
+
+permissions:
+  contents: write
+  pull-requests: write
+  models: read
+
+jobs:
+  llm-triage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Discover unstructured filings, verify verbatim quotes & open Draft PR
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          DAYS="${{ github.event.inputs.days || '14' }}"
+          node scripts/triage/llm-triage.js --days="$DAYS" --open-pr

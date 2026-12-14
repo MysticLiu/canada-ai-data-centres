@@ -20,6 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const { validateRegistry } = require('./validate');
+const { computeAgeDays } = require('./staleness-audit');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
@@ -280,6 +281,8 @@ function buildDataJs(meta, changelog, orderedSites, rows) {
         regIds: s.evidence.regulatory_ids,
         recommendedRegistry: s.evidence.recommended_primary_registry,
         lastVerified: s.evidence.last_verified,
+        ageDays: computeAgeDays(s, new Date(meta.registry_updated + 'T12:00:00Z')),
+        stale60d: (s.stage === 'Construction' || s.stage === 'Planning & permits') && computeAgeDays(s, new Date(meta.registry_updated + 'T12:00:00Z')) > 60,
         sources: s.evidence.sources
       },
       fallbacks: {
@@ -343,11 +346,16 @@ async function maybeUpdateFx() {
   const payload = await res.json();
   const obs = payload.observations && payload.observations[0];
   if (!obs || !obs.FXUSDCAD || !obs.FXUSDCAD.v) throw new Error('Unexpected BoC Valet payload');
-  meta.fx.cad_per_usd = Number(obs.FXUSDCAD.v);
+  const prevRate = meta.fx.cad_per_usd;
+  const nextRate = Number(obs.FXUSDCAD.v);
+  meta.fx.cad_per_usd = nextRate;
   meta.fx.date = obs.d;
   meta.fx.source_url = `https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&startRange=${obs.d}&endRange=${obs.d}`;
+  if (nextRate !== prevRate) {
+    meta.registry_updated = new Date().toISOString().slice(0, 10);
+  }
   fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2) + '\n', 'utf8');
-  console.log(`Updated FX from Bank of Canada Valet API: C$${meta.fx.cad_per_usd} (${obs.d})`);
+  console.log(`Updated FX from Bank of Canada Valet API: C$${meta.fx.cad_per_usd} (${obs.d}, prev C$${prevRate})`);
 }
 
 async function main() {

@@ -1,0 +1,40 @@
+name: Daily Bank of Canada FX Refresh & Rebuild
+
+on:
+  schedule:
+    # Weekdays at 22:00 UTC (5:00 PM EST / 6:00 PM EDT, after BoC daily fix)
+    - cron: '0 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fx-refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch live USD/CAD from Bank of Canada Valet API & rebuild artifacts
+        run: node scripts/build.js --update-fx
+
+      - name: Verify compiled registry integrity
+        run: node scripts/build.js --check
+
+      - name: Commit updated FX rate and compiled artifacts if changed
+        run: |
+          if [ -n "$(git status --porcelain data/meta.json data.js dataset.csv feed.xml changes.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/meta.json data.js dataset.csv feed.xml changes.json
+            git commit -m "chore(fx): refresh Bank of Canada USD/CAD rate and rebuild registry"
+            git push
+          else
+            echo "No FX rate change since last build."
+          fi

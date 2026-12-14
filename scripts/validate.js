@@ -8,6 +8,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { computeAgeDays } = require('./staleness-audit');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
@@ -143,9 +144,12 @@ function validateRegistry({ quiet = false } = {}) {
       err(s.id, 'status_history must contain at least 1 entry');
     }
 
-    // Staleness warning for active Construction/Planning sites > 90 days old
-    if ((s.stage === 'Construction' || s.stage === 'Planning & permits') && ev.review_month && ev.review_month < '2026-09') {
-      warn(s.id, `${s.name} (${s.stage}) last reviewed ${ev.review_month} — due for verification`);
+    // 60-day Staleness SLA warning for active Construction/Planning sites
+    if (s.stage === 'Construction' || s.stage === 'Planning & permits') {
+      const ageDays = computeAgeDays(s, new Date());
+      if (ageDays > 60) {
+        warn(s.id, `${s.name} (${s.stage}) last reviewed ${ev.review_month} (${ageDays}d ago — past 60-day SLA)`);
+      }
     }
   }
 

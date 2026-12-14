@@ -2,50 +2,60 @@
 
 [Explore the interactive atlas](https://mysticliu.github.io/canada-ai-data-centres/) · [RSS 2.0 Feed](https://mysticliu.github.io/canada-ai-data-centres/feed.xml) · [JSON Feed](https://mysticliu.github.io/canada-ai-data-centres/changes.json) · [Full CSV (`dataset.csv`)](https://mysticliu.github.io/canada-ai-data-centres/dataset.csv)
 
-A primary-filing verified **Living Registry** tracking 152 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Designed for private and public investors, policy makers, utilities, and researchers.
+A primary-filing verified **Living Registry** tracking 152 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Powered by a **zero-cost GitHub Actions continuous pipeline** requiring zero external database or paid hosting.
 
-## What's New in Living Registry v2.0
+## Core Architecture
 
-1. **Git-Backed Living Registry (`data/sites/*.json` + `data/changelog.json` → compiled artifacts):**
-   - Every site is stored as an individual structured JSON file under `data/sites/` with an auditable `status_history` log for conflict-free Pull Requests and automated diffs.
-   - `node scripts/build.js` validates schema rules and deterministically compiles `data.js`, `dataset.csv` (104 columns), `feed.xml` (RSS 2.0), and `changes.json` (JSON Feed 1.1).
-   - GitHub Actions CI verifies schema integrity, deduplication guardrails, and build sync on every PR, alongside a weekly source link-rot and staleness audit.
-2. **Primary-Filing-First Evidence Hierarchy (`Tier 1`–`Tier 4`):**
-   - Extracts official regulatory and securities filing IDs (`IAAC`, `AESO`, `AUC`, `IESO`, `Régie de l'énergie`, `NB EIA`, `Federal Lobbying Registry`, `Alberta Major Projects`, Municipal Council/Permit IDs, `SEC EDGAR CIK`).
-   - Grades every record and individual source URL from **Tier 1 (Regulatory / Public Filing)** → **Tier 2 (Audited Securities)** → **Tier 3 (Proponent Release)** → **Tier 4 (Third-Party / Secondary Estimate)**, and transparently flags records whose MW rating relies on an external market-research estimate.
-3. **Deduplicated Campus Hierarchy, Coordinate Precision & 2026–2032 Capacity Ramp:**
-   - Links multi-phase campuses via `parent_campus_id` and marks hosted deployments, region-only cloud markers, and public research clusters `rollup_eligible: false` to prevent double-counting.
-   - Classifies every record's spatial accuracy (`parcel`, `site`, `municipality`, `region`, `unmapped`).
-   - Extracts evidence-backed Target COD timelines powering the live **Analytics & 2026–2032 Ramp** view (separating IT-Equivalent MW from Gross Power / Unspecified MW, with adjustable stage realization weights and shareable URL deep-links).
+1. **Git-Backed Living Registry (`data/sites/*.json` + `data/meta.json` + `data/changelog.json`):**
+   - Each site is stored as an individual structured JSON file under `data/sites/` with an auditable `status_history` log.
+   - `node scripts/build.js` validates every schema/deduplication invariant, optionally pulls live USD/CAD FX from the **Bank of Canada Valet API**, and compiles `data.js`, `dataset.csv` (104 columns), `feed.xml` (RSS 2.0), and `changes.json` (JSON Feed 1.1).
+2. **Primary-Filing-First Evidence Hierarchy (`Tier 1`–`Tier 4` & Regulatory IDs):**
+   - Grades every record and individual source URL from **Tier 1 (Regulatory / Public Filing)** → **Tier 2 (Audited Securities)** → **Tier 3 (Proponent Release)** → **Tier 4 (Third-Party / Secondary Estimate)**.
+   - Extracts clickable filing chips (`IAAC`, `AESO`, `AUC`, `IESO`, `Régie de l'énergie`, `NB EIA`, `Federal Lobbying Registry`, `Alberta Major Projects`, Municipal Council/Permit IDs, `SEC EDGAR CIK`) and transparently warns when a site's MW figure relies on a Tier 4 external estimate.
+3. **Deduplicated Campus Hierarchy, Coordinate Precision & 2026–2032 Ramp:**
+   - Links multi-phase expansions via `parent_campus_id` and marks hosted deployments, regional clouds, unlocated programs, and research supercomputers `rollup_eligible: false` so the **Analytics** tab never double-counts overlapping MW.
+   - Tracks spatial precision (`parcel`, `site`, `municipality`, `region`, `unmapped`) and evidence-backed Target COD timelines for the 2026–2032 Capacity Ramp.
 
-## Running & Contributing Locally
+## Zero-Cost Continuous Intelligence Pipeline (GitHub Actions)
 
-No npm install, API keys, or external build tools are required.
+| Workflow | Schedule | What It Does |
+| :--- | :--- | :--- |
+| **[Validate & Verify](.github/workflows/validate-and-build.yml)** | Every push & PR | Runs `scripts/validate.js` (schema, Canadian bounds, cycle/dedup checks, tier truthfulness) and `scripts/build.js --check`. |
+| **[Daily FX Refresh & Rebuild](.github/workflows/daily-fx-and-build.yml)** | Weekdays 22:00 UTC | Pulls live USD/CAD from the Bank of Canada Valet API (`--update-fx`) and rebuilds `data.js`, `dataset.csv`, `feed.xml`, and `changes.json` when changed. |
+| **[Deterministic Government Watchers](.github/workflows/deterministic-watchers.yml)** | Mon & Thu 13:00 UTC | Fetches & diffs **Alberta Major Projects GeoJSON API**, **AESO monthly Connection Project List XLSX**, **IESO Connection Application JSON queue**, **IAAC Registry**, and **Federal/BC/QC Lobbying Open Data** against `data/watchers/*.json`, opening deduplicated GitHub Issues on diffs. |
+| **[Link-Rot & Page-Change Monitor](.github/workflows/check-links.yml)** | Weekly Mon 14:00 UTC | Checks HTTP health on all 376+ source URLs and diffs normalized SHA-256 hashes of monitored municipal/regulatory project pages, opening deduplicated GitHub Issues for broken links or page updates. |
+| **[Weekly LLM-Assisted Triage PR](.github/workflows/weekly-llm-triage.yml)** | Weekly Tue 14:00 UTC | Scans SEC EDGAR EFTS (8-K/6-K/10-Q/10-K) and Canadian municipal/wire RSS feeds, extracts candidate updates with strict **verbatim-quote verification** + deterministic tiering (using `GEMINI_API_KEY`, `OPENAI_API_KEY`, or free built-in **GitHub Models** via `GITHUB_TOKEN`), runs `validate.js` + `build.js`, and opens a **Draft PR (`needs-review`)**. |
+| **[Monthly 60-Day Staleness Queue](.github/workflows/monthly-staleness-queue.yml)** | 1st of month 13:00 UTC | Flags every active `Construction` or `Planning & permits` record whose verification age exceeds **60 days** and opens a grouped provincial verification checklist Issue. |
 
-- **View locally:** Open `index.html` directly in any modern browser.
-- **Validate the registry:**
-  ```bash
-  node scripts/validate.js
-  ```
-- **Rebuild compiled artifacts (`data.js`, `dataset.csv`, `feed.xml`, `changes.json`) after editing `data/`:**
-  ```bash
-  node scripts/build.js
-  ```
-- **Refresh Bank of Canada USD/CAD FX rate & rebuild:**
-  ```bash
-  node scripts/build.js --update-fx
-  ```
-- **Verify CI build sync:**
-  ```bash
-  node scripts/build.js --check
-  ```
-- **Audit link rot & stale active sites (>90 days):**
-  ```bash
-  node scripts/check-links.js
-  ```
+## Local Commands (Zero npm dependencies)
 
-To report a new regulatory filing, stage change, or correction, open an issue using the [Site Update](.github/ISSUE_TEMPLATE/site-update.yml) or [New Site](.github/ISSUE_TEMPLATE/new-site.yml) template with a public source URL, or submit a Pull Request editing the corresponding file under `data/sites/`.
+```bash
+# Validate schema, evidence tiers, deduplication rules & 60-day staleness SLA
+node scripts/validate.js
+
+# Compile data.js, dataset.csv, feed.xml and changes.json
+node scripts/build.js
+
+# Refresh live USD/CAD from Bank of Canada Valet API & rebuild
+node scripts/build.js --update-fx
+
+# Run all 5 deterministic government queue/registry watchers and save snapshots
+node scripts/watchers/run-watchers.js --write
+
+# Run the weekly source link-rot & municipal page-hash monitor
+node scripts/watchers/run-watchers.js --only=links --write
+
+# Dry-run unstructured filing discovery (SEC EDGAR EFTS + municipal/wire RSS)
+node scripts/triage/llm-triage.js --dry-run
+
+# Run the 60-day active-site staleness SLA audit
+node scripts/staleness-audit.js --days=60
+```
+
+## Contributing & Crowdsourced Intake
+
+Every site profile card in the dashboard includes a pre-filled **Suggest update / submit filing** link pointing to [.github/ISSUE_TEMPLATE/site-update.yml](.github/ISSUE_TEMPLATE/site-update.yml), and new Canadian projects can be nominated via [.github/ISSUE_TEMPLATE/new-site.yml](.github/ISSUE_TEMPLATE/new-site.yml) with a public primary source URL.
 
 ## Credits
 
-Map outlines and shaded relief from [Natural Earth](https://www.naturalearthdata.com/). Inter is distributed under the [SIL Open Font License](Inter-LICENSE.txt). FX reference from the Bank of Canada. Project evidence is cited directly within each record.
+Map outlines and shaded relief from [Natural Earth](https://www.naturalearthdata.com/). Inter is distributed under the [SIL Open Font License](Inter-LICENSE.txt). FX reference from the Bank of Canada Valet API. Project evidence is cited directly within each record.

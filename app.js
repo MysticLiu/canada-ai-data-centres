@@ -147,7 +147,7 @@ for(let s of stages){
 function matches(d){
  let type=$('kind').value,pr=$('province').value,tr=$('tier').value,term=normal($('search').value.trim());
  const okProv=!pr||d.prov===pr;
- const okType=type==='all'||(!type&&d.scope!=='Ready')||(type==='core'&&['AI','Mixed'].includes(d.scope))||type===d.scope||(type==='deals'&&d.financial)||(type==='dedup'&&d.rollupEligible)||(type==='estimates'&&(d.evidence.hasSecondaryEstimate||d.capacityTier===4))||(type==='facilities'&&d.scope!=='Research'&&d.scope!=='Ready'&&!d.hosted&&!d.region&&!d.nonSite&&point(d));
+ const okType=type==='all'||(!type&&d.scope!=='Ready')||(type==='core'&&['AI','Mixed'].includes(d.scope))||type===d.scope||(type==='deals'&&d.financial)||(type==='dedup'&&d.rollupEligible)||(type==='estimates'&&(d.evidence.hasSecondaryEstimate||d.capacityTier===4))||(type==='stale'&&d.evidence.stale60d)||(type==='facilities'&&d.scope!=='Research'&&d.scope!=='Ready'&&!d.hosted&&!d.region&&!d.nonSite&&point(d));
  const okTier=!tr||(tr==='12'?d.tier<=2:String(d.tier)===tr);
  const okTerm=!term||term.split(/\s+/).every(s=>d.text.includes(s));
  return okProv&&okType&&okTier&&okTerm;
@@ -299,8 +299,9 @@ function evidenceHtml(d){
  const histHtml=(d.history&&d.history.length)
   ?'<div class="histList">'+d.history.map(h=>'<div class="histItem"><span class="histDate">'+esc(h.date)+'</span><b>'+esc(h.stage)+'</b> — '+esc(h.summary)+'</div>').join('')+'</div>'
   :'';
- const issueUrl=REPO_URL+'/issues/new?template=site-update.yml&title='+encodeURIComponent('[Site Update] '+d.id+' · '+d.name);
- return '<section class="sources"><h3>Evidence &amp; primary filings</h3><p class="footnote">Source review · '+esc(d.date)+' · Verified '+esc(d.evidence.lastVerified)+'</p>'+regHtml+targetHtml+srcHtml+'<h3>Status history</h3>'+histHtml+'<div class="detailFooterActions"><button class="bare model">'+icon('book')+'Methodology</button><a class="submitLink" target="_blank" rel="noopener noreferrer" href="'+esc(issueUrl)+'">'+icon('plus',14)+'Submit update / filing</a></div></section>';
+ const issueUrl=REPO_URL+'/issues/new?template=site-update.yml&site_id='+encodeURIComponent(d.id)+'&title='+encodeURIComponent('[Site Update] '+d.id+' · '+d.name);
+ const staleNote=d.evidence.stale60d?'<div class="calloutWarn"><b>60-Day Verification Queue:</b> Active '+esc(stageNames[d.stage])+' record was last reviewed in '+esc(d.date)+' ('+d.evidence.ageDays+'d ago). Help keep this record current by submitting a recent public filing below.</div>':'';
+ return '<section class="sources"><h3>Evidence &amp; primary filings</h3><p class="footnote">Source review · '+esc(d.date)+' · Verified '+esc(d.evidence.lastVerified)+'</p>'+staleNote+regHtml+targetHtml+srcHtml+'<h3>Status history</h3>'+histHtml+'<div class="detailFooterActions"><button class="bare model">'+icon('book')+'Methodology</button><a class="submitLink" target="_blank" rel="noopener noreferrer" href="'+esc(issueUrl)+'">'+icon('plus',14)+'Suggest update / submit filing</a></div></section>';
 }
 
 let lastScroll=0,lastView=null;
@@ -513,6 +514,7 @@ function renderAnalytics(){
  const t12Count=filtered.filter(d=>d.tier<=2).length;
  const t12Pct=filtered.length?Math.round((t12Count/filtered.length)*100):0;
  const secEstCount=filtered.filter(d=>d.evidence.hasSecondaryEstimate||d.capacityTier===4).length;
+ const staleCount=filtered.filter(d=>d.evidence.stale60d).length;
 
  const ramp=renderRampSvg(eligible);
 
@@ -582,7 +584,7 @@ function renderAnalytics(){
 
   +'<div class="panel auditBlock"><div><div class="panelHead" style="margin-bottom:10px"><div><h3>Primary-Filing Evidence Audit</h3><div class="panelNote">Click any tier to filter the registry.</div></div></div><div class="barList">'+tierRows+'</div></div>'
   +'<div class="auditDivider"><div class="panelHead" style="margin-bottom:10px"><div><h3>Coordinate Precision</h3><div class="panelNote">Distinguishes parcel-verified sites from city-centroid placeholders.</div></div></div><div class="barList">'+precRows+'</div></div>'
-  +'<div class="auditDivider"><p class="panelNote" style="margin:0"><b>Audit transparency:</b> '+secEstCount+' matching record'+(secEstCount===1?' relies':'s rely')+' on or reference secondary capacity estimates (Mordor, Epoch AI, or secondary trackers). '+excluded.length+' record'+(excluded.length===1?' is':'s are')+' excluded from MW rollups to prevent overlap double-counting.</p></div>'
+  +'<div class="auditDivider"><p class="panelNote" style="margin:0"><b>Audit &amp; SLA transparency:</b> '+secEstCount+' matching record'+(secEstCount===1?' relies':'s rely')+' on secondary capacity estimates · <b>'+staleCount+'</b> active construction/planning record'+(staleCount===1?' is':'s are')+' past the 60-day verification SLA · '+excluded.length+' excluded from MW rollups for overlap prevention.</p></div>'
   +'</div></div>'
 
   +'<div class="panel"><div class="panelHead"><div><h3>Provincial Supply &amp; Verification Matrix</h3><div class="panelNote">Deduplicated physical campuses by province. Click a row to filter the atlas.</div></div></div>'

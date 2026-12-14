@@ -1,0 +1,212 @@
+{
+  "watcher": "link-and-page-monitor",
+  "fetched_at": "2026-12-14T04:12:44.947Z",
+  "total_unique_urls": 276,
+  "broken_count": 13,
+  "hashed_pages_count": 28,
+  "hashes": {
+    "https://www.malachite-one.com/faq": {
+      "hash": "e56f6cc40881cb83",
+      "text_len": 16234,
+      "sites": [
+        "ab10"
+      ]
+    },
+    "https://www.borealtechnologyhub.com/": {
+      "hash": "d52c4344113266d0",
+      "text_len": 4251,
+      "sites": [
+        "ab11"
+      ]
+    },
+    "https://beacondatacenters.com/heartland-campus/": {
+      "hash": "5570d02fab284d56",
+      "text_len": 8866,
+      "sites": [
+        "ab13"
+      ]
+    },
+    "https://yourparkland.ca/TransAltaDataCentre": {
+      "hash": "7dd5258e005f5f6c",
+      "text_len": 27597,
+      "sites": [
+        "ab11"
+      ]
+    },
+    "https://beacondatacenters.com/indus-campus/": {
+      "hash": "fcd0142bc21dd331",
+      "text_len": 6750,
+      "sites": [
+        "ab12"
+      ]
+    },
+    "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/": {
+      "hash": "4194c219e4295bb8",
+      "text_len": 2596,
+      "sites": [
+        "ab13"
+      ]
+    },
+    "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/": {
+      "hash": "fa50fe57cd59fc50",
+      "text_len": 2691,
+      "sites": [
+        "ab12"
+      ]
+    },
+    "https://pallisergrid.com/": {
+      "hash": "739282587341319d",
+      "text_len": 4290,
+      "sites": [
+        "ab21"
+      ]
+    },
+    "https://stratgrid.ca/": {
+      "hash": "6fda0f24e5b9244c",
+      "text_len": 5737,
+      "sites": [
+        "ab20"
+      ]
+    },
+    "https://thecityofchestermere.ca/cityhall/community-information/proposed-beacon-data-centre/": {
+      "hash": "ac420a5a2379ee66",
+      "text_len": 11182,
+      "sites": [
+        "ab14"
+      ]
+    },
+    "https://pallisergrid.com/stewardship/power/": {
+      "hash": "66c0b8a4e24fd98a",
+      "text_len": 267,
+      "sites": [
+        "ab21"
+      ]
+    },
+    "https://iaac-aeic.gc.ca/050/evaluations/proj/90873": {
+      "hash": "e290d9992beffb1a",
+      "text_len": 31759,
+      "sites": [
+        "ab3"
+      ]
+    },
+    "https://engaged.edmonton.ca/eetpdatacentre": {
+      "hash": "7e2606406ac4eacb",
+      "text_len": 48176,
+      "sites": [
+        "ab23"
+      ]
+    },
+    "https://engage.olds.ca/data-centre-developments/history-timeline": {
+      "hash": "1af3cade87ac2106",
+      "text_len": 19929,
+      "sites": [
+        "ab29"
+      ]
+    },
+    "https://iaac-aeic.gc.ca/050/evaluations/proj/90892": {
+      "hash": "057dbdc94211e238",
+      "text_len": 7970,
+      "sites": [
+        "ab8"
+      ]
+    },
+    "https://tnsiinc.com/our-projects/": {
+      "hash": "aef7d357ba8e6706",
+      "text_len": 2987,
+      "sites": [
+        "bc3",
+        "bc4",
+        "bc5",
+        "bc6",
+        "bc9"
+      ]
+    },
+    "https://www.kamloops.ca/city-hall/city-council/council-highlights/regular-council-meeting-september-22-2026": {
+      "hash": "5f3595d0fb7d832c",
+      "text_len": 13668,
+      "sites": [
+        "bc8"
+      ]
+    },
+    "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status": {
+      "hash": "2eab55c9e1038739",
+      "text_len": 1096,
+      "sites": [
+        "on11",
+        "on12",
+        "on13"
+      ]
+    },
+    "https://local.microsoft.com/blog/etobicoke-construction-update/": {
+      "hash": "f48a39830ff458d2",
+      "text_len": 2008,
+      "sites": [
+        "on15"
+      ]
+    },
+    "https://local.microsoft.com/blog/markham-construction-update/": {
+      "hash": "a62d4f125a7a2b99",
+      "text_len": 2069,
+      "sites": [
+        "on17"
+      ]
+    },
+    "https://local.microsoft.com/blog/vaughan-construction-update/": {
+      "hash": "6f4e75e18def2494",
+      "text_len": 2196,
+      "sites": [
+        "on16"
+      ]
+    },
+    "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/": {
+      "hash": "1dfeae2f191218c9",
+      "text_len": 2039,
+      "sites": [
+        "on7"
+      ]
+    },
+    "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html": {
+      "hash": "0d0cb34b7d7ca856",
+      "text_len": 39356,
+      "sites": [
+        "other7"
+      ]
+    },
+    "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA": {
+      "hash": "0b22f5b31221569a",
+      "text_len": 39273,
+      "sites": [
+        "other7"
+      ]
+    },
+    "https://everwinddc.com/": {
+      "hash": "5f419ac83fcd1c4d",
+      "text_len": 29637,
+      "sites": [
+        "other8",
+        "other9"
+      ]
+    },
+    "https://local.microsoft.com/blog/levis-datacenter-project-updates/": {
+      "hash": "73aaeb02097f20f8",
+      "text_len": 4336,
+      "sites": [
+        "qc17"
+      ]
+    },
+    "https://local.microsoft.com/blog/lancienne-lorette-datacentre-construction-update/": {
+      "hash": "63be79a2a542df79",
+      "text_len": 2960,
+      "sites": [
+        "qc18"
+      ]
+    },
+    "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/": {
+      "hash": "ce70ed7a86c9c30a",
+      "text_len": 2943,
+      "sites": [
+        "qc19"
+      ]
+    }
+  }
+}

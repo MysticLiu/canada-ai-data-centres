@@ -1,12 +1,17 @@
-name: Weekly Source Link-Rot & Staleness Audit
+name: Weekly Source Link-Rot & Page-Change Monitor
 
 on:
   schedule:
-    - cron: '0 13 * * 1'
+    # Weekly Mondays at 14:00 UTC
+    - cron: '0 14 * * 1'
   workflow_dispatch:
 
+permissions:
+  contents: write
+  issues: write
+
 jobs:
-  audit:
+  monitor-links:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -17,5 +22,19 @@ jobs:
         with:
           node-version: 20
 
-      - name: Check source URLs and staleness queue
-        run: node scripts/check-links.js
+      - name: Check all 376+ source URLs and diff municipal/regulatory page hashes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/watchers/run-watchers.js --only=links --write --open-issues
+
+      - name: Commit updated page-hash baseline
+        run: |
+          if [ -n "$(git status --porcelain data/watchers/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/watchers/
+            git commit -m "chore(links): update monitored source page-hash baseline"
+            git push
+          else
+            echo "No page-hash baseline changes."
+          fi

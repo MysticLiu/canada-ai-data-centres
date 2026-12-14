@@ -1,0 +1,120 @@
+{
+  "ran_at": "2026-12-14T04:13:42.091Z",
+  "watchers": [
+    {
+      "watcher": "link-and-page-monitor",
+      "label": "Source Link-Rot & Page-Change Monitor",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:12:44.947Z",
+      "total_scanned": 276,
+      "matched_count": 28,
+      "untracked_count": 0,
+      "broken_links_count": 13,
+      "diff_counts": {
+        "isBaseline": true,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      }
+    },
+    {
+      "watcher": "alberta-major-projects",
+      "label": "Alberta Major Projects Registry",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:13:18.386Z",
+      "total_scanned": 953,
+      "matched_count": 20,
+      "untracked_count": 4,
+      "broken_links_count": 0,
+      "diff_counts": {
+        "isBaseline": false,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      }
+    },
+    {
+      "watcher": "aeso-queue",
+      "label": "AESO Connection Project List",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:13:20.127Z",
+      "total_scanned": 327,
+      "matched_count": 71,
+      "untracked_count": 63,
+      "broken_links_count": 0,
+      "diff_counts": {
+        "isBaseline": false,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      }
+    },
+    {
+      "watcher": "ieso-queue",
+      "label": "IESO Connection Application Status",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:13:20.506Z",
+      "total_scanned": 2100,
+      "matched_count": 27,
+      "untracked_count": 14,
+      "broken_links_count": 0,
+      "diff_counts": {
+        "isBaseline": false,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      }
+    },
+    {
+      "watcher": "iaac-registry",
+      "label": "IAAC Impact Assessment Registry",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:13:21.927Z",
+      "total_scanned": 54,
+      "matched_count": 4,
+      "untracked_count": 0,
+      "broken_links_count": 0,
+      "diff_counts": {
+        "isBaseline": false,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      }
+    },
+    {
+      "watcher": "lobbying-registries",
+      "label": "Federal & Provincial Lobbying Registries",
+      "status": "ok",
+      "ran_at": "2026-12-14T04:13:42.087Z",
+      "total_scanned": 976227,
+      "matched_count": 59,
+      "untracked_count": 25,
+      "broken_links_count": 0,
+      "diff_counts": {
+        "isBaseline": false,
+        "added": 0,
+        "changed": 0,
+        "removed": 0
+      },
+      "sources_status": {
+        "bc_orl": {
+          "status": "ok",
+          "scanned": 976227,
+          "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
+        },
+        "federal_ocl": {
+          "status": "waf_protected_use_local_dropin",
+          "scanned": 0,
+          "url": "https://lobbycanada.gc.ca/media/zwcjycef/registrations_enregistrements_ocl_cal.zip",
+          "note": "Download registrations ZIP from lobbycanada.gc.ca/en/open-data/ and pass --ocl-zip=<file> if automated fetch receives HTTP 403."
+        },
+        "quebec_clq": {
+          "status": "manual_export_supported",
+          "scanned": 0,
+          "url": "https://www.carrefourlobby.quebec/",
+          "note": "Carrefour Lobby Québec does not yet publish an unauthenticated bulk CSV on Données Québec; export CSV from carrefourlobby.quebec and pass --qc-csv=<file>."
+        }
+      }
+    }
+  ]
+}
