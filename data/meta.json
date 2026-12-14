@@ -1,0 +1,75 @@
+{
+  "registry_version": "2.0.0",
+  "title": "Canada AI Data Centre Atlas",
+  "subtitle": "Living Registry · Primary-Filing Verified",
+  "site_url": "https://mysticliu.github.io/canada-ai-data-centres/",
+  "repo_url": "https://github.com/MysticLiu/canada-ai-data-centres",
+  "snapshot_date": "2026-12-11",
+  "registry_updated": "2026-12-13",
+  "fx": {
+    "cad_per_usd": 1.4371,
+    "date": "2026-12-11",
+    "source_name": "Bank of Canada",
+    "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&startRange=2026-12-11&endRange=2026-12-11",
+    "valet_api_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
+  },
+  "benchmarks": {
+    "share_pct": 100,
+    "pue": 1.25,
+    "shell_cad_kw_mo": 94,
+    "colo_usd_kw_mo": 150,
+    "gpu_usd_m_per_it_mw_yr": 15,
+    "shell_source_url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226049190/ex99-1.htm",
+    "colo_compute_source_url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15"
+  },
+  "stage_probabilities": {
+    "online": 100,
+    "building": 80,
+    "planning": 30,
+    "proposed": 10
+  },
+  "verification_tiers": {
+    "1": {
+      "code": "T1",
+      "short": "Regulatory / Public Filing",
+      "description": "Backed by a federal/provincial/municipal filing, utility queue (AESO/IESO/Régie), environmental assessment (IAAC/EIA), First Nation governance record, or public research registry."
+    },
+    "2": {
+      "code": "T2",
+      "short": "Audited Securities Filing",
+      "description": "Backed by SEC EDGAR, SEDAR+, or formal quarterly/annual financial filings from a publicly traded issuer."
+    },
+    "3": {
+      "code": "T3",
+      "short": "Proponent / Official Release",
+      "description": "Backed by direct sponsor/developer project pages, technical specifications, or official press releases without an independent regulatory filing linked yet."
+    },
+    "4": {
+      "code": "T4",
+      "short": "Third-Party / Secondary Estimate",
+      "description": "Relies on external market research estimates, third-party directories, or media reports without primary regulatory or proponent verification."
+    }
+  },
+  "location_precisions": {
+    "parcel": {
+      "label": "Parcel / Address",
+      "description": "Geocoded to a documented street address or specific parcel."
+    },
+    "site": {
+      "label": "Site / Campus",
+      "description": "Located to a named industrial park, campus footprint, or county project site."
+    },
+    "municipality": {
+      "label": "Municipality",
+      "description": "Approximate city, town, or municipality centroid; parcel location unconfirmed or shared."
+    },
+    "region": {
+      "label": "Region / Metro",
+      "description": "Regional cloud zone, metro grouping, or multi-site area without a specific facility pin."
+    },
+    "unmapped": {
+      "label": "Unmapped",
+      "description": "Province-level disclosure with no confirmed mappable locality."
+    }
+  }
+}

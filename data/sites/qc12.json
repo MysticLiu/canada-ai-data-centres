@@ -1,0 +1,119 @@
+{
+  "id": "qc12",
+  "name": "Cologix MTL10",
+  "location": {
+    "city": "Longueuil",
+    "province": "QC",
+    "lat": 45.536,
+    "lon": -73.51,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Cologix MTL10",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 35,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Cologix (colocation provider)",
+    "compute_provider_tenant": "Consensus Core and other tenants",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Cologix specifications",
+        "url": "https://cologix.com/data-centers/montreal/mtl10/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Consensus Core deployment",
+        "url": "https://cologix.com/news/consensus-core-selects-cologix-as-its-canadian-hub-to-launch-new-nvidia-powered-gpu-as-a-service-in-canada/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 35 MW IT).",
+      "source_url": "https://cologix.com/data-centers/montreal/mtl10/"
+    }
+  ],
+  "notes": "Cologix identifies Consensus Core’s H100 GPU cloud in MTL10 and advertises 35 MW of critical power. Its specifications also list site capacity of 27 MW. AI allocation undisclosed.",
+  "sort_priority": 500
+}

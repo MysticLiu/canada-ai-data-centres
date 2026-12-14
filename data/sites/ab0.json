@@ -1,0 +1,137 @@
+{
+  "id": "ab0",
+  "name": "Denvr MSC1",
+  "location": {
+    "city": "Calgary",
+    "province": "AB",
+    "lat": 51.05,
+    "lon": -114.07,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Hosted",
+    "watchlist": false,
+    "hosted": true,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "hosted_deployment",
+    "parent_campus_id": null,
+    "campus_group": "Denvr MSC1",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Hosted GPU deployment may overlap capacity counted at the host colocation facility"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 500,
+    "gpu_type": "A100 40 GB (minimum count)",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Denvr Dataworks",
+    "compute_provider_tenant": "Denvr AI Cloud",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "At the posted $1.50 per GPU-hour, 500 GPUs at 70% paid use imply $4.6m/year before discounts. This scenario uses the posted price currency, which the rate card does not specify.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "See currency note"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Denvr hardware",
+        "url": "https://support.denvrdata.com/portal/en/kb/articles/cluster-overview",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Pricing",
+        "url": "https://www.denvr.com/pricing",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Denvr ownership",
+        "url": "https://www.denvr.com/ai-compute",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Amii Rocky",
+        "url": "https://ualberta-rcg.github.io/ragflow-wiki-data/base/general/rocky/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "NVIDIA · A100 design power",
+        "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://support.denvrdata.com/portal/en/kb/articles/cluster-overview"
+    }
+  ],
+  "notes": "Denvr reports 500+ A100 GPUs. The separate Amii Rocky cluster is also hosted on Denvr infrastructure in Calgary. Its relationship to MSC1 is unclear, so no extra capacity is counted. For a 500-card block, A100 design power of 250–400 W per card implies 0.125–0.20 MW for GPUs alone, excluding host servers, cooling and other loads.",
+  "sort_priority": 16
+}

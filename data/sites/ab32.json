@@ -1,0 +1,126 @@
+{
+  "id": "ab32",
+  "name": "Data District · Edmonton",
+  "location": {
+    "city": "Edmonton region",
+    "province": "AB",
+    "lat": 53.67,
+    "lon": -113.39,
+    "precision": "region"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "ab29",
+    "campus_group": "Data District Alberta 240 MW Program",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Data District and Technologies New Energy (developers)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Provincial Major Projects Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11969",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "Data District",
+        "url": "https://data-district.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969"
+    }
+  ],
+  "notes": "One of four announced Alberta regions sharing a proposed 240 MW program. The province names Edmonton with no site schedule. No parcel, allocated load or tenant was verified.",
+  "sort_priority": 500
+}

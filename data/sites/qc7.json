@@ -1,0 +1,125 @@
+{
+  "id": "qc7",
+  "name": "SATO Center One",
+  "location": {
+    "city": "Joliette",
+    "province": "QC",
+    "lat": 46.016,
+    "lon": -73.45,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "SATO Center One",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 20,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Landlord undisclosed · SATO / Qritical AI hosts",
+    "compute_provider_tenant": "Datum Technology",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "C$424,694 in undiscounted facility lease payments due in the year to September 2027, covering the entire mixed site. Datum hosting fees are private.",
+    "rent": {
+      "cad_yearly": 424694,
+      "evidence": "Lease payments · whole site",
+      "figure_type": "Contract or lease",
+      "original_amount": 424694,
+      "original_currency": "CAD",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SATO deployment",
+        "url": "https://www.bysato.com/news/sato-ai-customer-nvidia-b300-gpus-quebec",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "SATO Q3 MD&A",
+        "url": "https://www.bysato.com/documents/2026_Q3_MDA#page=6",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "SATO Q3 financials, note 7",
+        "url": "https://www.bysato.com/documents/2026_Q3_Financial_Statements#page=14",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 20 MW Power).",
+      "source_url": "https://www.bysato.com/news/sato-ai-customer-nvidia-b300-gpus-quebec"
+    }
+  ],
+  "notes": "Datum began serving B300 customers in November. The site shares 20 MW with Bitcoin mining. A possible AI building would reuse this connection. AI share undisclosed.",
+  "sort_priority": 500
+}

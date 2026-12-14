@@ -1,0 +1,125 @@
+{
+  "id": "other9",
+  "name": "EverWind Point Tupper · phase 2",
+  "location": {
+    "city": "Point Tupper",
+    "province": "NS",
+    "lat": 45.61,
+    "lon": -61.36,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "other8",
+    "campus_group": "EverWind Point Tupper Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 325,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2028",
+    "target_cod_full": "2028",
+    "cod_year": 2028,
+    "cod_label": "2028 (325 MW Ph 2)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "EverWind",
+    "compute_provider_tenant": "Expansion tenant undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Nova Scotia Environment / Nova Scotia UARB",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "EverWind · campus FAQ",
+        "url": "https://everwinddc.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "EverWind · community presentation",
+        "url": "https://everwinddc.com/assets-media/Nov.-4-2026_EverWind_Open_House_Presentation-Final.pdf#page=9",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Global News · power agreements",
+        "url": "https://globalnews.ca/news/12156184/everwind-cape-breton-ai-data-centre-project-on-track/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 325 MW Power).",
+      "source_url": "https://everwinddc.com/"
+    }
+  ],
+  "notes": "The additional 325 MW would take the campus to 420 MW. First service is targeted for 2028, conditional on grid studies, transmission improvements, commercial arrangements and approvals. Phase 1’s lease is not assumed to cover this phase.",
+  "sort_priority": 500
+}

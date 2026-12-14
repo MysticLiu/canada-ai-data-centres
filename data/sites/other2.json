@@ -1,0 +1,119 @@
+{
+  "id": "other2",
+  "name": "Île-des-Chênes · revised concept",
+  "location": {
+    "city": "Île-des-Chênes",
+    "province": "MB",
+    "lat": 49.71,
+    "lon": -96.99,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Île-des-Chênes · revised concept",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Jet.AI and Consensus Core (proponents)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 4,
+    "verification_label": "Tier 4 · Third-Party / Secondary Estimate",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "News / Market Report",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Manitoba Hydro / Manitoba PUB / Municipal Planning",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Jet.AI · Q3 update",
+        "url": "https://www.morningstar.com/news/globe-newswire/9879261/jetai-reports-third-quarter-2026-results-and-provides-corporate-update",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Global News · provincial position",
+        "url": "https://globalnews.ca/news/11890851/manitoba-reject-hyperscale-data-centre/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 4 · Third-Party / Secondary Estimate).",
+      "source_url": "https://www.morningstar.com/news/globe-newswire/9879261/jetai-reports-third-quarter-2026-results-and-provides-corporate-update"
+    }
+  ],
+  "notes": "Manitoba opposed the original hyperscale plan in June. In November, Jet.AI said the partners were evaluating a smaller initial project. No revised capacity, approval or operating AI load was confirmed.",
+  "sort_priority": 500
+}

@@ -1,0 +1,126 @@
+{
+  "id": "ab36",
+  "name": "KALiNA · Alsike",
+  "location": {
+    "city": "Warburg, Brazeau County",
+    "province": "AB",
+    "lat": 53.18,
+    "lon": -114.52,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "KALiNA · Alsike",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 200,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "KALiNA Distributed Power (energy developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 4,
+    "verification_label": "Tier 4 · Third-Party / Secondary Estimate",
+    "capacity_verification_tier": 4,
+    "primary_filing_basis": "Secondary Tracker / Directory",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [
+      {
+        "authority": "AESO",
+        "id": "AESO-P3251",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://albertadatacentrewatch.ca/weekly/"
+      }
+    ],
+    "recommended_primary_registry": "AESO Connection Project List / AUC eFiling / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "December project review",
+        "url": "https://westerncanadaprojects.com/guides/alberta-data-centre-projects",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "Applications",
+        "url": "https://albertadatacentrewatch.ca/weekly/",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 4 · Third-Party / Secondary Estimate · 200 MW Power).",
+      "source_url": "https://westerncanadaprojects.com/guides/alberta-data-centre-projects"
+    }
+  ],
+  "notes": "Power site only. The prior Crusoe AI framework is on hold. KALiNA still describes a roughly 200 MW plant, and a separate 178 MW AESO generation connection request (P3251, Stage 1) appears in the November 2026 list after the original requests were cancelled. Gas supply, an AI customer and the actual data centre load remain unresolved.",
+  "sort_priority": 500
+}

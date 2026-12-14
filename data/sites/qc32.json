@@ -1,0 +1,113 @@
+{
+  "id": "qc32",
+  "name": "BUZZ HPC · B300 deployment",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "QC",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Unmapped",
+    "watchlist": false,
+    "hosted": true,
+    "region_only": false,
+    "non_site": true,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "hosted_deployment",
+    "parent_campus_id": null,
+    "campus_group": "BUZZ HPC · B300 deployment",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Hosted GPU deployment may overlap capacity counted at the host colocation facility"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 504,
+    "gpu_type": "B300",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026-Q4",
+    "target_cod_full": "2026-Q4",
+    "cod_year": 2026,
+    "cod_label": "Q4 2026 roadmap",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Colocation host undisclosed",
+    "compute_provider_tenant": "BUZZ HPC / HIVE",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "HIVE’s US$20M annual target for this allocation is separate from the US$15M in existing Québec H100/H200 annual revenue.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": 28742000,
+      "evidence": "Target · B300 deployment",
+      "figure_type": "Target or management case",
+      "original_amount": 20000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "HIVE · Q2 FY27",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing).",
+      "source_url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15"
+    }
+  ],
+  "notes": "HIVE’s November roadmap targets Q4 2026 for 504 additional B300s in Québec. Exact host and commissioning unconfirmed. This deployment may use an existing facility.",
+  "sort_priority": 500
+}

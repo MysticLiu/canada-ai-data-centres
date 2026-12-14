@@ -1,0 +1,132 @@
+{
+  "id": "ab18",
+  "name": "Brooks Campus No. 1",
+  "location": {
+    "city": "Tilley, County of Newell",
+    "province": "AB",
+    "lat": 50.47,
+    "lon": -111.66,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Brooks Campus No. 1",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 7.2,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Brooks Campus No. 1 Inc. (BlueFlare, formerly FingerMotion)",
+    "compute_provider_tenant": "Unnamed prospective tenant",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "The issuer projects $20–25m/year gross colocation revenue under a non-binding proposal, currency unspecified. This includes infrastructure services. Pure rent and GPU sales remain undisclosed.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "See project range"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-1602409",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226054054/ex99-3.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "BlueFlare company profile",
+        "url": "https://ir.blueflareinc.com/company-information",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "SEC negotiation update",
+        "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226054054/ex99-3.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Issuer economics",
+        "url": "https://www.nasdaq.com/press-release/fingermotion-announces-non-binding-expression-interest-7-mw-ai-hpc-colocation",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 7.2 MW IT).",
+      "source_url": "https://ir.blueflareinc.com/company-information"
+    }
+  ],
+  "notes": "The 9.6 MW generation design targets 7.2 MW of critical IT. A prospective client represented by Cascadia Power is negotiating for up to 7 MW. BlueFlare would operate the facility.",
+  "sort_priority": 500
+}

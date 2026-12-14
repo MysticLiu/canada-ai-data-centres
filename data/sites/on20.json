@@ -1,0 +1,113 @@
+{
+  "id": "on20",
+  "name": "QEVRIX · regional campus",
+  "location": {
+    "city": "Barrie area",
+    "province": "ON",
+    "lat": 44.3894,
+    "lon": -79.6903,
+    "precision": "region"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "QEVRIX · regional campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 5,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "QEVRIX (proponent)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-10",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "QEVRIX · development",
+        "url": "https://qevrixai.com/infrastructure/development",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 5 MW IT).",
+      "source_url": "https://qevrixai.com/infrastructure/development"
+    }
+  ],
+  "notes": "Two-stage concept in the Simcoe–Barrie corridor. The site and electricity arrangements are unconfirmed. A proposed 0.5 MW hosted GTA pilot would move here and is excluded.",
+  "sort_priority": 500
+}

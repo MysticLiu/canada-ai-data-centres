@@ -139,7 +139,9 @@ const atlas=(()=>{
  function hover(x,y){
   let g=hit(x,y);canvas.style.cursor=g?'pointer':'grab';over=g?.rows[0];frame();
   if(!g){tip.hidden=true;return}
-  tip.innerHTML='<b>'+esc(g.size===1?g.rows[0].name:g.title+' · '+g.size+' records')+'</b>'+g.kinds.map(rows=>'<p style="color:'+colors[rows[0].stage]+'">'+stageNames[rows[0].stage]+(rows.length>1?' ('+rows.length+')':'')+' · '+mw(rows[0])+(rows.length>1&&rows[0].mw?' max':'')+'</p>').join('')+'<p>'+(g.size===1?esc(g.rows[0].city+', '+g.rows[0].prov):'Select to list these records')+'</p>';tip.hidden=false;tip.style.left=clamp(x+17,5,w-tip.offsetWidth-8)+'px';tip.style.top=clamp(y-tip.offsetHeight-15,5,h-tip.offsetHeight-10)+'px'
+  const precLabel={parcel:'Parcel',site:'Site',municipality:'Municipality',region:'Region',unmapped:'Unmapped'};
+  const singleMeta=r=>'T'+r.tier+(r.timeline?.cod_year?' · COD '+r.timeline.cod_year:'')+' · '+(precLabel[r.precision]||r.precision);
+  tip.innerHTML='<b>'+esc(g.size===1?g.rows[0].name:g.title+' · '+g.size+' records')+'</b>'+g.kinds.map(rows=>'<p style="color:'+colors[rows[0].stage]+'">'+stageNames[rows[0].stage]+(rows.length>1?' ('+rows.length+')':'')+' · '+mw(rows[0])+(rows.length>1&&rows[0].mw?' max':'')+'</p>').join('')+'<p>'+(g.size===1?esc(g.rows[0].city+', '+g.rows[0].prov)+' · '+esc(singleMeta(g.rows[0])):'Select to list these records')+'</p>';tip.hidden=false;tip.style.left=clamp(x+17,5,w-tip.offsetWidth-8)+'px';tip.style.top=clamp(y-tip.offsetHeight-15,5,h-tip.offsetHeight-10)+'px'
  }
  let drag=null,pointers=new Map(),pinch=0;
  const pos=e=>{let r=canvas.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};

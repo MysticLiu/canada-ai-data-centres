@@ -1,0 +1,131 @@
+{
+  "id": "other8",
+  "name": "EverWind Point Tupper · phase 1",
+  "location": {
+    "city": "Point Tupper",
+    "province": "NS",
+    "lat": 45.61,
+    "lon": -61.36,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "EverWind Point Tupper Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 95,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q4",
+    "target_cod_full": "2027-Q4",
+    "cod_year": 2027,
+    "cod_label": "Late 2027 (95 MW Ph 1)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "EverWind",
+    "compute_provider_tenant": "Anthropic (anchor tenant and end user)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "EverWind describes a 20-year anchor lease with Anthropic. Pricing is private. The model developer’s site-level sales cannot be inferred from GPU rental prices.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Nova Scotia Environment / Nova Scotia UARB",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "EverWind · contract award",
+        "url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419799/0/en/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "EverWind · campus FAQ",
+        "url": "https://everwinddc.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "EverWind · community presentation",
+        "url": "https://everwinddc.com/assets-media/Nov.-4-2026_EverWind_Open_House_Presentation-Final.pdf#page=9",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Reuters · anchor lease",
+        "url": "https://www.reuters.com/legal/litigation/anthropic-signs-lease-first-canadian-data-center-2026-10-16/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 95 MW Power).",
+      "source_url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419799/0/en/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus.html"
+    }
+  ],
+  "notes": "EverWind awarded the engineering, procurement and construction contract for the 95 MW first phase to Hypertec on 11 December, with Kiewit subcontracted. Local firms are already carrying out site preparation and earthworks. The developer targets late 2027 for the first 95 MW. Anthropic’s lease covers this phase for at least 20 years.",
+  "sort_priority": 8
+}

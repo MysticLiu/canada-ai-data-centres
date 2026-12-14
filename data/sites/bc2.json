@@ -1,0 +1,132 @@
+{
+  "id": "bc2",
+  "name": "IREN · Canal Flats",
+  "location": {
+    "city": "Canal Flats",
+    "province": "BC",
+    "lat": 50.15,
+    "lon": -115.81,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "IREN · Canal Flats",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 30,
+    "basis": "Facility",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027",
+    "target_cod_full": "2027",
+    "cod_year": 2027,
+    "cod_label": "2027 buildout",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "IREN (freehold)",
+    "compute_provider_tenant": "IREN AI Cloud",
+    "owner_operated": true
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "Owner-operated",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Owner-operated"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-1878848",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm?output=1"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "IREN · Q1 FY27, pp. 12–13",
+        "url": "https://iren.gcs-web.com/static-files/f80da6ea-9d04-489c-ba7f-52f4b38e6680#page=12",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "IREN · FY26 10-K, properties",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm?output=1",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Village of Canal Flats · notice",
+        "url": "https://www.canalflats.ca/information-on-proposed-data-centre-project/",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 30 MW Facility).",
+      "source_url": "https://iren.gcs-web.com/static-files/f80da6ea-9d04-489c-ba7f-52f4b38e6680#page=12"
+    }
+  ],
+  "notes": "The 30 MW is the existing gross campus limit (IREN-owned 30 MW substation). IREN’s Q1 FY27 deck lists two liquid-cooled data halls at Canal Flats, and local reporting in November said construction of new buildings behind the existing campus would take place throughout 2027 without new power. No start of foundation or substation works was confirmed. The share of power allocated to AI remains undisclosed.",
+  "sort_priority": 500
+}

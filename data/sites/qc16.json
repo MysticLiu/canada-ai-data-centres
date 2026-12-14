@@ -1,0 +1,119 @@
+{
+  "id": "qc16",
+  "name": "Vantage QC21–QC23",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.8139,
+    "lon": -71.208,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Vantage QC2 Campus (Québec City)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 54,
+    "basis": "IT",
+    "mw_estimated": true,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Vantage Data Centers",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Vantage expansion",
+        "url": "https://www.newswire.ca/news-releases/vantage-data-centers-invests-500-million-cad-to-drive-economic-growth-sustainability-and-innovation-in-quebec-825466892.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "York Street Power",
+        "url": "https://www.yorkstreetpower.com/projects/vantage-qc2-quebec-city-campus",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 54 MW IT).",
+      "source_url": "https://www.newswire.ca/news-releases/vantage-data-centers-invests-500-million-cad-to-drive-economic-growth-sustainability-and-innovation-in-quebec-825466892.html"
+    }
+  ],
+  "notes": "Existing three-building campus. 54 MW IT inferred from 86 MW at full build less 32 MW in QC24. AI demand cited for the expansion. No AI tenant confirmed in existing buildings.",
+  "sort_priority": 500
+}

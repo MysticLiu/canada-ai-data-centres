@@ -1,0 +1,144 @@
+{
+  "id": "ab29",
+  "name": "Data District · Olds",
+  "location": {
+    "city": "Olds",
+    "province": "AB",
+    "lat": 51.78,
+    "lon": -114.11,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Data District Alberta 240 MW Program",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 55,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Data District and Technologies New Energy (developers)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Major Projects Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11969",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969"
+      },
+      {
+        "authority": "Town of Olds",
+        "id": "Olds-DataDistrict",
+        "kind": "Municipal Development Notice",
+        "url": "https://www.olds.ca/media/pcep0yfg/town-of-olds-press-release-data-district-inc-dec-18-2025.pdf"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "Data District",
+        "url": "https://data-district.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Town of Olds",
+        "url": "https://www.olds.ca/media/pcep0yfg/town-of-olds-press-release-data-district-inc-dec-18-2025.pdf",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "Town updates",
+        "url": "https://engage.olds.ca/data-centre-developments/history-timeline",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 55 MW Power).",
+      "source_url": "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres/11969"
+    }
+  ],
+  "notes": "The town identifies a proposed 55 MW power expansion. Early planning only. This is the first of four sites in a 240 MW program, unrelated to the discontinued Synapse proposal.",
+  "sort_priority": 500
+}

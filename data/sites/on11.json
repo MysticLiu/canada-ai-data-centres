@@ -1,0 +1,126 @@
+{
+  "id": "on11",
+  "name": "Bell AI · sovereign data centre",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "ON",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Unmapped",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI · sovereign data centre",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 150,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q4",
+    "target_cod_full": "2027-Q4",
+    "cod_year": 2027,
+    "cod_label": "Q4 2027 (IESO queue)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "TrueNorth Sustainable Infrastructure (grid applicant)",
+    "compute_provider_tenant": "Bell AI named in application · GPU provider unconfirmed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "IESO",
+        "id": "IESO-2026-873",
+        "kind": "Grid Connection Assessment",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Data Trail · Ontario queue",
+        "url": "https://data.onthetrail.info/en/data-centre-power",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "IESO applications",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 150 MW Power).",
+      "source_url": "https://data.onthetrail.info/en/data-centre-power"
+    }
+  ],
+  "notes": "IESO file 2026-873 requests 150 MW, targeting Q4 2027. The queue identifies the project and applicant. Commercial roles, final location and financing remain unconfirmed.",
+  "sort_priority": 500
+}

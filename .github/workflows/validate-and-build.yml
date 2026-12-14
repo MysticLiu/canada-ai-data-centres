@@ -1,0 +1,24 @@
+name: Validate & Verify Living Registry
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate Living Registry schema, evidence tiers & deduplication rules
+        run: node scripts/validate.js
+
+      - name: Verify compiled outputs (data.js, dataset.csv, feed.xml, changes.json) are in sync
+        run: node scripts/build.js --check

@@ -1,0 +1,132 @@
+{
+  "id": "other6",
+  "name": "Grand Falls · HIVE conversion",
+  "location": {
+    "city": "Grand Falls",
+    "province": "NB",
+    "lat": 47.05,
+    "lon": -67.74,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Grand Falls · HIVE conversion",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 50,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027",
+    "target_cod_full": "2027",
+    "cod_year": 2027,
+    "cod_label": "2027 conversion target",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "HIVE Digital Technologies",
+    "compute_provider_tenant": "Future colocation tenant undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "HIVE targets US$85M of annual colocation revenue at 50 MW IT. This is a management target that requires a lease. Existing mining revenue is excluded.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": 122153500,
+      "evidence": "Management target",
+      "figure_type": "Target or management case",
+      "original_amount": 85000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-1720424",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "HIVE · Q2 FY27 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "HIVE · Q2 FY27 presentation",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=12",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "HIVE · Revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 50 MW IT).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm"
+    }
+  ],
+  "notes": "A 70 MW operating bitcoin campus is being evaluated for a 50 MW IT conversion. HIVE reports design and fibre upgrades in progress, with 2027 targeted for conversion subject to a tenant agreement.",
+  "sort_priority": 500
+}

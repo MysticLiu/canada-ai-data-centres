@@ -1,0 +1,126 @@
+{
+  "id": "qc2",
+  "name": "WhiteFiber MTL-2",
+  "location": {
+    "city": "Pointe-Claire",
+    "province": "QC",
+    "lat": 45.448,
+    "lon": -73.816,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "WhiteFiber MTL-2",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 3,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed (Q4 2026 start est.)",
+    "cod_status": "Start Target Only"
+  },
+  "ownership": {
+    "landlord_developer": "WhiteFiber / Enovum MTL II LP",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": true,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-2042022",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "WhiteFiber Q3 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "WhiteFiber investor deck, p. 8",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026099424/ea030525701ex99-1.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 3 MW IT).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+    }
+  ],
+  "notes": "5 MW gross retrofit. Q3 filing anticipated construction starting in Q4 2026. Start unconfirmed. WhiteFiber is considering colocation or its own cloud.",
+  "sort_priority": 500
+}

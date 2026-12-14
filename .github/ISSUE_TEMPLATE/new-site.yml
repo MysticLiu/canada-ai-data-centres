@@ -1,0 +1,46 @@
+name: Nominate New Canadian AI Data Centre
+description: Submit a newly filed, under-construction, or operational AI data centre project in Canada with public primary evidence.
+title: "[New Site] "
+labels: ["new-site", "needs-verification"]
+body:
+  - type: input
+    id: project_name
+    attributes:
+      label: Project / Campus Name
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: City / Municipality, Province & Street Address (if disclosed)
+      placeholder: "e.g. Rocky View County, AB (Parcel / Industrial Park)"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Current Stage
+      options:
+        - Online
+        - Construction
+        - Planning & permits
+        - Proposed
+    validations:
+      required: true
+  - type: input
+    id: capacity
+    attributes:
+      label: Disclosed MW & Power Basis + Target COD (if disclosed)
+      placeholder: "e.g. 50 MW IT, Q3 2028 target COD"
+  - type: input
+    id: regulatory_id
+    attributes:
+      label: Regulatory / Utility Filing ID (if applicable)
+      placeholder: "e.g. AESO-P3100, IESO-2026-901, IAAC-91000"
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public Primary Source URLs
+      description: List one or more public links (government/utility filing preferred).
+    validations:
+      required: true

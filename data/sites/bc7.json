@@ -1,0 +1,125 @@
+{
+  "id": "bc7",
+  "name": "Upper Nicola · Bell AI Fabric",
+  "location": {
+    "city": "Nicola Lake",
+    "province": "BC",
+    "lat": 50.25,
+    "lon": -120.52,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Upper Nicola · Bell AI Fabric",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 300,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Upper Nicola Holdings LP or affiliate (proposed sublandlord)",
+    "compute_provider_tenant": "Bell Canada / iTel (proponents) · tenant undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "The proposed land lease includes a 5% revenue share subject to a minimum. Neither the minimum nor the applicable revenue is public.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "5% or minimum"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "First Nation Land Governance",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Upper Nicola · rent term sheet",
+        "url": "https://uppernicola.com/wp-content/uploads/2025/06/Term.Sheet_.-June-4-FINAL.pdf#page=1",
+        "tier": 1,
+        "kind": "First Nation Land Governance"
+      },
+      {
+        "title": "Upper Nicola · vote",
+        "url": "https://www.onefeather.ca/nations/uppernicola/elections/2025-land-use-survey",
+        "tier": 1,
+        "kind": "First Nation Land Governance"
+      },
+      {
+        "title": "Bell · project and power studies",
+        "url": "https://businessmarkets.bell.ca/upper-Nicola-info",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 300 MW Power).",
+      "source_url": "https://uppernicola.com/wp-content/uploads/2025/06/Term.Sheet_.-June-4-FINAL.pdf#page=1"
+    }
+  ],
+  "notes": "Members backed a land lease in July 2025. Proposed rent is the higher of a fixed minimum or 5% of qualifying Bell and iTel revenue. The 300 MW is a maximum request subject to grid studies. Separate from Merritt airport.",
+  "sort_priority": 500
+}

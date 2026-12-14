@@ -1,0 +1,119 @@
+{
+  "id": "ab38",
+  "name": "BW Velora · Redcliff",
+  "location": {
+    "city": "Redcliff",
+    "province": "AB",
+    "lat": 50.08,
+    "lon": -110.79,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "BW Velora · Redcliff",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1200,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "BW Velora (reported sponsor)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 4,
+    "verification_label": "Tier 4 · Third-Party / Secondary Estimate",
+    "capacity_verification_tier": 4,
+    "primary_filing_basis": "News / Market Report",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "AESO Connection Project List / AUC eFiling / Municipal Development Permit",
+    "review_month": "2026-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Medicine Hat News",
+        "url": "https://medicinehatnews.com/news/local-news/2026/09/12/mayor-mum-on-status-of-14-5b-redcliff-data-centre/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Evidence review",
+        "url": "https://albertadatacentrewatch.ca/projects/research-backlog/",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 4 · Third-Party / Secondary Estimate · 1200 MW Unspecified).",
+      "source_url": "https://medicinehatnews.com/news/local-news/2026/09/12/mayor-mum-on-status-of-14-5b-redcliff-data-centre/"
+    }
+  ],
+  "notes": "Early investor pitch only. The reported 1.2 GW is eventual potential. The mayor indicated the proposal lacked approval. No permit, financing or tenant was verified.",
+  "sort_priority": 500
+}

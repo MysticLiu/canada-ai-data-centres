@@ -1,0 +1,143 @@
+{
+  "id": "qc8",
+  "name": "TELUS Sovereign AI Factory",
+  "location": {
+    "city": "Rimouski",
+    "province": "QC",
+    "lat": 48.449,
+    "lon": -68.523,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "TELUS Sovereign AI Factory",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 504,
+    "gpu_type": "H200 (inferred)",
+    "gpu_estimated": true
+  },
+  "timeline": {
+    "target_cod_initial": "2025-Q3",
+    "target_cod_full": "2025-Q3",
+    "cod_year": 2025,
+    "cod_label": "Online (Sep 2025)",
+    "cod_status": "Commissioned"
+  },
+  "ownership": {
+    "landlord_developer": "TELUS (facility operator)",
+    "compute_provider_tenant": "TELUS",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "Roughly US$8.9m annual compute revenue at HIVE’s Québec benchmark of US$15m per 850 H100/H200 GPUs. TELUS prices and total fleet are undisclosed.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": 12781736,
+      "evidence": "GPU peer estimate",
+      "figure_type": "Estimate or proxy",
+      "original_amount": 8894117.65,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "TELUS sold-out update",
+        "url": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "TOP500 November",
+        "url": "https://www.top500.org/system/180403/",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "HPE XD670 specifications",
+        "url": "https://www.hpe.com/psnow/doc/a50004292enw",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "NVIDIA H200 architecture",
+        "url": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/08/CUDA-Programming-and-Optimization.pdf#page=4",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "HIVE Q2 FY27 revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "NVIDIA · H200 SXM maximum power",
+        "url": "https://www.nvidia.com/en-us/data-center/h200/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing).",
+      "source_url": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure"
+    }
+  ],
+  "notes": "Opened September 2025 and reported sold out in May 2026. TOP500’s 70,560 cores imply about 504 H200 GPUs in the tested system, assuming 63 XD670 nodes with 64 CPU cores and 8 × 132 GPU multiprocessors each. For scale, 504 H200 SXM cards at 700 W each imply 0.353 MW of GPU design power only. This excludes CPUs, cooling and other loads.",
+  "sort_priority": 15
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ab12",
+  "name": "Beacon · Indus",
+  "location": {
+    "city": "Indus, Rocky View County",
+    "province": "AB",
+    "lat": 50.92,
+    "lon": -113.78,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Beacon · Indus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1200,
+    "basis": "Facility",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Beacon Data Centers (developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Energy Regulator",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "AUC",
+        "id": "AUC-Indus-TPP",
+        "kind": "Provincial Energy Regulator",
+        "url": "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/"
+      },
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11492",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Beacon",
+        "url": "https://beacondatacenters.com/indus-campus/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Alberta Utilities Commission",
+        "url": "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/",
+        "tier": 1,
+        "kind": "Provincial Energy Regulator"
+      },
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 1200 MW Facility).",
+      "source_url": "https://beacondatacenters.com/indus-campus/"
+    }
+  ],
+  "notes": "Normal data centre demand. The regulator approved a separate 1,494 MW power plant with conditions in November. Data hall construction is unverified.",
+  "sort_priority": 500
+}

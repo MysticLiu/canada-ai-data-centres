@@ -1,0 +1,119 @@
+{
+  "id": "ab1",
+  "name": "Rayleus GPU cloud",
+  "location": {
+    "city": "Calgary",
+    "province": "AB",
+    "lat": 51.05,
+    "lon": -114.07,
+    "precision": "region"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Region only",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": true,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "Rayleus GPU cloud",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Undisclosed",
+    "compute_provider_tenant": "Rayleus",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "AESO Connection Project List / AUC eFiling / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Rayleus launch",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416258/0/en/rayleus-brings-canadian-owned-ai-compute-online-in-calgary-as-ottawa-commits-1-billion-to-sovereign-computing.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Rayleus",
+        "url": "https://rayleus.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416258/0/en/rayleus-brings-canadian-owned-ai-compute-online-in-calgary-as-ottawa-commits-1-billion-to-sovereign-computing.html"
+    }
+  ],
+  "notes": "The Blackwell Ultra B300 platform launched on December 7. Calgary is the service location. The host facility and fleet count are undisclosed.",
+  "sort_priority": 500
+}

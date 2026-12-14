@@ -1,0 +1,150 @@
+{
+  "id": "on7",
+  "name": "BUZZ HPC · GTA Gigafactory",
+  "location": {
+    "city": "Oakville",
+    "province": "ON",
+    "lat": 43.4675,
+    "lon": -79.6877,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "BUZZ HPC · GTA Gigafactory",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 240,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2028-Q1",
+    "target_cod_full": "2028-Q2",
+    "cod_year": 2028,
+    "cod_label": "Q1–H1 2028 (IESO / HIVE)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "HIVE Digital Technologies / BUZZ HPC",
+    "compute_provider_tenant": "Tenant pending · BUZZ HPC is the developer",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "HIVE targets US$360m of annual colocation revenue; its footnote derives this from ~200 MW IT at US$150/kW/month, while the slide shows a 240 MW IT design. It requires a tenant lease, which remains outstanding.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": 517356000,
+      "evidence": "Target · ~200 MW IT at US$150/kW-mo",
+      "figure_type": "Target or management case",
+      "original_amount": 360000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Town of Oakville",
+        "id": "Oakville-ICB-2026",
+        "kind": "Municipal Planning Review",
+        "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/"
+      },
+      {
+        "authority": "IESO",
+        "id": "IESO-2023-771",
+        "kind": "Grid Connection Assessment",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "HIVE · Q2 FY27",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=11",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "BUZZ · Oakville",
+        "url": "https://info.buzzhpc.ai/oakville-project",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Town of Oakville",
+        "url": "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "Data Trail · Ontario queue",
+        "url": "https://data.onthetrail.info/en/data-centre-power",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "HIVE · Revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 240 MW IT).",
+      "source_url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=11"
+    }
+  ],
+  "notes": "320 MW utility load (IESO file 2023-771, in connection process, Q1 2028) and 240 MW IT design. Oakville passed an interim control by-law on 11 August for up to one year and reported no formal data centre application. HIVE targets H1 2028.",
+  "sort_priority": 10
+}

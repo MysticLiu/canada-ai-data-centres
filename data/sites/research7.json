@@ -1,0 +1,119 @@
+{
+  "id": "research7",
+  "name": "SciNet · Trillium",
+  "location": {
+    "city": "Greater Toronto",
+    "province": "ON",
+    "lat": 43.7,
+    "lon": -79.4,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "SciNet · Trillium",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": 1.7,
+    "basis": "System",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 252,
+    "gpu_type": "H100",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Landlord undisclosed · University of Toronto owns the system",
+    "compute_provider_tenant": "SciNet",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SciNet · Specifications",
+        "url": "https://scinethpc.ca/trillium/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "BetaKit · GTA site",
+        "url": "https://betakit.com/inside-the-gta-facility-housing-one-of-canadas-most-powerful-supercomputers/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 1.7 MW System).",
+      "source_url": "https://scinethpc.ca/trillium/"
+    }
+  ],
+  "notes": "SciNet reports about 1.7 MW consumption across the CPU and GPU system, including 252 H100s. The building’s capacity and owner are undisclosed.",
+  "sort_priority": 500
+}

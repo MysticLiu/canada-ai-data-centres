@@ -1,0 +1,125 @@
+{
+  "id": "on19",
+  "name": "Steelport · potential AI campus",
+  "location": {
+    "city": "Hamilton",
+    "province": "ON",
+    "lat": 43.2557,
+    "lon": -79.8711,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Steelport · potential AI campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Slate Asset Management",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Steelport · project Q&A",
+        "url": "https://thesteelport.com/qa/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Global News · site power",
+        "url": "https://globalnews.ca/news/11966479/will-hamilton-hit-pause-on-data-centres-council-set-to-vote-on-moratorium/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "DCD · refusal",
+        "url": "https://www.datacenterdynamics.com/en/news/officials-in-hamilton-canada-deny-proposal-for-data-center/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://thesteelport.com/qa/"
+    }
+  ],
+  "notes": "A land severance refusal went to the Ontario Land Tribunal. No tenant is confirmed. The reported 200 MW grid request covers the wider industrial redevelopment, so no AI load is assigned.",
+  "sort_priority": 500
+}

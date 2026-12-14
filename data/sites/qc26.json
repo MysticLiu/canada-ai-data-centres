@@ -1,0 +1,119 @@
+{
+  "id": "qc26",
+  "name": "H100 cluster · area estimate",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.8139,
+    "lon": -71.208,
+    "precision": "region"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist · Region only",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": true,
+    "non_site": true,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "H100 cluster · area estimate",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": 2.8,
+    "basis": "Unspecified",
+    "mw_estimated": true,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 2000,
+    "gpu_type": "H100 (estimated)",
+    "gpu_estimated": true
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Unconfirmed",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 4,
+    "verification_label": "Tier 4 · Third-Party / Secondary Estimate",
+    "capacity_verification_tier": 4,
+    "primary_filing_basis": "Market Research Estimate",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2025-01",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Epoch AI via Flopper",
+        "url": "https://flopper.io/datacenter/quebec-2k-h100-cluster",
+        "tier": 4,
+        "kind": "Market Research Estimate"
+      },
+      {
+        "title": "Epoch AI via Scrutica",
+        "url": "https://scrutica.com/facilities/fac-epoch-gc-quebec-2k-h100-cluster",
+        "tier": 4,
+        "kind": "Market Research Estimate"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 4 · Third-Party / Secondary Estimate · 2.8 MW Unspecified).",
+      "source_url": "https://flopper.io/datacenter/quebec-2k-h100-cluster"
+    }
+  ],
+  "notes": "Epoch AI estimates 2,000 H100s and 2.8 MW from a January 2025 record. No building match or follow-up verification. May overlap other listed capacity. Included on the optional watchlist only.",
+  "sort_priority": 500
+}

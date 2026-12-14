@@ -1,0 +1,119 @@
+{
+  "id": "on2",
+  "name": "SPUR Park · Waterloo",
+  "location": {
+    "city": "Waterloo",
+    "province": "ON",
+    "lat": 43.4643,
+    "lon": -80.5204,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "SPUR Park · Waterloo",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 20,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "SPUR Innovation (owner-operator)",
+    "compute_provider_tenant": "SPUR",
+    "owner_operated": true
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "Owner-operated",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Owner-operated"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SPUR campus specifications",
+        "url": "https://spuric.com/datacenter",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "SPUR · Waterloo",
+        "url": "https://spurdc.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 20 MW Power).",
+      "source_url": "https://spuric.com/datacenter"
+    }
+  ],
+  "notes": "SPUR reports live B300s at the former BlackBerry headquarters and 20 MW of campus power. The GPU share is private. A further 20 MW described as committed is excluded.",
+  "sort_priority": 500
+}

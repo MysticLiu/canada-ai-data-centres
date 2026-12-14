@@ -1,0 +1,131 @@
+{
+  "id": "qc18",
+  "name": "Microsoft · L’Ancienne-Lorette",
+  "location": {
+    "city": "L’Ancienne-Lorette",
+    "province": "QC",
+    "lat": 46.799,
+    "lon": -71.353,
+    "precision": "municipality"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Microsoft · L’Ancienne-Lorette",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 120,
+    "basis": "IT",
+    "mw_estimated": true,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q1",
+    "target_cod_full": "2027-Q1",
+    "cod_year": 2027,
+    "cod_label": "Q1 2027 (Ph 1)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Microsoft (developer)",
+    "compute_provider_tenant": "Microsoft Azure",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 4,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Microsoft cloud and AI expansion",
+        "url": "https://news.microsoft.com/en-ca/2023/11/22/microsoft-expands-digital-footprint-in-quebec-with-usd500-million-investment-in-infrastructure-and-skilling-initiatives/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Project status",
+        "url": "https://local.microsoft.com/blog/lancienne-lorette-datacentre-construction-update/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Mordor Intelligence capacity estimates",
+        "url": "https://www.mordorintelligence.com/dci/canada-data-center-list",
+        "tier": 4,
+        "kind": "Market Research Estimate"
+      },
+      {
+        "title": "Colliers Q3 construction survey, p. 4",
+        "url": "https://www.collierscanada.com/-/media/files/canada/research/2026/q3/report--colliers-quebec-city-industrial-mr-2026q3-en.ashx?rev=5a4b6fa5bff24cd28af35890d7882c10&sc_lang=en-ca#page=4",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 120 MW IT).",
+      "source_url": "https://news.microsoft.com/en-ca/2023/11/22/microsoft-expands-digital-footprint-in-quebec-with-usd500-million-investment-in-infrastructure-and-skilling-initiatives/"
+    }
+  ],
+  "notes": "Colliers lists phase one under construction, targeting Q1 2027 completion. 120 MW is an external estimate based on four regional phases of 120 MW each. Microsoft has not disclosed AI load.",
+  "sort_priority": 500
+}

@@ -1,0 +1,138 @@
+{
+  "id": "other4",
+  "name": "Bell AI Fabric · Sherwood expansion",
+  "location": {
+    "city": "Sherwood (Regina)",
+    "province": "SK",
+    "lat": 50.38,
+    "lon": -104.61,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "other3",
+    "campus_group": "Bell AI Fabric · Sherwood Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 900,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Bell Canada (developer)",
+    "compute_provider_tenant": "Expansion tenants undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Government Filing / Notice",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-718940",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "BCE · Q3 MD&A",
+        "url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Bell · campus FAQ",
+        "url": "https://businessmarkets.bell.ca/regina/faq",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "MBC · federal review",
+        "url": "https://www.mbcradio.com/2026/12/federal-regulators-launch-new-review-of-bell-ai-expansion-following-standing-buffalo-pushback",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Province · framework approval",
+        "url": "https://www.saskatchewan.ca/government/news-and-media/2026/september/14/single-largest-private-sector-capital-investment-in-history-of-canada-through-bell-ais-saskatchewan",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 900 MW Power).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm"
+    }
+  ],
+  "notes": "The non-binding September agreement covers up to 900 MW of additional self-supplied capacity, bringing the campus ceiling to 1.2 GW. Conditions include environmental approvals. Federal officials are reviewing whether the expansion constitutes a separate project.",
+  "sort_priority": 500
+}

@@ -1,0 +1,138 @@
+{
+  "id": "other3",
+  "name": "Bell AI Fabric · Sherwood",
+  "location": {
+    "city": "Sherwood (Regina)",
+    "province": "SK",
+    "lat": 50.38,
+    "lon": -104.61,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI Fabric · Sherwood Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 300,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q2",
+    "target_cod_full": "2027-Q4",
+    "cod_year": 2027,
+    "cod_label": "H1 2027 (first hall)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Bell Canada",
+    "compute_provider_tenant": "Cerebras and CoreWeave",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "At full operation, Bell projects C$500M in annual facility revenue and C$400M in adjusted EBITDA. The revenue includes infrastructure services. Site-level sales for CoreWeave and Cerebras are private.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": 500000000,
+      "evidence": "Target · site revenue",
+      "figure_type": "Target or management case",
+      "original_amount": 500000000,
+      "original_currency": "CAD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Government Filing / Notice",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-718940",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "BCE · Q3 MD&A",
+        "url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "BCE · project call",
+        "url": "https://www.bce.ca/cs-assets/Bell_AI_Fabric_data_centre_in_Saskatchewan_conference_call-transcript.pdf-blt8a9c17fa418b7767",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "BCE · site economics",
+        "url": "https://www.bce.ca/cs-assets/Bell-AI-Fabric.pdf-blt3f7cbf3754b033a2#page=4",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Saskatchewan · Construction update",
+        "url": "https://www.saskatchewan.ca/government/news-and-media/2026/october/01/bell-ai-fabric",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 300 MW Power).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/718940/000071894026000014/a2026-q3xmda.htm"
+    }
+  ],
+  "notes": "All four first-phase buildings are under construction. Bell targets the first hall in H1 2027. The two tenants have contracted all 300 MW and will supply their own hardware. Their individual allocations are private.",
+  "sort_priority": 1
+}

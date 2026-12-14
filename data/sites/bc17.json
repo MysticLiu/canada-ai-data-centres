@@ -1,0 +1,113 @@
+{
+  "id": "bc17",
+  "name": "Lightning AI · Vancouver",
+  "location": {
+    "city": "Vancouver",
+    "province": "BC",
+    "lat": 49.28,
+    "lon": -123.12,
+    "precision": "region"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Region only",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": true,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "Lightning AI · Vancouver",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027",
+    "target_cod_full": "2027",
+    "cod_year": 2027,
+    "cod_label": "2027 launch",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Undisclosed",
+    "compute_provider_tenant": "Lightning AI",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Lightning AI · December 3 announcement",
+        "url": "https://lightning.ai/blog/lightning-ai-expands-to-canada-and-colorado-achieves-nvidia-exemplar-cloud",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://lightning.ai/blog/lightning-ai-expands-to-canada-and-colorado-achieves-nvidia-exemplar-cloud"
+    }
+  ],
+  "notes": "GPU cloud service scheduled for 2027. The host building is unnamed and could overlap another Vancouver entry. Fleet totals cover multiple countries and are excluded.",
+  "sort_priority": 500
+}

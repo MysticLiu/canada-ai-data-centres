@@ -1,0 +1,44 @@
+name: Submit Site Update or Primary Filing
+description: Report a stage change, regulatory filing (AESO/IESO/AUC/IAAC/Régie/Municipal), Target COD update, or correction for an existing record.
+title: "[Site Update] "
+labels: ["site-update", "needs-verification"]
+body:
+  - type: input
+    id: site_id
+    attributes:
+      label: Site ID
+      description: Record ID from the atlas (e.g., ab4, qc17, on7)
+      placeholder: ab4
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence_tier
+    attributes:
+      label: Primary Source Verification Tier
+      options:
+        - "Tier 1 · Regulatory / Utility Queue / Municipal Filing (IAAC, AESO, AUC, IESO, Régie, Municipal Permit)"
+        - "Tier 2 · Audited Securities Filing (SEC EDGAR, SEDAR+, Annual/Quarterly Report)"
+        - "Tier 3 · Proponent / Official Press Release"
+        - "Tier 4 · Third-Party Media / Market Report"
+    validations:
+      required: true
+  - type: input
+    id: regulatory_id
+    attributes:
+      label: Official Filing / Proceeding / Queue ID (if applicable)
+      placeholder: "e.g. AESO-P2935, IESO-2026-873, IAAC-90873, REGIE-R-4333-2026"
+  - type: input
+    id: source_url
+    attributes:
+      label: Public Source URL
+      description: Direct link to the public filing, utility table, permit, or disclosure.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What Changed?
+      description: Include updated stage, MW & basis (IT / Facility / Power), Target COD, parcel address, or corrections.
+    validations:
+      required: true

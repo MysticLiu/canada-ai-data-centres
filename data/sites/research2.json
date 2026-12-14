@@ -1,0 +1,113 @@
+{
+  "id": "research2",
+  "name": "Arbutus Research Cloud",
+  "location": {
+    "city": "Victoria",
+    "province": "BC",
+    "lat": 48.43,
+    "lon": -123.36,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Arbutus Research Cloud",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "University of Victoria (host)",
+    "compute_provider_tenant": "UVic / Digital Research Alliance of Canada",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "University of Victoria",
+        "url": "https://www.uvic.ca/systems/researchcomputing/about-us/arbutus/index.php",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.uvic.ca/systems/researchcomputing/about-us/arbutus/index.php"
+    }
+  ],
+  "notes": "Shared research cloud. UVic documents AI applications including the analysis of brain imaging data.",
+  "sort_priority": 500
+}

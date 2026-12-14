@@ -1,0 +1,119 @@
+{
+  "id": "on21",
+  "name": "STACK · TOR01A",
+  "location": {
+    "city": "Toronto (Scarborough)",
+    "province": "ON",
+    "lat": 43.77,
+    "lon": -79.25,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "STACK TOR01 Campus (Scarborough)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 8,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "STACK Infrastructure",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-05",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "STACK · TOR01 specifications",
+        "url": "https://www.stackinfra.com/locations/americas/toronto/tor01/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "CityNews · operating capacity",
+        "url": "https://toronto.citynews.ca/2026/05/22/concerns-raised-over-growing-number-of-data-centres-in-the-gta/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 8 MW IT).",
+      "source_url": "https://www.stackinfra.com/locations/americas/toronto/tor01/"
+    }
+  ],
+  "notes": "Operating building at the TOR01 campus. STACK markets the expansion for AI. No AI tenant or occupied GPU load is identified in this building.",
+  "sort_priority": 500
+}

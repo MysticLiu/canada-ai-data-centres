@@ -1,0 +1,131 @@
+{
+  "id": "bc13",
+  "name": "Uniserve · VAN-2",
+  "location": {
+    "city": "Vancouver (369 Terminal Ave)",
+    "province": "BC",
+    "lat": 49.2699,
+    "lon": -123.0955,
+    "precision": "parcel"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Uniserve · VAN-2",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026-Q4",
+    "target_cod_full": "2027",
+    "cod_year": 2026,
+    "cod_label": "Q4 2026 (initial 1 MW)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "369 Terminal Holdings Ltd.",
+    "compute_provider_tenant": "Uniserve Communications",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "Years 6–10 step up to C$335,742 before incentives. A city-level GPU deal is excluded from site revenue.",
+    "rent": {
+      "cad_yearly": 305220,
+      "evidence": "Base rent · years 1–5",
+      "figure_type": "Contract or lease",
+      "original_amount": 305220,
+      "original_currency": "CAD",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Uniserve · project update",
+        "url": "https://www.uniserve.com/about/newsroom/press-coverage/uniserve-provides-vancouver-data-centre-update-and-advances-canadian-digital-infrastructure-strategy",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Uniserve · lease note",
+        "url": "https://newsfile.moomoo.com/public/NN-PersistNoticeAttachment/7781/20260430/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2392641.pdf#page=16",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Uniserve · landlord",
+        "url": "https://uniserve.com/about/newsroom/press-coverage/uniserve-2mw-data-centre",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Uniserve · B300 agreement",
+        "url": "https://www.uniserve.com/about/newsroom/press-coverage/uniserve-signs-five-year-ai-compute-services-agreement-for-nvidia-b300-servers",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 1 MW Unspecified).",
+      "source_url": "https://www.uniserve.com/about/newsroom/press-coverage/uniserve-provides-vancouver-data-centre-update-and-advances-canadian-digital-infrastructure-strategy"
+    }
+  ],
+  "notes": "Initial 1 MW targeted for Q4 2026, expandable to 2 MW. Base rent on 10,174 sq ft is C$305,220/year for years 1–5 and C$335,742 for years 6–10 before incentives. A US$630k/year B300 minimum was announced for Vancouver, but the specific building is unconfirmed.",
+  "sort_priority": 500
+}

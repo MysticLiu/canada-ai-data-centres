@@ -1,0 +1,113 @@
+{
+  "id": "qc11",
+  "name": "Sovereign AI Research Hub",
+  "location": {
+    "city": "LaSalle, Montréal",
+    "province": "QC",
+    "lat": 45.43,
+    "lon": -73.632,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Sovereign AI Research Hub",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": 3,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Hypertec (campus sponsor)",
+    "compute_provider_tenant": "5C and Hypertec with Mila",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2025-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Hypertec, 5C and Mila",
+        "url": "https://hypertec.com/news/mila-5c-and-hypertec-announce-250-million-lasalle-campus-and-sovereign-ai-research-hub-to-strengthen-canadas-role-as-a-global-leader-in-ai-innovation",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 3 MW Unspecified).",
+      "source_url": "https://hypertec.com/news/mila-5c-and-hypertec-announce-250-million-lasalle-campus-and-sovereign-ai-research-hub-to-strengthen-canadas-role-as-a-global-leader-in-ai-innovation"
+    }
+  ],
+  "notes": "Up to 3 MW at the LaSalle campus. The partners announced a research hub, including access for start-ups. Opening and build status unverified.",
+  "sort_priority": 500
+}

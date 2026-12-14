@@ -1,0 +1,138 @@
+{
+  "id": "qc1",
+  "name": "WhiteFiber MTL-1",
+  "location": {
+    "city": "Montréal (3195 chemin de Bedford, Côte-des-Neiges)",
+    "province": "QC",
+    "lat": 45.4972,
+    "lon": -73.6205,
+    "precision": "parcel"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "WhiteFiber MTL-1",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 3,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Bedford Storage LP · WhiteFiber / Enovum operates",
+    "compute_provider_tenant": "14 customers, names undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "The annual base rent is C$407,244.60. Estimated WhiteFiber hosting revenue annualizes the residual after subtracting NC-1 (US$1.1M) and MTL-3 (about US$2.94M) from Q3 colocation sales of US$5.6M. The estimate is sensitive to FX and rounding.",
+    "rent": {
+      "cad_yearly": 407245,
+      "evidence": "Contract · Jun 2026 to May 2027",
+      "figure_type": "Contract or lease",
+      "original_amount": 407244.6,
+      "original_currency": "CAD",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": 9053730,
+      "evidence": "Estimated · Q3 residual",
+      "figure_type": "Estimate or proxy",
+      "original_amount": 6300000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-2042022",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "WhiteFiber Q3 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "WhiteFiber investor deck, p. 8",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026099424/ea030525701ex99-1.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Bedford lease §5.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390025063338/ea024838201ex10-3_white.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Lease amendments",
+        "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390025063338/ea024838201ex10-4_white.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 3 MW IT).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm"
+    }
+  ],
+  "notes": "4 MW gross and 3 MW IT. WhiteFiber reports all capacity contracted. Its multitenant colocation revenue is separate from the rent it pays Bedford. The customer mix and AI share are private.",
+  "sort_priority": 6
+}

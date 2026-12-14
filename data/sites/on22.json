@@ -1,0 +1,126 @@
+{
+  "id": "on22",
+  "name": "STACK · TOR01B",
+  "location": {
+    "city": "Toronto (Scarborough)",
+    "province": "ON",
+    "lat": 43.77,
+    "lon": -79.25,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "on21",
+    "campus_group": "STACK TOR01 Campus (Scarborough)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 24,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "STACK Infrastructure",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "City of Toronto",
+        "id": "2026.MM43.75",
+        "kind": "Municipal Council Motion",
+        "url": "https://secure.toronto.ca/council/agenda-item.do?item=2026.MM43.75"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "STACK · TOR01 specifications",
+        "url": "https://www.stackinfra.com/locations/americas/toronto/tor01/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "City of Toronto · council motion",
+        "url": "https://secure.toronto.ca/council/agenda-item.do?item=2026.MM43.75",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 24 MW IT).",
+      "source_url": "https://www.stackinfra.com/locations/americas/toronto/tor01/"
+    }
+  ],
+  "notes": "One of two proposed 24 MW buildings. The city is reviewing the expansion. Total campus design is 56 MW including the original 8 MW. No AI tenant is confirmed.",
+  "sort_priority": 500
+}

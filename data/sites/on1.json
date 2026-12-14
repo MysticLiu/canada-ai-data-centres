@@ -1,0 +1,131 @@
+{
+  "id": "on1",
+  "name": "DeepInfra · Toronto inference cloud",
+  "location": {
+    "city": "Toronto",
+    "province": "ON",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Hosted",
+    "watchlist": false,
+    "hosted": true,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "hosted_deployment",
+    "parent_campus_id": null,
+    "campus_group": "DeepInfra · Toronto inference cloud",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Hosted GPU deployment may overlap capacity counted at the host colocation facility"
+  },
+  "capacity": {
+    "mw": 1.7,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": 1000,
+    "gpu_type": "B300 · announced minimum",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "eStruxture (host) · building undisclosed",
+    "compute_provider_tenant": "DeepInfra",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "Illustration for 1,000 B300s using HIVE’s US$20M annual target for a 504-GPU Québec B300 deployment. DeepInfra bills for inference. Its realized API revenue and utilization could differ materially.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": 57027778,
+      "evidence": "GPU rental equivalent",
+      "figure_type": "Estimate or proxy",
+      "original_amount": 39682539.68,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "DeepInfra announcement",
+        "url": "https://www.globenewswire.com/news-release/2026/07/08/3324125/0/en/DeepInfra-Expands-AI-Inference-Capacity-with-First-International-Data-Center-in-Toronto.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "DeepInfra · GPU deployment",
+        "url": "https://deepinfra.com/blog/prompt-cache-hit-rate-ai-agents",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "HIVE · Revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Data Center Dynamics · host confirmation",
+        "url": "https://www.datacenterdynamics.com/en/news/deepinfra-deploys-ai-inference-cloud-in-toronto-canada-data-center/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 1.7 MW Unspecified).",
+      "source_url": "https://www.globenewswire.com/news-release/2026/07/08/3324125/0/en/DeepInfra-Expands-AI-Inference-Capacity-with-First-International-Data-Center-in-Toronto.html"
+    }
+  ],
+  "notes": "Opened in July. DeepInfra owns the GPU infrastructure and reports more than 1,000 NVIDIA B300s. The count uses 1,000 as a floor. API billing may differ from bare GPU rental.",
+  "sort_priority": 13
+}

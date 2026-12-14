@@ -1,0 +1,150 @@
+{
+  "id": "bc5",
+  "name": "Bell AI Fabric · Merritt 1",
+  "location": {
+    "city": "Merritt (3998 Airport Rd)",
+    "province": "BC",
+    "lat": 50.122,
+    "lon": -120.747,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI Fabric · Merritt Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 6.5,
+    "basis": "Facility",
+    "mw_estimated": false,
+    "site_it_override_mw": 5,
+    "treat_as_gross": false,
+    "gpu_count": 4320,
+    "gpu_type": "GB200 / GB300 · across campus",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "TrueNorth (shell) / Bell Canada (colocation)",
+    "compute_provider_tenant": "BUZZ HPC / HIVE · Bell AI Fabric",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "Bell’s inferred colocation revenue is approximately US$3M per quarter. It is not a disclosed figure: it spreads the roughly US$116M increase in HIVE’s undiscounted operating lease commitments (US$16.3M at March 2026 to US$132.1M at September 2026) over the ten-year 5 MW Merritt agreement signed 13 March 2026. Other leases may contribute. The upstream TrueNorth rent is private. Across both phases BUZZ reports US$75M ARR for Cohere via Bell (US$225M over three years) and US$70M for an enterprise client (US$350M over five years). Both deployments were pending in the Q2 FY27 update. No phase split was provided.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": 17245200,
+      "evidence": "Bell · lease expense proxy",
+      "figure_type": "Estimate or proxy",
+      "original_amount": 12000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": 208379500,
+      "evidence": "BUZZ · campus contracts",
+      "figure_type": "Contract or lease",
+      "original_amount": 145000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-1720424",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "TrueNorth · project status",
+        "url": "https://tnsiinc.com/our-projects/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Business in Vancouver · shell leases",
+        "url": "https://www.castanetkamloops.net/news/BC/640318/Bell-leases-B-C-AI-sites-from-company-led-by-exec-s-father",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "HIVE · September 10-Q, notes 8 and MD&A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "HIVE · Q2 FY27, pp. 14–15",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=14",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Bell · national footprint",
+        "url": "https://businessmarkets.bell.ca/economic-impact",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Bell · gross power",
+        "url": "https://explore.business.bell.ca/news-and-events/buzz-hpc-partnership-advances-sovereign-accelerated-gpu-infrastructure-merritt-bc",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 6.5 MW Facility).",
+      "source_url": "https://tnsiinc.com/our-projects/"
+    }
+  ],
+  "notes": "TrueNorth delivered the shell in March. The initial BUZZ lease covers 5 MW IT. The second building is listed separately.",
+  "sort_priority": 5
+}

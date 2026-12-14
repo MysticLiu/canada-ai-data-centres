@@ -1,0 +1,119 @@
+{
+  "id": "qc15",
+  "name": "Vantage QC24",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.8139,
+    "lon": -71.208,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "qc16",
+    "campus_group": "Vantage QC2 Campus (Québec City)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 32,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q1",
+    "target_cod_full": "2027-Q1",
+    "cod_year": 2027,
+    "cod_label": "Early 2027",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Vantage Data Centers",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Vantage expansion",
+        "url": "https://www.newswire.ca/news-releases/vantage-data-centers-invests-500-million-cad-to-drive-economic-growth-sustainability-and-innovation-in-quebec-825466892.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Colliers Q3 construction survey, p. 4",
+        "url": "https://www.collierscanada.com/-/media/files/canada/research/2026/q3/report--colliers-quebec-city-industrial-mr-2026q3-en.ashx?rev=5a4b6fa5bff24cd28af35890d7882c10&sc_lang=en-ca#page=4",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 32 MW IT).",
+      "source_url": "https://www.newswire.ca/news-releases/vantage-data-centers-invests-500-million-cad-to-drive-economic-growth-sustainability-and-innovation-in-quebec-825466892.html"
+    }
+  ],
+  "notes": "Fourth facility for cloud and AI demand. Target opening in early 2027 would take the campus to 86 MW. No AI allocation disclosed.",
+  "sort_priority": 500
+}

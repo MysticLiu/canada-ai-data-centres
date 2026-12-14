@@ -1,0 +1,131 @@
+{
+  "id": "research0",
+  "name": "Cedar Centre · Fir",
+  "location": {
+    "city": "Burnaby",
+    "province": "BC",
+    "lat": 49.25,
+    "lon": -122.96,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Cedar Centre · Fir",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 640,
+    "gpu_type": "H100",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Simon Fraser University (host)",
+    "compute_provider_tenant": "SFU / Digital Research Alliance of Canada",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SFU · Fir",
+        "url": "https://hep.phys.sfu.ca/computing.html",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "SFU · Cedar centre",
+        "url": "https://www.sfu.ca/research/institutes-centres-facilities/other-facilities/supercomputer-cedar/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "NVIDIA · H100 SXM maximum power",
+        "url": "https://www.nvidia.com/en-us/data-center/h100/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Alliance · Fir specifications",
+        "url": "https://alliancecan.ca/en/latest/news/supercomputer-fir-now-fully-operational",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://hep.phys.sfu.ca/computing.html"
+    }
+  ],
+  "notes": "National research system with 640 H100 GPUs. The site also supports CPU workloads. For scale, 640 H100 SXM cards at 700 W each imply 0.448 MW of GPU design power only. This excludes CPUs, cooling and other loads.",
+  "sort_priority": 500
+}

@@ -1,0 +1,132 @@
+{
+  "id": "ab5",
+  "name": "AHI · Blindman Industrial Park",
+  "location": {
+    "city": "Red Deer County",
+    "province": "AB",
+    "lat": 52.35,
+    "lon": -113.78,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "AHI · Blindman Industrial Park",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 10,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027",
+    "target_cod_full": "2027",
+    "cod_year": 2027,
+    "cod_label": "2027 (10 MW halls)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Havenz Smart Communities (developer)",
+    "compute_provider_tenant": "Tenant to supply GPUs",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Major Projects Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11890",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Havenz",
+        "url": "https://www.havenz.ai/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "AHI",
+        "url": "https://www.ahicampus.com/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 10 MW Power).",
+      "source_url": "https://www.havenz.ai/"
+    }
+  ],
+  "notes": "Havenz reports construction of its first 10 MW on-site generation phase, and the provincial registry lists the project as under construction. Red Deer County approved the discretionary use with conditions in October 2025. It markets 10 MW halls with delivery targeted for 2027. Installed IT and tenants remain unconfirmed.",
+  "sort_priority": 500
+}

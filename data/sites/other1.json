@@ -1,0 +1,119 @@
+{
+  "id": "other1",
+  "name": "Bell AI Fabric · Rosser expansion",
+  "location": {
+    "city": "Rosser (Winnipeg)",
+    "province": "MB",
+    "lat": 49.95,
+    "lon": -97.25,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "other0",
+    "campus_group": "Bell AI Fabric · Rosser Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 8.5,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027",
+    "target_cod_full": null,
+    "cod_year": 2027,
+    "cod_label": "2027 (expansion sections)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Bell Canada (colocation landlord)",
+    "compute_provider_tenant": "Expansion allocation undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 4,
+    "verification_label": "Tier 4 · Third-Party / Secondary Estimate",
+    "capacity_verification_tier": 4,
+    "primary_filing_basis": "News / Market Report",
+    "has_secondary_estimate": true,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Manitoba Hydro / Manitoba PUB / Municipal Planning",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Bell statement · Global News",
+        "url": "https://globalnews.ca/news/12175993/rosser-bell-data-centre-14-megawatts/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Winnipeg Free Press · permits",
+        "url": "https://www.winnipegfreepress.com/business/2026/04/29/bell-data-centre-under-construction-in-rosser",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 4 · Third-Party / Secondary Estimate · 8.5 MW Power).",
+      "source_url": "https://globalnews.ca/news/12175993/rosser-bell-data-centre-14-megawatts/"
+    }
+  ],
+  "notes": "Bell says the site is approved for 14 MW in total. This entry covers only the 8.5 MW increase over 5.5 MW already served. Additional sections are expected in 2027, with no full build date.",
+  "sort_priority": 500
+}

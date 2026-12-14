@@ -1,0 +1,119 @@
+{
+  "id": "research13",
+  "name": "Siku · ACENET",
+  "location": {
+    "city": "St. John’s",
+    "province": "NL",
+    "lat": 47.56,
+    "lon": -52.71,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Siku · ACENET",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Memorial University (host)",
+    "compute_provider_tenant": "ACENET / Memorial University",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "ACENET · Siku",
+        "url": "https://wiki.ace-net.ca/Siku.html",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "ACENET · Infrastructure",
+        "url": "https://ace-net.ca/infrastructure.html",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://wiki.ace-net.ca/Siku.html"
+    }
+  ],
+  "notes": "Atlantic regional HPC system. The operator documents GPU service for AI and other scientific computing workloads.",
+  "sort_priority": 500
+}

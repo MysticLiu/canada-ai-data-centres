@@ -1,0 +1,119 @@
+{
+  "id": "qc6",
+  "name": "BUZZ HPC · Québec City",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.8139,
+    "lon": -71.208,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Hosted",
+    "watchlist": false,
+    "hosted": true,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "hosted_deployment",
+    "parent_campus_id": null,
+    "campus_group": "BUZZ HPC · Québec City",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Hosted GPU deployment may overlap capacity counted at the host colocation facility"
+  },
+  "capacity": {
+    "mw": 0.7,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Undisclosed colocation host",
+    "compute_provider_tenant": "BUZZ HPC / HIVE",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "Estimated US$5m per year. HIVE reports US$15m ARR across Québec’s two operating sites. Allocated by hosted MW, assuming equal revenue density. Excludes the US$20m B300 target.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": 7185500,
+      "evidence": "Estimated · share of Québec ARR",
+      "figure_type": "Estimate or proxy",
+      "original_amount": 5000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": false,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "HIVE Q2 FY27 10-Q",
+        "url": "https://www.hivedigitaltechnologies.com/static/hivesite/filings/000106299326005842/form10q.htm",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "HIVE Q2 FY27 revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 0.7 MW Unspecified).",
+      "source_url": "https://www.hivedigitaltechnologies.com/static/hivesite/filings/000106299326005842/form10q.htm"
+    }
+  ],
+  "notes": "Hosted allocation in HIVE’s September filing. The building may overlap another facility shown. HIVE reports 850 H100/H200 GPUs across Québec. An additional B300 deployment is recorded at the provincial level.",
+  "sort_priority": 500
+}

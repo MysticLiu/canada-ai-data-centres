@@ -1,0 +1,125 @@
+{
+  "id": "bc12",
+  "name": "Westbank · 150 West Georgia",
+  "location": {
+    "city": "Vancouver (150 West Georgia St)",
+    "province": "BC",
+    "lat": 49.28,
+    "lon": -123.109,
+    "precision": "parcel"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Westbank · 150 West Georgia",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 39,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Westbank / Allied Properties REIT (project partners)",
+    "compute_provider_tenant": "Undisclosed · TELUS withdrew",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Allied · project and power",
+        "url": "https://alliedreit.com/wp-content/uploads/2026/02/Allied_Q4-2025-PressRelease_February-10-2026-FINAL-Typeset.pdf#page=5",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "MobileSyrup · November update",
+        "url": "https://mobilesyrup.com/2026/11/16/telus-ditching-westbanks-two-vancouver-ai-data-centre-projects",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "DCD · TELUS withdrawal",
+        "url": "https://www.datacenterdynamics.com/en/news/telus-abandons-its-vancouver-ai-data-center-development-plans/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 39 MW Power).",
+      "source_url": "https://alliedreit.com/wp-content/uploads/2026/02/Allied_Q4-2025-PressRelease_February-10-2026-FINAL-Typeset.pdf#page=5"
+    }
+  ],
+  "notes": "Allied reported a BC Hydro commitment of 39 MW, a path to 50 MW and potential for 100 MW for a 10-storey AI data centre. Zoning permits the use. Allied describes integration with Creative Energy’s district heating grid and an aim to sell a major portion of the site to an unnamed Canadian operator. Replacement compute partner unnamed after TELUS withdrew.",
+  "sort_priority": 500
+}

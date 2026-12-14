@@ -1,0 +1,138 @@
+{
+  "id": "on12",
+  "name": "N49 Digital · Ontario",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "ON",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist · Unmapped",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "N49 Digital · Ontario",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1000,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2028-Q3",
+    "target_cod_full": "2028-Q3",
+    "cod_year": 2028,
+    "cod_label": "Q3 2028 (IESO queue)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "N49 Digital (grid applicant)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Office of the Commissioner of Lobbying",
+        "id": "OCL-389207",
+        "kind": "Federal Lobbying Registry",
+        "url": "https://www.lobbycanada.gc.ca/app/secure/ocl/lrs/do/vwRg?cno=389207&regId=1000539"
+      },
+      {
+        "authority": "IESO",
+        "id": "IESO-2026-885",
+        "kind": "Grid Connection Assessment",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Data Trail · Ontario queue",
+        "url": "https://data.onthetrail.info/en/data-centre-power",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "IESO applications",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "Federal lobbying registry",
+        "url": "https://www.lobbycanada.gc.ca/app/secure/ocl/lrs/do/vwRg?cno=389207&regId=1000539",
+        "tier": 1,
+        "kind": "Federal Lobbying Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 1000 MW Power).",
+      "source_url": "https://data.onthetrail.info/en/data-centre-power"
+    }
+  ],
+  "notes": "IESO file 2026-885 requests 1 GW for Q3 2028. Lobbying records connect N49 to AI-grade infrastructure. The allocation to AI, site and commercial commitments remain unclear.",
+  "sort_priority": 500
+}

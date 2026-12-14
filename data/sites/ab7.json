@@ -1,0 +1,119 @@
+{
+  "id": "ab7",
+  "name": "Bitdeer Fox Creek",
+  "location": {
+    "city": "Fox Creek",
+    "province": "AB",
+    "lat": 54.39,
+    "lon": -116.8,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bitdeer Fox Creek",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 101,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q4",
+    "target_cod_full": "2027-Q4",
+    "cod_year": 2027,
+    "cod_label": "Q4 2027 energization",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Bitdeer",
+    "compute_provider_tenant": "No AI provider confirmed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Bitdeer Q3 filing",
+        "url": "https://bitdeer.gcs-web.com/static-files/7816da45-765a-4e28-aa9b-284b6a08c850#page=8",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Investor update",
+        "url": "https://ir.bitdeer.com/static-files/3e46c1dd-17e2-4d18-809b-2f19299eeec1#page=1",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 101 MW Power).",
+      "source_url": "https://bitdeer.gcs-web.com/static-files/7816da45-765a-4e28-aa9b-284b6a08c850#page=8"
+    }
+  ],
+  "notes": "Construction of the approved 101 MW on-site gas plant began in June 2026, with a 99 MW grid interconnection. Energization is targeted for Q4 2027. Initial use is crypto mining. The design allows future AI conversion with no committed AI load, so it stays on the watchlist.",
+  "sort_priority": 500
+}

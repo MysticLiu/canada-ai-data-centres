@@ -1,0 +1,119 @@
+{
+  "id": "qc4",
+  "name": "QScale Q01 · Building B",
+  "location": {
+    "city": "Lévis",
+    "province": "QC",
+    "lat": 46.8033,
+    "lon": -71.1779,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "qc3",
+    "campus_group": "QScale Q01 Campus (Lévis)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 60,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "QScale (Goldman Sachs Alternatives portfolio)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-06",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "QScale campus specifications",
+        "url": "https://www.qscale.com/q01-campus",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "QScale Building B",
+        "url": "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 60 MW IT).",
+      "source_url": "https://www.qscale.com/q01-campus"
+    }
+  ],
+  "notes": "Construction confirmed in June. The 60 MW IT addition forms part of the 114 MW IT campus plan, with 142 MW of utility power. Tenant allocations are undisclosed.",
+  "sort_priority": 500
+}

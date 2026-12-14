@@ -1,0 +1,125 @@
+{
+  "id": "bc10",
+  "name": "TELUS · Sovereign AI Factory",
+  "location": {
+    "city": "Kamloops",
+    "province": "BC",
+    "lat": 50.67,
+    "lon": -120.33,
+    "precision": "municipality"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "TELUS · Sovereign AI Factory",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 20,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2028-Q4",
+    "target_cod_full": "2028-Q4",
+    "cod_year": 2028,
+    "cod_label": "End-2028 (20 MW target)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "TELUS (operator) · separate landlord undisclosed",
+    "compute_provider_tenant": "TELUS",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "MobileSyrup · November update",
+        "url": "https://mobilesyrup.com/2026/11/16/telus-ditching-westbanks-two-vancouver-ai-data-centre-projects",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "DCD · TELUS withdrawal",
+        "url": "https://www.datacenterdynamics.com/en/news/telus-abandons-its-vancouver-ai-data-center-development-plans/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "TELUS · expansion",
+        "url": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 20 MW Unspecified).",
+      "source_url": "https://mobilesyrup.com/2026/11/16/telus-ditching-westbanks-two-vancouver-ai-data-centre-projects"
+    }
+  ],
+  "notes": "Expansion of an existing data centre. TELUS confirmed a 20 MW total target by end-2028, continuing after it exited the Vancouver projects. No confirmation of full AI commissioning.",
+  "sort_priority": 500
+}

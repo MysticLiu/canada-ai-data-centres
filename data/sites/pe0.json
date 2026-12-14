@@ -1,0 +1,119 @@
+{
+  "id": "pe0",
+  "name": "Other Edge · GPU cloud",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "PE",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Unmapped",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "Other Edge · GPU cloud",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 16,
+    "gpu_type": "H100 / RTX PRO 6000",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Landlord undisclosed · Other Edge owns the servers",
+    "compute_provider_tenant": "Other Edge AI",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "At posted prices of $1.80 and $2.60 per GPU-hour for the two machines, 70% paid utilization would imply about $216,000 a year in marketplace billings before fees. This is an illustration in listed dollars. The currency is unspecified on the operator page.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "See currency note"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "PEI IRAC / Maritime Electric / Municipal Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Other Edge · Operating location",
+        "url": "https://www.otheredge.ai/ai-compute-access-fund/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Other Edge · Hardware and pricing",
+        "url": "https://www.otheredge.ai/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://www.otheredge.ai/ai-compute-access-fund/"
+    }
+  ],
+  "notes": "The operator locates two eight-GPU machines in Prince Edward Island. Four more servers in preparation are excluded. No host address or power rating was provided.",
+  "sort_priority": 500
+}

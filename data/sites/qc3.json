@@ -1,0 +1,125 @@
+{
+  "id": "qc3",
+  "name": "QScale Q01 · Building A",
+  "location": {
+    "city": "Lévis",
+    "province": "QC",
+    "lat": 46.8033,
+    "lon": -71.1779,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "QScale Q01 Campus (Lévis)",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 54,
+    "basis": "IT",
+    "mw_estimated": true,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "QScale (Goldman Sachs Alternatives portfolio)",
+    "compute_provider_tenant": "HPE AI Cloud and other tenants",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
+    "review_month": "2026-10",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "QScale campus specifications",
+        "url": "https://www.qscale.com/q01-campus",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "QScale Building B",
+        "url": "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Open Compute assessment",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/10/OCP-Ready-v1-Site-Assessment-v1.0-rev1.5-QScale-Q01.pdf#page=1",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 54 MW IT).",
+      "source_url": "https://www.qscale.com/q01-campus"
+    }
+  ],
+  "notes": "Estimated design capacity of 54 MW IT from 114 MW campus IT less 60 MW in Building B. HPE is live. Commissioned load for all of A is unverified. The 142 MW utility figure covers both buildings.",
+  "sort_priority": 11
+}

@@ -1,0 +1,132 @@
+{
+  "id": "on13",
+  "name": "Algoma · Red Jar",
+  "location": {
+    "city": "Sault Ste. Marie",
+    "province": "ON",
+    "lat": 46.5219,
+    "lon": -84.3461,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Algoma · Red Jar",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 400,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2029-Q4",
+    "target_cod_full": "2029-Q4",
+    "cod_year": 2029,
+    "cod_label": "Q4 2029 (IESO queue)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "Algoma Steel (site) / Red Jar Energy Partners (developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "IESO",
+        "id": "IESO-2026-881",
+        "kind": "Grid Connection Assessment",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SooToday · proponent statements",
+        "url": "https://www.sootoday.com/local-news/400mw-data-centre-proposed-for-algoma-region-12708207",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Data Trail · Ontario queue",
+        "url": "https://data.onthetrail.info/en/data-centre-power",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "IESO applications",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 400 MW Power).",
+      "source_url": "https://www.sootoday.com/local-news/400mw-data-centre-proposed-for-algoma-region-12708207"
+    }
+  ],
+  "notes": "IESO file 2026-881 is under assessment, with Q4 2029 shown in the queue. The companies confirmed the AI proposal. The grid application does not establish approval or a final investment decision.",
+  "sort_priority": 500
+}

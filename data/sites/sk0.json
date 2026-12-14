@@ -1,0 +1,119 @@
+{
+  "id": "sk0",
+  "name": "SaskTel · GPU as a Service",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "SK",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use · Unmapped",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "SaskTel · GPU as a Service",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "SaskTel (host) · building undisclosed",
+    "compute_provider_tenant": "SaskTel",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SaskTel · Service",
+        "url": "https://www.sasktel.com/business/cloud/cloud-hosting",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "SaskTel · Annual report",
+        "url": "https://www.sasktel.com/wps/wcm/connect/f2fba447-b33e-4302-bdb3-25b401b087d6/2025-2026-Annual-Report.pdf?CVID=pXRT2uM&MOD=AJPERES#page=10",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing).",
+      "source_url": "https://www.sasktel.com/business/cloud/cloud-hosting"
+    }
+  ],
+  "notes": "SaskTel confirms a commercial NVIDIA GPU offering within Saskatchewan and identifies Precision AI as its first customer. It does not specify which data centre serves the deployment.",
+  "sort_priority": 500
+}

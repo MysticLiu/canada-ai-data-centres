@@ -1,0 +1,65 @@
+[
+  {
+    "id": "chg-2026-12-13-living-registry",
+    "date": "2026-12-13",
+    "type": "registry",
+    "site_id": null,
+    "title": "Living Registry v2.0: Primary-Filing Hierarchy, Deduplication & 2026–2032 Ramp",
+    "summary": "Migrated all 152 records into individual versioned JSON files under data/sites/ with automated schema validation, Tier 1–4 evidence grading, extracted regulatory filing IDs (IAAC, AESO, AUC, IESO, Régie, SEC, Municipal), parent-campus deduplication, coordinate precision tags, Target COD timelines, and public RSS/JSON feeds.",
+    "source_url": "https://github.com/MysticLiu/canada-ai-data-centres"
+  },
+  {
+    "id": "chg-2026-12-11-everwind-epc",
+    "date": "2026-12-11",
+    "type": "milestone",
+    "site_id": "other8",
+    "title": "EverWind Point Tupper (Phase 1) awards 95 MW EPC contract to Hypertec & Kiewit",
+    "summary": "Confirmed construction-phase EPC award for the 95 MW first phase anchored by Anthropic’s 20-year lease, targeting late 2027 commercial operation.",
+    "source_url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419799/0/en/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus.html"
+  },
+  {
+    "id": "chg-2026-12-11-guelph-funding",
+    "date": "2026-12-11",
+    "type": "filing",
+    "site_id": "on18",
+    "title": "Province of Ontario announces C$4M AI upgrade for Guelph Data Centre",
+    "summary": "Government of Ontario announced advanced computing funding at its existing provincial facility under Ontario’s AI industrial strategy.",
+    "source_url": "https://news.ontario.ca/en/release/1008395/ontario_unlocking_the_full_potential_of_provinces_guelph_data_centre"
+  },
+  {
+    "id": "chg-2026-12-07-spruce-lake-iaac",
+    "date": "2026-12-07",
+    "type": "filing",
+    "site_id": "other7",
+    "title": "IAAC determines Spruce Lake AI Data Centre (IAAC-90762) does not warrant federal designation",
+    "summary": "Federal Impact Assessment Agency declined federal designation for the 390 MW Lorneville campus; provincial review under NB EIA 1663 remains required.",
+    "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA"
+  },
+  {
+    "id": "chg-2026-12-07-rayleus-launch",
+    "date": "2026-12-07",
+    "type": "stage_change",
+    "site_id": "ab1",
+    "title": "Rayleus brings Blackwell Ultra B300 GPU cloud online in Calgary",
+    "summary": "Canadian-owned sovereign GPU cloud launched in Calgary; host colocation building and fleet count remain undisclosed (marked Region-only, excluded from physical facility rollups).",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416258/0/en/rayleus-brings-canadian-owned-ai-compute-online-in-calgary-as-ottawa-commits-1-billion-to-sovereign-computing.html"
+  },
+  {
+    "id": "chg-2026-11-28-meta-sturgeon-iaac",
+    "date": "2026-11-28",
+    "type": "filing",
+    "site_id": "ab3",
+    "title": "IAAC confirms substantial physical work at Meta Sturgeon Data Centre (IAAC-90873)",
+    "summary": "Federal registry verified active construction progress on Meta’s 1,000 MW campus commitment (C$13B+ capital investment) in Sturgeon County, Alberta.",
+    "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90873"
+  },
+  {
+    "id": "chg-2026-11-20-auc-approvals",
+    "date": "2026-11-20",
+    "type": "filing",
+    "site_id": "ab12",
+    "title": "AUC grants conditional thermal power plant approvals for Beacon Indus & Mihta Askiy",
+    "summary": "Alberta Utilities Commission issued conditional generation approvals for Beacon Indus (1,494 MW power / 1,200 MW facility) and Mihta Askiy (650 MW, Woodland Cree majority JV).",
+    "source_url": "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/"
+  }
+]

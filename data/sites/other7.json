@@ -1,0 +1,144 @@
+{
+  "id": "other7",
+  "name": "Spruce Lake AI Data Centre",
+  "location": {
+    "city": "Saint John (Lorneville)",
+    "province": "NB",
+    "lat": 45.21,
+    "lon": -66.16,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Spruce Lake AI Data Centre",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 390,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Beacon New Brunswick and VoltaGrid (proponents)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Government Filing / Notice",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "New Brunswick DELG",
+        "id": "NB-EIA-1663",
+        "kind": "Provincial Environmental Assessment",
+        "url": "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html"
+      },
+      {
+        "authority": "IAAC",
+        "id": "IAAC-90762",
+        "kind": "Federal Impact Assessment",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "New Brunswick · EIA 1663",
+        "url": "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      },
+      {
+        "title": "Federal assessment registry",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA",
+        "tier": 1,
+        "kind": "Federal Impact Assessment"
+      },
+      {
+        "title": "Spruce Lake · power plan",
+        "url": "https://www.sjdatacentre.ca/power-reliability",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Registration · project description",
+        "url": "https://saintjohn.stopthedatacentre.ca/media/docs/saint-john-new-brunswick/lorneville-eia-1663-registration.pdf#page=16",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 390 MW Power).",
+      "source_url": "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html"
+    }
+  ],
+  "notes": "Four proposed halls would draw up to 200 MW from the grid and up to 190 MW from VoltaGrid on-site generation, 390 MW at full build. Provincial environmental review (EIA 1663) began in April. On 7 December the federal agency decided the project does not warrant designation for federal assessment; provincial approval is still required.",
+  "sort_priority": 500
+}

@@ -1,0 +1,119 @@
+{
+  "id": "research14",
+  "name": "NAISC · Eastern proposal",
+  "location": {
+    "city": "Kingston",
+    "province": "ON",
+    "lat": 44.23,
+    "lon": -76.48,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "NAISC · Eastern proposal",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Landlord undecided · Queen’s University sponsor",
+    "compute_provider_tenant": "Queen’s University (proposed)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SFU · Proposal status",
+        "url": "https://www.sfu.ca/president/statements/board-reports/2026/president-s-report---september-board-meeting.html",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "Queen’s · Two-site plan",
+        "url": "https://www.queensu.ca/gazette/stories/queen-s-and-simon-fraser-university-partner-strengthen-canada-s-supercomputing-capabilities",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.sfu.ca/president/statements/board-reports/2026/president-s-report---september-board-meeting.html"
+    }
+  ],
+  "notes": "Joint federal funding bid with Bell support. In November SFU reported due diligence in progress. Queen’s would build and operate the Kingston system.",
+  "sort_priority": 500
+}

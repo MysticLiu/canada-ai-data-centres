@@ -1,0 +1,156 @@
+{
+  "id": "other0",
+  "name": "Bell AI Fabric · Rosser",
+  "location": {
+    "city": "Rosser (Winnipeg)",
+    "province": "MB",
+    "lat": 49.95,
+    "lon": -97.25,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI Fabric · Rosser Campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 5.5,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": 1,
+    "treat_as_gross": false,
+    "gpu_count": 504,
+    "gpu_type": "NVIDIA B200",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026-Q2",
+    "target_cod_full": "2026-Q2",
+    "cod_year": 2026,
+    "cod_label": "Online (May 2026)",
+    "cod_status": "Commissioned"
+  },
+  "ownership": {
+    "landlord_developer": "Bell Canada (colocation landlord)",
+    "compute_provider_tenant": "BUZZ HPC (HIVE Digital) · Cerebras also reported",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "BUZZ block only. US$30M over two years (504 B200 at US$2.90/GPU-hour) gives US$15M annual compute revenue. Bell’s colocation income is undisclosed: HIVE’s agreement with Bell was for 4 MW over five years from August 2025, amended in March 2026 to 1 MW committed plus a 3 MW option, with a US$1.5M security deposit for recurring service fees.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": 21556500,
+      "evidence": "Reported · BUZZ block",
+      "figure_type": "Reported",
+      "original_amount": 15000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-1720424",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Bell statement · Global News",
+        "url": "https://globalnews.ca/news/12175993/rosser-bell-data-centre-14-megawatts/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "HIVE · Q2 FY27 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "HIVE · FY26 10-K, note 16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326002973/form10k.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Baxtel · BUZZ location",
+        "url": "https://baxtel.com/data-center/buzz-hpc-winnipeg",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "Baxtel · Cerebras",
+        "url": "https://baxtel.com/data-center/cerebras-manitoba",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "HIVE · Q2 FY27 presentation",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=14",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "HIVE · Revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 5.5 MW Power).",
+      "source_url": "https://globalnews.ca/news/12175993/rosser-bell-data-centre-14-megawatts/"
+    }
+  ],
+  "notes": "Bell confirms 5.5 MW of service at the former Merit plant. HIVE reports 1 MW IT live since May. Baxtel links the Winnipeg cluster to Rosser and also lists Cerebras, whose live capacity is unverified.",
+  "sort_priority": 9
+}

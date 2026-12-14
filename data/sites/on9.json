@@ -1,0 +1,120 @@
+{
+  "id": "on9",
+  "name": "PowerBank · modular AI facility",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "ON",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Unmapped",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "PowerBank · modular AI facility",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1.77,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 500,
+    "gpu_type": "GB300 · design illustration",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2028",
+    "target_cod_full": "2028",
+    "cod_year": 2028,
+    "cod_label": "FY 2028 target",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "PowerBank and development partner (proposed lessors)",
+    "compute_provider_tenant": "Tenant pending",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "PowerBank estimates C$2m in first full-year gross rent shared by the partners, assuming full leasing and tenant-paid electricity. No compute lease was signed at announcement.",
+    "rent": {
+      "cad_yearly": 2000000,
+      "evidence": "Target · full occupancy",
+      "figure_type": "Target or management case",
+      "original_amount": 2000000,
+      "original_currency": "CAD",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-2011053",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226049190/ex99-1.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-10",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "PowerBank · SEC exhibit",
+        "url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226049190/ex99-1.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 1.77 MW IT).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226049190/ex99-1.htm"
+    }
+  ],
+  "notes": "2 MW facility design with 1.77 MW leasable IT and room for roughly 500 GB300s. A land lease is signed. Municipal approvals, financing and a cloud tenant remain outstanding. FY2028 target.",
+  "sort_priority": 500
+}

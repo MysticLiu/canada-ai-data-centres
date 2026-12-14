@@ -1,0 +1,4 @@
+* text=auto eol=lf
+dataset.csv -text
+*.webp binary
+*.ttf binary

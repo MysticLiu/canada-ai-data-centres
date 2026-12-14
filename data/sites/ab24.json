@@ -1,0 +1,126 @@
+{
+  "id": "ab24",
+  "name": "Kaybob North modular programme",
+  "location": {
+    "city": "Greenview, near Fox Creek",
+    "province": "AB",
+    "lat": 54.64,
+    "lon": -116.84,
+    "precision": "region"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist · Region only",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": true,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "Kaybob North modular programme",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "2661707 Alberta Ltd. (applicant)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "MD of Greenview",
+        "id": "DP-ADVERTISEMENT-2026-03-11",
+        "kind": "Municipal Development Permit",
+        "url": "https://mdgreenview.ab.ca/wp-content/uploads/2026/03/DP-ADVERTISEMENT-2026_03_11.pdf"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Greenview permit notice",
+        "url": "https://mdgreenview.ab.ca/wp-content/uploads/2026/03/DP-ADVERTISEMENT-2026_03_11.pdf",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "Project and permit evidence",
+        "url": "https://albertadatacentrewatch.ca/projects/",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://mdgreenview.ab.ca/wp-content/uploads/2026/03/DP-ADVERTISEMENT-2026_03_11.pdf"
+    }
+  ],
+  "notes": "One regional record groups eight approved modular sites on gas-well footprints. A ninth was deferred. Each generator is under 1 MW. The AI share of general computing remains undisclosed.",
+  "sort_priority": 500
+}

@@ -1,0 +1,119 @@
+{
+  "id": "research11",
+  "name": "Université Laval · tamIA",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.81,
+    "lon": -71.21,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Université Laval Research HPC",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2025-Q2",
+    "target_cod_full": "2025-Q2",
+    "cod_year": 2025,
+    "cod_label": "Online (Apr 2025)",
+    "cod_status": "Commissioned"
+  },
+  "ownership": {
+    "landlord_developer": "Université Laval (host)",
+    "compute_provider_tenant": "Mila / Calcul Québec",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Mila · PAICE",
+        "url": "https://docs.mila.quebec/technical_reference/clusters/paice/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "Laval · Infrastructure",
+        "url": "https://www.ulaval.ca/responsabilite-sociale-et-environnementale/transition-energetique",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://docs.mila.quebec/technical_reference/clusters/paice/"
+    }
+  ],
+  "notes": "H100 and H200 cluster inaugurated in April 2025 as part of the national PAICE network.",
+  "sort_priority": 500
+}

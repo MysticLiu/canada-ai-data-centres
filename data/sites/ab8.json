@@ -1,0 +1,120 @@
+{
+  "id": "ab8",
+  "name": "Wonder Valley",
+  "location": {
+    "city": "Greenview, south of Grande Prairie",
+    "province": "AB",
+    "lat": 54.79,
+    "lon": -118.76,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Wonder Valley",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 5500,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "O’Leary Digital Limited (proponent)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": true,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Federal Impact Assessment",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "IAAC",
+        "id": "IAAC-90892",
+        "kind": "Federal Impact Assessment",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-11",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Federal assessment",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892",
+        "tier": 1,
+        "kind": "Federal Impact Assessment"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 5500 MW Unspecified).",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892"
+    }
+  ],
+  "notes": "The federal filing describes eleven 500 MW data centre clusters in four phases. Separate plans for up to 9 GW of gas generation are excluded. A federal designation request is under review.",
+  "sort_priority": 4
+}

@@ -1,0 +1,125 @@
+{
+  "id": "on8",
+  "name": "BUZZ HPC · Toronto Airport TOR1",
+  "location": {
+    "city": "Toronto Pearson area",
+    "province": "ON",
+    "lat": 43.68,
+    "lon": -79.6,
+    "precision": "region"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "BUZZ HPC · Toronto Airport TOR1",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 5,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q3",
+    "target_cod_full": "2027-Q3",
+    "cod_year": 2027,
+    "cod_label": "Q3 2027 conversion",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "HIVE Digital Technologies",
+    "compute_provider_tenant": "BUZZ HPC or a future tenant",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "HIVE illustrates US$8m per year from colocation or approximately US$80m from operating its own GPU cloud. These are mutually exclusive scenarios.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": 11496800,
+      "evidence": "Management case · hosting",
+      "figure_type": "Target or management case",
+      "original_amount": 8000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": 114968000,
+      "evidence": "Alternative · owned fleet",
+      "figure_type": "Target or management case",
+      "original_amount": 80000000,
+      "original_currency": "USD",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "HIVE · Q2 FY27",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=10",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "HIVE · acquisition",
+        "url": "https://www.hivedigitaltechnologies.com/news/hive-digital-technologies-announces-the-acquisition-of-72-mw-toronto-data-center-for-future-buzz-hpc-and-sovereign-ai-development/print/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "HIVE · Revenue roadmap",
+        "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 5 MW IT).",
+      "source_url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=10"
+    }
+  ],
+  "notes": "The acquired site has about 7.2 MW installed and was operating for bitcoin mining. HIVE targets a 5 MW IT conversion for Q3 2027. AI operations have yet to begin.",
+  "sort_priority": 500
+}

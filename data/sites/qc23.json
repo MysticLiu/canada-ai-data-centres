@@ -1,0 +1,126 @@
+{
+  "id": "qc23",
+  "name": "Google Cloud · Montréal region",
+  "location": {
+    "city": "Montréal",
+    "province": "QC",
+    "lat": 45.5017,
+    "lon": -73.5673,
+    "precision": "region"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use · Region only",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": true,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "Google Cloud · Montréal region",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Colocation partners undisclosed",
+    "compute_provider_tenant": "Google Cloud",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Provincial Energy Regulator",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Régie de l'énergie",
+        "id": "R-4333-2026",
+        "kind": "Provincial Energy Regulator",
+        "url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Google regulatory filing, §6–7",
+        "url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2",
+        "tier": 1,
+        "kind": "Provincial Energy Regulator"
+      },
+      {
+        "title": "Google GPU availability",
+        "url": "https://docs.cloud.google.com/compute/docs/regions-zones/gpu-regions-zones?hl=en",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2"
+    }
+  ],
+  "notes": "G2 GPU instances are offered in two Montréal zones. Google reports three Québec data centres under colocation or other arrangements. Building matches are private.",
+  "sort_priority": 500
+}

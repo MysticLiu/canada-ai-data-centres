@@ -1,0 +1,119 @@
+{
+  "id": "research12",
+  "name": "Laval · Mila & Vector expansion",
+  "location": {
+    "city": "Québec City",
+    "province": "QC",
+    "lat": 46.81,
+    "lon": -71.21,
+    "precision": "site"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "phase",
+    "parent_campus_id": "research11",
+    "campus_group": "Université Laval Research HPC",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research infrastructure tracked outside commercial AI rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 472,
+    "gpu_type": "B200 / RTX 6000",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Université Laval (host)",
+    "compute_provider_tenant": "Université Laval for Mila and Vector",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Université Laval · Project",
+        "url": "https://web.iid.ulaval.ca/post/nouvelle-infrastructure-informatique-d%C3%A9di%C3%A9e-%C3%A0-l-intelligence-artificielle-%C3%A0-l-universit%C3%A9-laval",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "University announcement",
+        "url": "https://www.publicnow.com/view/8FBADACE08ADCA38E554003EF869475E96671622",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://web.iid.ulaval.ca/post/nouvelle-infrastructure-informatique-d%C3%A9di%C3%A9e-%C3%A0-l-intelligence-artificielle-%C3%A0-l-universit%C3%A9-laval"
+    }
+  ],
+  "notes": "The September announcement described a 472-GPU cluster for Mila and the Vector Institute in the former Van de Graaff building, with C$40M of federal funding. A cited university announcement gives the split as 376 B200 and 96 RTX 6000; the Laval IID post confirms only the 472 total. No confirmation of commissioning was located.",
+  "sort_priority": 500
+}

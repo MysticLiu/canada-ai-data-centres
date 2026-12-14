@@ -1,0 +1,137 @@
+{
+  "id": "bc4",
+  "name": "Bell AI Fabric · Hillside",
+  "location": {
+    "city": "Kamloops",
+    "province": "BC",
+    "lat": 50.67,
+    "lon": -120.33,
+    "precision": "municipality"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI Fabric · Hillside",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 26,
+    "basis": "Facility",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "TrueNorth (shell) on TRU trust land",
+    "compute_provider_tenant": "Bell AI Fabric · compute tenant undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "TrueNorth · project status",
+        "url": "https://tnsiinc.com/our-projects/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Business in Vancouver · shell leases",
+        "url": "https://www.castanetkamloops.net/news/BC/640318/Bell-leases-B-C-AI-sites-from-company-led-by-exec-s-father",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Bell · national footprint",
+        "url": "https://businessmarkets.bell.ca/economic-impact",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "TRU Community Trust",
+        "url": "https://truct.ca/development/data-centre/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Castanet · land lease",
+        "url": "https://www.castanetkamloops.net/news/Kamloops/613838/TRU-says-new-on-campus-AI-data-centre-will-align-with-sustainability-goals",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 26 MW Facility).",
+      "source_url": "https://tnsiinc.com/our-projects/"
+    }
+  ],
+  "notes": "At Thompson Rivers University, construction began in February 2026. The structure is complete and Bell’s tenant fit-out is underway. The land lease is separate from the building lease.",
+  "sort_priority": 500
+}

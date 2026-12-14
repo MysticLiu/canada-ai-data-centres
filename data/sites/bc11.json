@@ -1,0 +1,125 @@
+{
+  "id": "bc11",
+  "name": "Westbank · Main Alley M3",
+  "location": {
+    "city": "Vancouver (111 East 5th Ave, Mount Pleasant)",
+    "province": "BC",
+    "lat": 49.2667,
+    "lon": -123.1035,
+    "precision": "parcel"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Westbank · Main Alley M3",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 26,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Westbank and partner",
+    "compute_provider_tenant": "Undisclosed · TELUS withdrew",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "MobileSyrup · November update",
+        "url": "https://mobilesyrup.com/2026/11/16/telus-ditching-westbanks-two-vancouver-ai-data-centre-projects",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "DCD · TELUS withdrawal",
+        "url": "https://www.datacenterdynamics.com/en/news/telus-abandons-its-vancouver-ai-data-center-development-plans/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Allied · ownership",
+        "url": "https://www.globenewswire.com/news-release/2025/08/18/3134919/0/en/Allied-Provides-Development-Update.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 26 MW Unspecified).",
+      "source_url": "https://mobilesyrup.com/2026/11/16/telus-ditching-westbanks-two-vancouver-ai-data-centre-projects"
+    }
+  ],
+  "notes": "Proposed conversion of a Mount Pleasant office building. A further rezoning consultation was scheduled for December 2–15. Westbank said both projects would continue with a new partner.",
+  "sort_priority": 500
+}

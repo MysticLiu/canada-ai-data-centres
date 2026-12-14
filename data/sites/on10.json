@@ -1,0 +1,113 @@
+{
+  "id": "on10",
+  "name": "NorthVault AI · Ontario campus",
+  "location": {
+    "city": "Location undisclosed",
+    "province": "ON",
+    "lat": null,
+    "lon": null,
+    "precision": "unmapped"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI · Unmapped",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "NorthVault AI · Ontario campus",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 43.75,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q3",
+    "target_cod_full": "2027-Q3",
+    "cod_year": 2027,
+    "cod_label": "Q3 2027 (43.75 MW)",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "NorthVault AI (developer)",
+    "compute_provider_tenant": "Tenant pending",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-06",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "NorthVault announcement",
+        "url": "https://www.prnewswire.com/news-releases/northvault-ai-unveils-43-75-mw-ai-data-centre-campus-in-ontario-with-4-mw-available-now-302809543.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 43.75 MW Power).",
+      "source_url": "https://www.prnewswire.com/news-releases/northvault-ai-unveils-43-75-mw-ai-data-centre-campus-in-ontario-with-4-mw-available-now-302809543.html"
+    }
+  ],
+  "notes": "The developer reports a completed system impact assessment, 4 MW of grid power available and 43.75 MW targeted by Q3 2027. GPU service was unconfirmed. The 120 MW long-term concept is excluded.",
+  "sort_priority": 500
+}

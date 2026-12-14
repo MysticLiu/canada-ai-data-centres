@@ -1,0 +1,119 @@
+{
+  "id": "ab19",
+  "name": "GENIUSpark · Hanna No. 1",
+  "location": {
+    "city": "Hanna",
+    "province": "AB",
+    "lat": 51.64,
+    "lon": -111.93,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "GENIUSpark · Hanna No. 1",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 2.4,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q2",
+    "target_cod_full": "2027-Q2",
+    "cod_year": 2027,
+    "cod_label": "Q2 2027 service",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "GENIUSpark Alberta JV (planned project company)",
+    "compute_provider_tenant": "GENIUSpark Alberta (planned)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": true,
+    "notes": "The venture targets more than $24m/year of full-site revenue, currency unspecified. The release does not split compute sales from other revenue.",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "See site target"
+    },
+    "suppress_shell": true,
+    "suppress_colo": true,
+    "suppress_compute": true,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Public Issuer Financial Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-10",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Genius Group agreement",
+        "url": "https://ir.geniusgroup.net/news-events/press-releases/detail/267/genius-group-fingermotion-and-blueflare-sign-binding",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Project announcement",
+        "url": "https://www.globenewswire.com/news-release/2026/10/27/3388944/0/en/genius-group-fingermotion-and-blueflare-sign-binding-agreements-to-launch-geniuspark-alberta-with-first-high-performance-computing-campus-at-hanna-alberta.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 2.4 MW IT).",
+      "source_url": "https://ir.geniusgroup.net/news-events/press-releases/detail/267/genius-group-fingermotion-and-blueflare-sign-binding"
+    }
+  ],
+  "notes": "The JV plans 432 GPU servers on 3 MW grid supply, targeting Q2 2027 service. Land closing, financing and regulatory conditions remain.",
+  "sort_priority": 500
+}

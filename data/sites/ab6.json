@@ -1,0 +1,132 @@
+{
+  "id": "ab6",
+  "name": "K-Tech / Aurora pilot",
+  "location": {
+    "city": "Calgary region",
+    "province": "AB",
+    "lat": 51.05,
+    "lon": -114.07,
+    "precision": "region"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use · Region only",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": true,
+    "non_site": true,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "regional_cloud",
+    "parent_campus_id": null,
+    "campus_group": "K-Tech / Aurora pilot",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Region-level or unlocated deployment may overlap physical campuses"
+  },
+  "capacity": {
+    "mw": 5,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "K-Tech Solutions and Aurora AZ Energy (JV)",
+    "compute_provider_tenant": "K-Tech Solutions (systems)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Major Projects Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-2049187",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026067526/ea029445401ex99-1.htm"
+      },
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-12173",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/K-Tech-and-Aurora-AZ-Energy-Compute-Facility/12173"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-06",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "SEC release",
+        "url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026067526/ea029445401ex99-1.htm",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/K-Tech-and-Aurora-AZ-Energy-Compute-Facility/12173",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 5 MW Unspecified).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026067526/ea029445401ex99-1.htm"
+    }
+  ],
+  "notes": "The partners reported construction and testing of a pilot for AI, HPC and crypto. Alberta’s registry uses Calgary. The physical site and AI share remain unknown.",
+  "sort_priority": 500
+}

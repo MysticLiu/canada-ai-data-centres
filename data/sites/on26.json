@@ -1,0 +1,119 @@
+{
+  "id": "on26",
+  "name": "Yondr · Toronto",
+  "location": {
+    "city": "Toronto (3125 Steeles Ave E)",
+    "province": "ON",
+    "lat": 43.817,
+    "lon": -79.329,
+    "precision": "parcel"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Yondr · Toronto",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 27,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026-Q2",
+    "target_cod_full": "2026-Q2",
+    "cod_year": 2026,
+    "cod_label": "Online (Mid-2026)",
+    "cod_status": "Commissioned"
+  },
+  "ownership": {
+    "landlord_developer": "Yondr Group",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 2,
+    "verification_label": "Tier 2 · Audited Securities Filing",
+    "capacity_verification_tier": 2,
+    "primary_filing_basis": "Audited Securities Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Yondr · project",
+        "url": "https://www.yondrgroup.com/newsroom/press-release/yondr-group-celebrates-groundbreaking-for-27mw-toronto-data-center/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Digital Core REIT · market report",
+        "url": "https://links.sgx.com/FileOpen/Digital%20Core%20REIT%20-%20Investor%20Presentation%20-%2012%20Oct%202026_Final.ashx?App=Announcement&FileID=906630#page=43",
+        "tier": 2,
+        "kind": "Audited Securities Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 27 MW Unspecified).",
+      "source_url": "https://www.yondrgroup.com/newsroom/press-release/yondr-group-celebrates-groundbreaking-for-27mw-toronto-data-center/"
+    }
+  ],
+  "notes": "Yondr energized the 27 MW facility in April 2026 for ready-for-service in mid-2026, and market research reports full pre-leasing. Yondr cites AI and cloud use cases. Tenant and actual GPU mix are private.",
+  "sort_priority": 500
+}

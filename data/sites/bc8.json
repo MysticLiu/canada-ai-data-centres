@@ -1,0 +1,132 @@
+{
+  "id": "bc8",
+  "name": "Bell AI Fabric · Kenna Village",
+  "location": {
+    "city": "Kamloops",
+    "province": "BC",
+    "lat": 50.67,
+    "lon": -120.33,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell AI Fabric · Kenna Village",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Undisclosed · iTel and Bell proponents",
+    "compute_provider_tenant": "Bell AI Fabric (proposed)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "City of Kamloops",
+        "id": "CivicWeb-212482",
+        "kind": "Municipal Council Filing",
+        "url": "https://kamloops.civicweb.net/document/212482/PH%20CORR%20-%20Combined_Jan%2013%2C%202026_Redacted.pdf?handle=36864AAD2CEB4D9D91FE374E7EDE5B4E#page=35"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Bell / iTel · letter to council",
+        "url": "https://kamloops.civicweb.net/document/212482/PH%20CORR%20-%20Combined_Jan%2013%2C%202026_Redacted.pdf?handle=36864AAD2CEB4D9D91FE374E7EDE5B4E#page=35",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "City of Kamloops · rezoning",
+        "url": "https://www.kamloops.ca/city-hall/city-council/council-highlights/regular-council-meeting-september-22-2026",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "Bell · original plan",
+        "url": "https://www.newswire.ca/news-releases/bell-canada-increases-sovereign-ai-capacity-with-bell-ai-fabric-875549746.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Proposed",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://kamloops.civicweb.net/document/212482/PH%20CORR%20-%20Combined_Jan%2013%2C%202026_Redacted.pdf?handle=36864AAD2CEB4D9D91FE374E7EDE5B4E#page=35"
+    }
+  ],
+  "notes": "The city rezoned the wider development in September. Bell and iTel proposed a compute hub. Bell previously announced a second 26 MW Kamloops development after Hillside, but no final Kenna allocation is confirmed.",
+  "sort_priority": 500
+}

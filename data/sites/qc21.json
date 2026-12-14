@@ -1,0 +1,126 @@
+{
+  "id": "qc21",
+  "name": "Google · Beauharnois",
+  "location": {
+    "city": "Beauharnois",
+    "province": "QC",
+    "lat": 45.315,
+    "lon": -73.879,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Google · Beauharnois",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 380,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Google (landowner)",
+    "compute_provider_tenant": "Google (planned)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Energy Regulator",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Régie de l'énergie",
+        "id": "R-4333-2026",
+        "kind": "Provincial Energy Regulator",
+        "url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-09",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Google regulatory filing, §6–7",
+        "url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2",
+        "tier": 1,
+        "kind": "Provincial Energy Regulator"
+      },
+      {
+        "title": "TVA Nouvelles",
+        "url": "https://www.tvanouvelles.ca/2026/09/26/amazon-qscale-et--microsoft--une-premiere-carte-des-centres-de-donnees-au-quebec",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 380 MW Power).",
+      "source_url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2"
+    }
+  ],
+  "notes": "Reported electricity request for a prospective hyperscale site. Google confirmed land acquisition. No verified power allocation, construction start or site-specific AI mandate.",
+  "sort_priority": 500
+}

@@ -1,0 +1,125 @@
+{
+  "id": "on15",
+  "name": "Microsoft · YTO40",
+  "location": {
+    "city": "Toronto (Etobicoke)",
+    "province": "ON",
+    "lat": 43.65,
+    "lon": -79.56,
+    "precision": "municipality"
+  },
+  "stage": "Construction",
+  "scope": {
+    "category": "Mixed use",
+    "label": "Mixed use",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Microsoft · YTO40",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2027-Q4",
+    "target_cod_full": "2027-Q4",
+    "cod_year": 2027,
+    "cod_label": "Fall 2027 testing/fit-out",
+    "cod_status": "Targeted"
+  },
+  "ownership": {
+    "landlord_developer": "3288212 Nova Scotia Limited (Microsoft project)",
+    "compute_provider_tenant": "Microsoft Azure",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "IESO Connection Assessments / Ontario Access Environment (ECA) / Municipal SPA",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Microsoft · Etobicoke",
+        "url": "https://local.microsoft.com/blog/etobicoke-construction-update/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Construction certificate",
+        "url": "https://canada.constructconnect.com/dcn/certificates-and-notices/0395893A-A1B2-4B32-88F1-35C6288DF71F",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Microsoft · AI expansion",
+        "url": "https://blogs.microsoft.com/on-the-issues/2026/04/07/building-ai-infrastructure-the-community-first-way-in-canada/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Construction",
+      "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://local.microsoft.com/blog/etobicoke-construction-update/"
+    }
+  ],
+  "notes": "First-phase works certified in October. Microsoft says installation and testing continue into fall 2027. The AI allocation within its cloud expansion is private.",
+  "sort_priority": 500
+}

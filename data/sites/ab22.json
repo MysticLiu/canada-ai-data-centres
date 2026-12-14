@@ -1,0 +1,132 @@
+{
+  "id": "ab22",
+  "name": "Prairie Sky · Strathmore",
+  "location": {
+    "city": "Strathmore",
+    "province": "AB",
+    "lat": 51.04,
+    "lon": -113.4,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Prairie Sky · Strathmore",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 2,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Prairie Sky Data (developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Major Projects Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11820",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Prairie-Sky-Data-Solutions-Strathmore-Data-Center-Phase-1/11820"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Prairie-Sky-Data-Solutions-Strathmore-Data-Center-Phase-1/11820",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "Project and permit evidence",
+        "url": "https://albertadatacentrewatch.ca/projects/",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "Colocation offering",
+        "url": "https://prairieskydata.com/colocation-for-ai/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Planning & permits",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 2 MW Unspecified).",
+      "source_url": "https://majorprojects.alberta.ca/details/Prairie-Sky-Data-Solutions-Strathmore-Data-Center-Phase-1/11820"
+    }
+  ],
+  "notes": "The 2 MW first-phase retrofit received a change-of-use permit. The provincial register has shown completion. A December review could not confirm an opening or energization. Status is provisional.",
+  "sort_priority": 500
+}

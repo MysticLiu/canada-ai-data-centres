@@ -1,0 +1,131 @@
+{
+  "id": "research3",
+  "name": "Vulcan · PAICE",
+  "location": {
+    "city": "Edmonton",
+    "province": "AB",
+    "lat": 53.54,
+    "lon": -113.49,
+    "precision": "site"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Research",
+    "label": "Research",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "research_system",
+    "parent_campus_id": null,
+    "campus_group": "Vulcan · PAICE",
+    "rollup_eligible": false,
+    "rollup_exclusion_reason": "Public research supercomputer excluded from commercial AI capacity rollups"
+  },
+  "capacity": {
+    "mw": null,
+    "basis": "Unknown",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": 1008,
+    "gpu_type": "L40S",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "University of Alberta (host)",
+    "compute_provider_tenant": "University of Alberta / Amii",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Research"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": null,
+    "primary_filing_basis": "Public Research / University Registry",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Amii · AI infrastructure",
+        "url": "https://www.amii.ca/updates-insights/amii-and-the-university-of-alberta-establish-major-ai-compute-site",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "U of A · Hardware",
+        "url": "https://ualberta-rcg.github.io/ragflow-wiki-data/base/clusters/vulcan/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "Mila · Allocation",
+        "url": "https://docs.mila.quebec/technical_reference/clusters/paice/",
+        "tier": 1,
+        "kind": "Public Research / University Registry"
+      },
+      {
+        "title": "NVIDIA · L40S maximum power",
+        "url": "https://www.nvidia.com/en-us/data-center/l40s/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.amii.ca/updates-insights/amii-and-the-university-of-alberta-establish-major-ai-compute-site"
+    }
+  ],
+  "notes": "Dedicated national AI research cluster. The published configuration lists 252 servers with four L40S cards each. For scale, 1008 L40S cards at 350 W each imply 0.353 MW of GPU design power only. This excludes CPUs, cooling and other loads.",
+  "sort_priority": 500
+}

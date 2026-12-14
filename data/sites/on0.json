@@ -1,0 +1,125 @@
+{
+  "id": "on0",
+  "name": "Ascent TOR1 · AI expansion",
+  "location": {
+    "city": "Cambridge",
+    "province": "ON",
+    "lat": 43.3616,
+    "lon": -80.3144,
+    "precision": "municipality"
+  },
+  "stage": "Online",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": true,
+    "mapped_commercial_default": true
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Ascent TOR1 · AI expansion",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 54,
+    "basis": "Unspecified",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": true,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": "2026",
+    "target_cod_full": "2026",
+    "cod_year": 2026,
+    "cod_label": "Online (≤2026)",
+    "cod_status": "Operational"
+  },
+  "ownership": {
+    "landlord_developer": "Related Digital, TowerBrook & Ascent development JV",
+    "compute_provider_tenant": "CoreWeave · Cohere is the anchor customer",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Scenario only"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Government Filing / Notice",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": null,
+    "review_month": "2026-08",
+    "last_verified": "2026-12-11",
+    "sources": [
+      {
+        "title": "Related / CPP Investments",
+        "url": "https://www.related.com/press-releases/2025-07-31/cpp-investments-commits-225-million-construction-financing-ontario-data",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "ISED · CoreWeave and Cohere",
+        "url": "https://ised-isde.canada.ca/site/ised/en/strategic-response-fund-cohere-compute-expansion-project-public-statement",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      },
+      {
+        "title": "CambridgeToday · operation",
+        "url": "https://www.cambridgetoday.ca/local-news/region-to-study-data-centre-impacts-on-water-power-supply-and-environment-12656976",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-11",
+      "stage": "Online",
+      "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 54 MW Unspecified).",
+      "source_url": "https://www.related.com/press-releases/2025-07-31/cpp-investments-commits-225-million-construction-financing-ontario-data"
+    }
+  ],
+  "notes": "CPP Investments reports 54 MW for the long-term, pre-leased expansion. AI servers are operating. The share commissioned and billed is private. This excludes the legacy hosting business.",
+  "sort_priority": 3
+}
