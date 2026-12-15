@@ -2,8 +2,8 @@ name: Weekly LLM-Assisted Triage Draft PR
 
 on:
   schedule:
-    # Weekly Tuesdays at 14:00 UTC
-    - cron: '0 14 * * 2'
+    # Weekly Tuesdays at 14:41 UTC (off top-of-hour for cron reliability)
+    - cron: '41 14 * * 2'
   workflow_dispatch:
     inputs:
       days:

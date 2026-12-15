@@ -152,7 +152,8 @@ async function run({ rootDir, write = false } = {}) {
     hashed_pages_count: Object.keys(nextHashes).length,
     hashes: nextHashes
   };
-  if (write) saveSnapshot(snapshotPath, payload);
+  const hasChange = !prevHashes || pageChanges.length > 0 || Object.keys(nextHashes).length !== Object.keys(prevHashes).length || broken.length !== prev?.broken_count;
+  if (write && hasChange) saveSnapshot(snapshotPath, payload);
 
   return {
     watcher: 'link-and-page-monitor',

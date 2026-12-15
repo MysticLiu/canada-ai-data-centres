@@ -347,7 +347,12 @@ async function maybeUpdateFx() {
   const obs = payload.observations && payload.observations[0];
   if (!obs || !obs.FXUSDCAD || !obs.FXUSDCAD.v) throw new Error('Unexpected BoC Valet payload');
   const prevRate = meta.fx.cad_per_usd;
+  const prevDate = meta.fx.date;
   const nextRate = Number(obs.FXUSDCAD.v);
+  if (nextRate === prevRate && obs.d === prevDate) {
+    console.log(`Bank of Canada FX unchanged: C$${prevRate} (${prevDate})`);
+    return;
+  }
   meta.fx.cad_per_usd = nextRate;
   meta.fx.date = obs.d;
   meta.fx.source_url = `https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&startRange=${obs.d}&endRange=${obs.d}`;
@@ -383,10 +388,11 @@ async function main() {
   ];
 
   if (checkMode) {
+    const normEol = s => s.replace(/\r\n/g, '\n');
     let drifted = false;
     for (const [rel, content] of outputs) {
       const full = path.join(ROOT, rel);
-      if (!fs.existsSync(full) || fs.readFileSync(full, 'utf8') !== content) {
+      if (!fs.existsSync(full) || normEol(fs.readFileSync(full, 'utf8')) !== normEol(content)) {
         console.error(`[DRIFT] ${rel} is out of sync with /data/. Run \`node scripts/build.js\`.`);
         drifted = true;
       }

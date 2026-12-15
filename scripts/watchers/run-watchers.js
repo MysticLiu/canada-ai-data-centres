@@ -169,7 +169,10 @@ async function main() {
     }
   }
 
-  if (opts.write) {
+  const hasAnySnapshotChange = results.some(r =>
+    r.diff && (r.diff.isBaseline || r.diff.added.length > 0 || r.diff.changed.length > 0 || r.diff.removed.length > 0)
+  );
+  if (opts.write && hasAnySnapshotChange) {
     const outDir = path.join(ROOT, 'data', 'watchers');
     fs.mkdirSync(outDir, { recursive: true });
     const summaryPath = path.join(outDir, 'last-run.json');

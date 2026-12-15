@@ -2,8 +2,8 @@ name: Monthly 60-Day Staleness Verification Queue
 
 on:
   schedule:
-    # 1st of every month at 13:00 UTC
-    - cron: '0 13 1 * *'
+    # 1st of every month at 13:19 UTC (off top-of-hour for cron reliability)
+    - cron: '19 13 1 * *'
   workflow_dispatch:
 
 permissions:

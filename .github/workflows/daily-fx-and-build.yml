@@ -2,8 +2,8 @@ name: Daily Bank of Canada FX Refresh & Rebuild
 
 on:
   schedule:
-    # Weekdays at 22:00 UTC (5:00 PM EST / 6:00 PM EDT, after BoC daily fix)
-    - cron: '0 22 * * 1-5'
+    # Weekdays at 22:17 UTC (5:17 PM EST / 6:17 PM EDT, off top-of-hour for cron reliability)
+    - cron: '17 22 * * 1-5'
   workflow_dispatch:
 
 permissions:

@@ -473,7 +473,12 @@ function renderRampSvg(eligible){
    svg+='<rect x="'+bx.toFixed(1)+'" y="'+curY.toFixed(1)+'" width="'+barW.toFixed(1)+'" height="'+Math.max(1.5,h).toFixed(1)+'" rx="2" fill="'+colors[s]+'" fill-opacity="'+(b.timed?'0.9':'0.62')+'"><title>'+esc(b.label+' · '+stageNames[s]+': '+fmtMw(val))+'</title></rect>';
   }
   if(st.total>0){
-   svg+='<text x="'+cx.toFixed(1)+'" y="'+(curY-7).toFixed(1)+'" text-anchor="middle" fill="#e8f4fc" font-size="11" font-weight="600">'+fmtMw(st.total)+'</text>';
+   let ly=curY-7;
+   if(b.timed&&cumPoints[idx]){
+    const cumY=yPos(cumPoints[idx].v);
+    if(Math.abs(ly-cumY)<16)ly=curY+13<padT+plotH-4?curY+13:cumY-12;
+   }
+   svg+='<text x="'+cx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="middle" fill="#e8f4fc" stroke="#10202e" stroke-width="3" paint-order="stroke" font-size="11" font-weight="600">'+fmtMw(st.total)+'</text>';
   }else{
    svg+='<text x="'+cx.toFixed(1)+'" y="'+(padT+plotH-6).toFixed(1)+'" text-anchor="middle" fill="#6b8396" font-size="10.5">0 MW</text>';
   }
@@ -667,5 +672,7 @@ function hydrateFromUrl(){
 
 inputSetup();
 renderChangelog();
+syncSuspended=true;
 reset();
+syncSuspended=false;
 hydrateFromUrl();

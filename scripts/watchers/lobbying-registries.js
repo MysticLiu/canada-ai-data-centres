@@ -177,7 +177,8 @@ async function run({ rootDir, write = false, oclZipPath = null, qcCsvPath = null
     matched_count: Object.keys(records).length,
     records
   };
-  if (write) saveSnapshot(snapshotPath, payload);
+  const hasChange = diff.isBaseline || diff.added.length > 0 || diff.changed.length > 0 || diff.removed.length > 0;
+  if (write && hasChange) saveSnapshot(snapshotPath, payload);
 
   return {
     watcher: 'lobbying-registries',

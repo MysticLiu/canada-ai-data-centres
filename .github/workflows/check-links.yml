@@ -2,8 +2,8 @@ name: Weekly Source Link-Rot & Page-Change Monitor
 
 on:
   schedule:
-    # Weekly Mondays at 14:00 UTC
-    - cron: '0 14 * * 1'
+    # Weekly Mondays at 14:37 UTC (off top-of-hour for cron reliability)
+    - cron: '37 14 * * 1'
   workflow_dispatch:
 
 permissions:

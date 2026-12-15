@@ -2,8 +2,8 @@ name: Scheduled Deterministic Government Watchers
 
 on:
   schedule:
-    # Twice weekly: Mondays & Thursdays at 13:00 UTC
-    - cron: '0 13 * * 1,4'
+    # Twice weekly: Mondays & Thursdays at 13:23 UTC (off top-of-hour for cron reliability)
+    - cron: '23 13 * * 1,4'
   workflow_dispatch:
     inputs:
       watchers:
