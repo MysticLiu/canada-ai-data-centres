@@ -55,6 +55,33 @@ const RSS_FEEDS = [
 ];
 
 const FEED_DC_KEYWORD_RE = /data\s*cent(?:re|er)|sovereign\s+ai|ai\s+compute|ai\s+infrastructure|hyperscale|gpu\s+cloud|colocation|megawatt|\bmw\b.*(?:compute|ai|server)/i;
+const SEC_INFRA_RE = /\b(\d+(?:\.\d+)?\s*(?:mw|gw|megawatt|gigawatt)|colocation|hyperscale|powered\s+shell|data\s+hall|ai\s+factory|ai\s+fabric|gpu\s+(?:cloud|cluster|server|infrastructure)|interconnection|substation|blackwell|h100|h200|b200|b300|gb200|gb300)\b/i;
+
+// Strict Reputable Source Allowlist: blocks SEO blogs, scrapers, and unverified aggregators
+const REPUTABLE_DOMAIN_SUFFIXES = [
+  '.gc.ca', '.canada.ca', '.ab.ca', '.gov.bc.ca', '.ontario.ca', '.quebec.ca', '.gouv.qc.ca',
+  '.gnb.ca', '.novascotia.ca', '.saskatchewan.ca', '.manitoba.ca', '.gov.nl.ca',
+  'civicweb.net', 'escribemeetings.com'
+];
+const REPUTABLE_EXACT_HOSTS = new Set([
+  'sec.gov', 'sedarplus.ca', 'aeso.ca', 'ieso.ca', 'auc.ab.ca', 'oeb.ca', 'bcuc.com', 'regie-energie.qc.ca',
+  'majorprojects.alberta.ca', 'iaac-aeic.gc.ca', 'lobbycanada.gc.ca', 'lobbyistsregistrar.bc.ca',
+  'toronto.ca', 'secure.toronto.ca', 'oakville.ca', 'vaughan.ca', 'edmonton.ca', 'engaged.edmonton.ca',
+  'calgary.ca', 'kamloops.ca', 'vancouver.ca', 'yourparkland.ca', 'thecityofchestermere.ca', 'olds.ca',
+  'globenewswire.com', 'newswire.ca', 'businesswire.com', 'prnewswire.com', 'newsfilecorp.com',
+  'reuters.com', 'bloomberg.com', 'datacenterdynamics.com', 'theglobeandmail.com', 'cbc.ca',
+  'financialpost.com', 'thelogic.co', 'betakit.com', 'biv.com', 'globalnews.ca', 'news.google.com'
+]);
+
+function isReputableTriageUrl(url) {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, '').toLowerCase();
+    if (REPUTABLE_EXACT_HOSTS.has(host)) return true;
+    return REPUTABLE_DOMAIN_SUFFIXES.some(sfx => host.endsWith(sfx));
+  } catch {
+    return false;
+  }
+}
 
 function unwrapFeedUrl(rawLink) {
   try {
@@ -155,6 +182,7 @@ async function discoverRssItems() {
         const pubDate = ((block.match(/<(?:pubDate|published|updated)>([\s\S]*?)<\/(?:pubDate|published|updated)>/i) || [])[1] || '').trim();
         const desc = htmlToPlainText(((block.match(/<(?:description|summary|content)[^>]*>([\s\S]*?)<\/(?:description|summary|content)>/i) || [])[1] || ''));
         if (!title || !link || !link.startsWith('http')) continue;
+        if (!isReputableTriageUrl(link)) continue;
         if (feed.filterKeywords && !FEED_DC_KEYWORD_RE.test(title + ' ' + desc)) continue;
         items.push({
           id: `rss:${link}`,
@@ -456,13 +484,15 @@ async function main() {
     return;
   }
 
-  // Fetch plain text for top 10 fresh candidates
-  const batch = fresh.slice(0, 10);
+  // Fetch plain text for top 12 fresh candidates and enforce reputable domain + infra relevance gate
+  const batch = fresh.filter(item => isReputableTriageUrl(item.url)).slice(0, 12);
   const candidatesByUrl = new Map();
   const docsForLlm = [];
   for (const item of batch) {
     const text = await fetchCandidateText(item);
     if (text.length < 80) continue;
+    // Reject SEC filings that only mention "data center" in boilerplate IT risk factors with no MW/GPU/infra signals
+    if (item.channel === 'SEC EDGAR' && !SEC_INFRA_RE.test(text)) continue;
     const enriched = { ...item, text };
     candidatesByUrl.set(item.url, enriched);
     docsForLlm.push({

@@ -1,7 +1,7 @@
 {
   "watcher": "iaac-registry",
   "source_url": "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA",
-  "fetched_at": "2026-12-14T04:13:21.927Z",
+  "fetched_at": "2026-12-15T05:45:32.707Z",
   "total_scanned": 54,
   "matched_count": 4,
   "records": {
@@ -26,7 +26,7 @@
       "document_count": 1,
       "latest_doc_id": 168536,
       "latest_date": "2026-12-07",
-      "milestone_hash": "7fb03e26360fa4bd",
+      "milestone_hash": "74bbb73d8feafb47",
       "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA"
     },
     "IAAC-90873": {

@@ -11,6 +11,10 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: registry-write
+  cancel-in-progress: false
+
 jobs:
   fx-refresh:
     runs-on: ubuntu-latest
@@ -41,6 +45,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/meta.json data.js dataset.csv feed.xml changes.json
             git commit -m "chore(fx): refresh Bank of Canada USD/CAD rate and rebuild registry"
+            git pull --rebase origin main
             git push
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
@@ -48,12 +53,16 @@ jobs:
             echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Stage clean static assets and upload Pages artifact if updated
+        if: steps.commit.outputs.pushed == 'true'
+        run: node scripts/stage-site.js
+
       - name: Upload Pages artifact if updated (for GitHub Actions Pages mode)
         if: steps.commit.outputs.pushed == 'true'
         continue-on-error: true
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
   deploy-pages:
     needs: fx-refresh

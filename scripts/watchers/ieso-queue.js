@@ -12,7 +12,8 @@ const { loadSnapshot, saveSnapshot, diffRecords, loadAtlasSites } = require('../
 
 const API_URL = 'https://www.ieso.ca/-/media/files/IESO/files/applicationstatusdata.json';
 const PAGE_URL = 'https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status';
-const DC_RE = /data\s*cent|sovereign|\b(?:ai|gpu|hpc)\b|hyperscale|compute|n49|buzz\s*hpc|hive|bell\s*ai|algoma|red\s*jar|microsoft|google|amazon|aws|cologix|stack|yondr|estruxture|vantage|equinix|digital\s*realty|northvault|powerbank/i;
+const DC_RE = /data\s*cent(?:re|er)|sovereign\s+(?:ai|data|compute)|hyperscale|colocation|buzz\s*(?:hpc|high\s*performance)|n49\s*digital|bell\s*ai|red\s*jar.*data|algoma\s+data\s*cent|qts\s*data|mikinak.*data|northvault|powerbank.*ai|yondr|cologix|estruxture|vantage|equinix|digital\s*realty|stack\s*infra/i;
+const EXCLUDE_RE = /\b(steel|eaf|electric\s+arc|gold|mine|mining|smelter|pulp|paper|lumber|forestry|cement|refinery|pipeline|fertilizer|potash|battery\s+storage)\b/i;
 const TRACKED_FIELDS = ['applicant', 'name', 'location', 'type', 'size_mw', 'proposed_isd', 'sia_status', 'committed'];
 
 function stripHtml(s) {
@@ -53,7 +54,7 @@ async function run({ rootDir, write = false } = {}) {
     const isTracked = iesoToAtlas.has(fileId);
     const haystack = [r.Applicant, r.Name, r.Location, r.Type].filter(Boolean).join(' ');
     const isLoad = /load/i.test(r.Type || '');
-    const isDcMatch = DC_RE.test(haystack);
+    const isDcMatch = DC_RE.test(haystack) && !EXCLUDE_RE.test(haystack);
     if (!isTracked && !(isDcMatch && (isLoad || /data\s*cent/i.test(haystack)))) continue;
 
     const key = `IESO-${fileId}`;

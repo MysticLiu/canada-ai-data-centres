@@ -609,7 +609,7 @@ function renderAnalytics(){
    return '<div class="panel"><div class="panelHead"><div><h3>Live Government Queue Radar · Auto-Synced ('+esc(registryRadar.synced_at||'Live')+')</h3><div class="panelNote">Unverified raw utility &amp; provincial filings detected automatically by scheduled watchers (IESO, AESO Data Load ≥50 MW, Alberta Major Projects). Excluded from verified capacity rollups above until editorial verification confirms dedicated AI scope.</div></div></div>'
     +'<div class="radarMeta">'+wBadges+'</div>'
     +'<div class="provTableWrap"><table class="provTable"><thead><tr><th>Queue ID</th><th>Source</th><th>Project / Filing Name</th><th>Applicant / Area</th><th class="num">Requested Load</th><th>Queue Status</th><th>Target ISD</th></tr></thead><tbody>'
-    +qRows.slice(0,16).map(q=>'<tr onclick="window.open(\''+esc(q.url)+'\',\'_blank\',\'noopener\')"><td><code>'+esc(q.key)+'</code></td><td>'+esc(q.source)+'</td><td><b>'+esc(q.name)+'</b></td><td>'+esc(q.applicant)+'</td><td class="num">'+esc(q.mw_label)+'</td><td>'+esc(q.status)+'</td><td>'+esc(q.isd)+'</td></tr>').join('')
+    +qRows.slice(0,16).map(q=>'<tr><td><a target="_blank" rel="noopener noreferrer" href="'+esc(q.url)+'"><code>'+esc(q.key)+'</code></a></td><td>'+esc(q.source)+'</td><td><a target="_blank" rel="noopener noreferrer" href="'+esc(q.url)+'"><b>'+esc(q.name)+'</b></a></td><td>'+esc(q.applicant)+'</td><td class="num">'+esc(q.mw_label)+'</td><td>'+esc(q.status)+'</td><td>'+esc(q.isd)+'</td></tr>').join('')
     +'</tbody></table></div></div>';
   })():'')
   +'</div>';

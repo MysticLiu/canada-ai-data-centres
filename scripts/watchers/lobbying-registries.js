@@ -33,7 +33,75 @@ function isRelevantLobbyText(text) {
   return false;
 }
 
+function parseBcOrlZipBuffer(buf, sourceUrl, records) {
+  const entries = unzipEntries(buf);
+  let scanned = 0;
+
+  // Build lookup of REG_ID -> primary registration metadata (client org, firm, reg num)
+  const primaryByReg = new Map();
+  if (entries.has('Registration_Primary_Export.csv')) {
+    const primaryRows = parseCsvObjects(entries.get('Registration_Primary_Export.csv')().toString('utf8'));
+    scanned += primaryRows.length;
+    for (const r of primaryRows) {
+      const regId = (r.REG_ID || '').trim();
+      if (!regId) continue;
+      const org = (r.CLIENT_ORG_NAME && r.CLIENT_ORG_NAME !== 'null') ? r.CLIENT_ORG_NAME.trim() : '';
+      const firm = (r.FIRM_NAME && r.FIRM_NAME !== 'null') ? r.FIRM_NAME.trim() : '';
+      const regNum = (r.REG_NUM || '').trim();
+      const orgNum = (r.CLIENT_ORG_NUM || '').trim();
+      primaryByReg.set(regId, {
+        regId,
+        regNum,
+        orgNum,
+        organization: org || firm || `BC Org #${orgNum || regId}`,
+        firm,
+        regType: (r.REG_TYPE || '').trim()
+      });
+    }
+  }
+
+  // Scan Registration_SubjectMatterDetails_Export.csv for actual lobbying topics
+  const bestByOrg = new Map();
+  if (entries.has('Registration_SubjectMatterDetails_Export.csv')) {
+    const topicRows = parseCsvObjects(entries.get('Registration_SubjectMatterDetails_Export.csv')().toString('utf8'));
+    scanned += topicRows.length;
+    for (const r of topicRows) {
+      const topic = (r.TOPIC_OF_LOBBYING || '').replace(/\s+/g, ' ').trim();
+      if (!topic || !isRelevantLobbyText(topic)) continue;
+      const regId = (r.REG_ID || '').trim();
+      const meta = primaryByReg.get(regId);
+      const org = meta?.organization || `BC Registration ${regId}`;
+      // Deduplicate multiple historical revisions or separate consultant filings for the same client org
+      const dedupeKey = `name:${org.toLowerCase()}`;
+      const regNumeric = Number(regId.replace(/\D/g, '')) || 0;
+      const existing = bestByOrg.get(dedupeKey);
+      if (!existing || regNumeric > existing._regNum) {
+        bestByOrg.set(dedupeKey, {
+          _regNum: regNumeric,
+          key: `BC-ORL-${meta?.orgNum || regId}`,
+          jurisdiction: 'BC-ORL',
+          reg_id: regId,
+          name: org,
+          organization: org,
+          firm: meta?.firm || '',
+          status: 'Active / Registered',
+          effective_date: '',
+          subject_excerpt: topic.slice(0, 280),
+          url: sourceUrl
+        });
+      }
+    }
+  }
+
+  for (const rec of bestByOrg.values()) {
+    delete rec._regNum;
+    records[rec.key] = rec;
+  }
+  return scanned;
+}
+
 function parseLobbyZipBuffer(buf, jurisdiction, sourceUrl, records) {
+  if (jurisdiction === 'BC-ORL') return parseBcOrlZipBuffer(buf, sourceUrl, records);
   const entries = unzipEntries(buf);
   let scanned = 0;
   for (const [name, readFn] of entries.entries()) {
@@ -48,12 +116,11 @@ function parseLobbyZipBuffer(buf, jurisdiction, sourceUrl, records) {
 
       const regId = r.REGISTRATION_ID || r.REG_ID || r.REGISTRATION_NUM || r.ID || r.RegistrationId || r.RegistrationNumber || Object.values(r)[0] || '';
       if (!regId) continue;
-      const org = r.CLIENT_ORG_CORP_NM || r.ORG_NAME || r.ORGANIZATION_NAME || r.EN_CLIENT_ORG_CORP_NM || r.ClientOrgName || r.Organization || '';
+      const org = r.CLIENT_ORG_CORP_NM || r.CLIENT_ORG_NAME || r.ORG_NAME || r.ORGANIZATION_NAME || r.EN_CLIENT_ORG_CORP_NM || r.ClientOrgName || r.Organization || '';
       const status = r.STATUS || r.REG_STATUS || r.Status || 'Active';
       const effDate = r.EFFECTIVE_DATE || r.START_DATE || r.POSTED_DATE || r.StartDate || r.PostedDate || '';
-      // Extract most descriptive subject/details column
       const detailCandidates = [
-        r.SUBJECT_MATTER_DETAILS, r.DETAILS, r.DESCRIPTION, r.SubjectMatterDetails,
+        r.SUBJECT_MATTER_DETAILS, r.TOPIC_OF_LOBBYING, r.DETAILS, r.DESCRIPTION, r.SubjectMatterDetails,
         r.LOBBYING_ACTIVITY_DETAILS, r.SUMMARY, joined
       ].filter(Boolean);
       const excerpt = String(detailCandidates[0]).replace(/\s+/g, ' ').trim().slice(0, 260);

@@ -105,6 +105,12 @@
         "id": "AMP-12097",
         "kind": "Provincial Registry",
         "url": "https://majorprojects.alberta.ca/details/Mihta-Askiy-Data-Centre/12097"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3110",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,

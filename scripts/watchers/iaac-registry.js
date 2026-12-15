@@ -13,7 +13,7 @@ const { loadSnapshot, saveSnapshot, diffRecords, loadAtlasSites } = require('../
 
 const EXPLORE_URL = 'https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA';
 const KEYWORD_RE = /data\s*cent|centre\s+de\s+donn|artificial\s+intelligence|\bai\s+hub\b|hyperscale|compute|wonder\s+valley|mihta\s+askiy|sturgeon|spruce\s+lake/i;
-const TRACKED_FIELDS = ['title', 'document_count', 'latest_doc_id', 'latest_date', 'milestone_hash'];
+const TRACKED_FIELDS = ['title', 'document_count', 'latest_doc_id', 'latest_date'];
 
 function extractProjectSummary(iaacId, html) {
   const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);

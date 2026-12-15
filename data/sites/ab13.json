@@ -93,11 +93,29 @@
         "id": "AUC-Heartland-TPP",
         "kind": "Provincial Energy Regulator",
         "url": "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/"
+      },
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11493",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Beacon-Heartland-AI-Data-Centre-Hub/11493"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2934",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3175",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-10",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-14",
     "sources": [
       {
         "title": "Beacon",
@@ -110,6 +128,12 @@
         "url": "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/",
         "tier": 1,
         "kind": "Provincial Energy Regulator"
+      },
+      {
+        "title": "Alberta Major Projects",
+        "url": "https://majorprojects.alberta.ca/details/Beacon-Heartland-AI-Data-Centre-Hub/11493",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
       }
     ]
   },

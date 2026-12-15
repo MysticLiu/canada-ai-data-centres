@@ -17,8 +17,21 @@ jobs:
         with:
           node-version: 20
 
+      - name: Syntax-check all frontend and pipeline JavaScript files
+        run: |
+          node --check app.js
+          node --check map.js
+          node --check data.js
+          find scripts -name '*.js' -print0 | xargs -0 -n1 node --check
+
       - name: Validate Living Registry schema, evidence tiers & deduplication rules
         run: node scripts/validate.js
 
       - name: Verify compiled outputs (data.js, dataset.csv, feed.xml, changes.json) are in sync
         run: node scripts/build.js --check
+
+      - name: Verify JSON Feed, RSS XML, and static Pages bundle integrity
+        run: |
+          node -e "const j=require('./changes.json'); if(j.version!=='https://jsonfeed.org/version/1.1'||!j.items?.length) process.exit(1); console.log('JSON Feed valid:', j.items.length, 'items');"
+          node -e "const fs=require('fs'); const x=fs.readFileSync('feed.xml','utf8'); if(!x.includes('<rss version=\"2.0\"')||!x.includes('</rss>')) process.exit(1); console.log('RSS 2.0 valid');"
+          node scripts/stage-site.js

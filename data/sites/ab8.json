@@ -93,17 +93,29 @@
         "id": "IAAC-90892",
         "kind": "Federal Impact Assessment",
         "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892"
+      },
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11477",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Wonder-Valley-AI-Data-Centre-Park-Phase-1/11477"
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-14",
     "sources": [
       {
         "title": "Federal assessment",
         "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90892",
         "tier": 1,
         "kind": "Federal Impact Assessment"
+      },
+      {
+        "title": "Alberta Major Projects (Phase 1)",
+        "url": "https://majorprojects.alberta.ca/details/Wonder-Valley-AI-Data-Centre-Park-Phase-1/11477",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
       }
     ]
   },

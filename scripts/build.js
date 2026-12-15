@@ -136,15 +136,22 @@ function buildRowArray(s, meta) {
     srcCols.push(src ? src.title : '', src ? src.url : '');
   }
 
+  const cadYearly = (ecBlock) => {
+    if (ecBlock.original_currency === 'USD' && ecBlock.original_amount !== null) {
+      return Math.round(ecBlock.original_amount * fx.cad_per_usd);
+    }
+    return ecBlock.cad_yearly;
+  };
+
   return [
     s.id, s.name, s.location.city, s.location.province,
     str(s.location.lat), str(s.location.lon), s.stage, s.scope.label,
     str(s.capacity.mw), s.capacity.basis, yn(s.capacity.mw_estimated),
     str(s.capacity.gpu_count), s.capacity.gpu_type || '',
     s.ownership.landlord_developer, s.ownership.compute_provider_tenant, s.notes,
-    str(s.economics.rent.cad_yearly), s.economics.rent.evidence,
-    str(s.economics.colocation.cad_yearly), s.economics.colocation.evidence,
-    str(s.economics.compute.cad_yearly), s.economics.compute.evidence,
+    str(cadYearly(s.economics.rent)), s.economics.rent.evidence,
+    str(cadYearly(s.economics.colocation)), s.economics.colocation.evidence,
+    str(cadYearly(s.economics.compute)), s.economics.compute.evidence,
     s.economics.notes,
     sc ? sc.it.toFixed(4) : '',
     sc && sc.shell !== null ? String(sc.shell) : '',

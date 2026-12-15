@@ -93,6 +93,12 @@
         "id": "AMP-11490",
         "kind": "Provincial Registry",
         "url": "https://majorprojects.alberta.ca/details/Beacon-Foothills-Artificial-Intelligence-Hub/11490"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2926",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,

@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-14T04:13:42.091Z",
+  "ran_at": "2026-12-15T05:45:47.136Z",
   "watchers": [
     {
       "watcher": "link-and-page-monitor",
@@ -21,10 +21,10 @@
       "watcher": "alberta-major-projects",
       "label": "Alberta Major Projects Registry",
       "status": "ok",
-      "ran_at": "2026-12-14T04:13:18.386Z",
-      "total_scanned": 953,
+      "ran_at": "2026-12-15T05:45:27.789Z",
+      "total_scanned": 955,
       "matched_count": 20,
-      "untracked_count": 4,
+      "untracked_count": 2,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
@@ -37,39 +37,39 @@
       "watcher": "aeso-queue",
       "label": "AESO Connection Project List",
       "status": "ok",
-      "ran_at": "2026-12-14T04:13:20.127Z",
+      "ran_at": "2026-12-15T05:45:29.513Z",
       "total_scanned": 327,
-      "matched_count": 71,
-      "untracked_count": 63,
+      "matched_count": 67,
+      "untracked_count": 57,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
         "added": 0,
         "changed": 0,
-        "removed": 0
+        "removed": 4
       }
     },
     {
       "watcher": "ieso-queue",
       "label": "IESO Connection Application Status",
       "status": "ok",
-      "ran_at": "2026-12-14T04:13:20.506Z",
+      "ran_at": "2026-12-15T05:45:30.732Z",
       "total_scanned": 2100,
-      "matched_count": 27,
-      "untracked_count": 14,
+      "matched_count": 17,
+      "untracked_count": 10,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
         "added": 0,
         "changed": 0,
-        "removed": 0
+        "removed": 10
       }
     },
     {
       "watcher": "iaac-registry",
       "label": "IAAC Impact Assessment Registry",
       "status": "ok",
-      "ran_at": "2026-12-14T04:13:21.927Z",
+      "ran_at": "2026-12-15T05:45:32.707Z",
       "total_scanned": 54,
       "matched_count": 4,
       "untracked_count": 0,
@@ -77,7 +77,7 @@
       "diff_counts": {
         "isBaseline": false,
         "added": 0,
-        "changed": 0,
+        "changed": 1,
         "removed": 0
       }
     },
@@ -85,21 +85,21 @@
       "watcher": "lobbying-registries",
       "label": "Federal & Provincial Lobbying Registries",
       "status": "ok",
-      "ran_at": "2026-12-14T04:13:42.087Z",
-      "total_scanned": 976227,
-      "matched_count": 59,
-      "untracked_count": 25,
+      "ran_at": "2026-12-15T05:45:47.125Z",
+      "total_scanned": 209092,
+      "matched_count": 5,
+      "untracked_count": 5,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
-        "added": 0,
+        "added": 5,
         "changed": 0,
-        "removed": 0
+        "removed": 59
       },
       "sources_status": {
         "bc_orl": {
           "status": "ok",
-          "scanned": 976227,
+          "scanned": 209092,
           "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
         },
         "federal_ocl": {

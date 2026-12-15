@@ -11,7 +11,7 @@ const { USER_AGENT, parseXlsxTable, excelSerialToIso } = require('../lib/zip-xls
 const { loadSnapshot, saveSnapshot, diffRecords, loadAtlasSites } = require('../lib/diff');
 
 const INDEX_URL = 'https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/';
-const NAME_RE = /data\s*cent|data\s*load|\ba\.?i\.?\b|beacon|estruxture|hyperscale|compute|mihta|wonder\s*valley|malachite|stratgrid|palliser|greenlight|havenz|kalina|teton|bitdeer/i;
+const NAME_RE = /data\s*cent(?:re|er)|data\s*load|\ba\.?i\.?\s*hub\b|hyperscale/i;
 const TRACKED_FIELDS = ['status', 'name', 'planning_area', 'mw_type', 'stage', 'total_dts_mw', 'total_sts_mw', 'en1_isd', 'en2_isd', 'ca_modelled', 'inclusion'];
 
 async function discoverLatestXlsxUrl() {

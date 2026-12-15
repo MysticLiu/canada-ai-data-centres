@@ -99,6 +99,18 @@
         "id": "AMP-11492",
         "kind": "Provincial Registry",
         "url": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2928",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2970",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,
