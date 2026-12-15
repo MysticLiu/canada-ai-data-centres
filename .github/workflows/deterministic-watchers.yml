@@ -14,13 +14,19 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
+  id-token: write
 
 jobs:
   watch:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -29,19 +35,44 @@ jobs:
 
       - name: Run deterministic public government watchers & open issues on diffs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
         run: |
           LIST="${{ github.event.inputs.watchers || 'amp,aeso,ieso,iaac,lobbying' }}"
           node scripts/watchers/run-watchers.js --only="$LIST" --write --open-issues
 
-      - name: Commit updated watcher baseline snapshots
+      - name: Rebuild dashboard radar if government queue snapshots changed
+        id: commit
         run: |
           if [ -n "$(git status --porcelain data/watchers/)" ]; then
+            node scripts/build.js --touch-updated
+            node scripts/build.js --check
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/watchers/
-            git commit -m "chore(watchers): update deterministic government queue snapshots"
+            git add data/watchers/ data/meta.json data.js dataset.csv feed.xml changes.json
+            git commit -m "chore(watchers): sync live government queue snapshots and rebuild radar"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "No snapshot changes."
+            echo "No government queue snapshot changes."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Upload Pages artifact if updated (for GitHub Actions Pages mode)
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy-pages:
+    needs: watch
+    if: needs.watch.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4

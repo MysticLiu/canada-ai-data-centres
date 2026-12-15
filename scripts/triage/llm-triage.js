@@ -23,7 +23,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const { USER_AGENT, SEC_USER_AGENT, decodeXmlEntities, classifySource } = require('../lib/zip-xlsx');
 const { loadSnapshot, saveSnapshot, loadAtlasSites } = require('../lib/diff');
-const { openDraftPr } = require('../lib/github');
+const { openDraftPr, upsertIssue, getRepoContext } = require('../lib/github');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const SEEN_PATH = path.join(ROOT, 'data', 'watchers', 'triage-seen.json');
@@ -33,14 +33,37 @@ const ALLOWED_BASES = new Set(['IT', 'Facility', 'Power', 'System', 'Unspecified
 
 const RSS_FEEDS = [
   {
+    name: 'GlobeNewswire Canada Direct Releases',
+    url: 'https://www.globenewswire.com/RssFeed/country/Canada/feedTitle/GlobeNewswire%20-%20News%20from%20Canada',
+    filterKeywords: true
+  },
+  {
+    name: 'Government of Canada Official News Feed',
+    url: 'https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=50&format=atom',
+    filterKeywords: true
+  },
+  {
     name: 'Canadian Municipal & Regulatory Portals',
-    url: 'https://news.google.com/rss/search?q=(site:civicweb.net+OR+site:escribemeetings.com+OR+site:auc.ab.ca+OR+site:regie-energie.qc.ca+OR+site:oakville.ca+OR+site:vaughan.ca+OR+site:toronto.ca)+("data+centre"+OR+"data+center"+OR+"centre+de+données")&hl=en-CA&gl=CA&ceid=CA:en'
+    url: 'https://news.google.com/rss/search?q=(site:civicweb.net+OR+site:escribemeetings.com+OR+site:auc.ab.ca+OR+site:regie-energie.qc.ca+OR+site:oakville.ca+OR+site:vaughan.ca+OR+site:toronto.ca)+("data+centre"+OR+"data+center"+OR+"centre+de+données")&hl=en-CA&gl=CA&ceid=CA:en',
+    filterKeywords: false
   },
   {
     name: 'Canadian AI Data Centre Wires & Filings',
-    url: 'https://news.google.com/rss/search?q=("AI+data+centre"+OR+"AI+data+center"+OR+"sovereign+AI"+OR+"hyperscale+data+centre")+(Alberta+OR+Ontario+OR+Quebec+OR+"British+Columbia"+OR+Saskatchewan+OR+"Nova+Scotia")+when:14d&hl=en-CA&gl=CA&ceid=CA:en'
+    url: 'https://news.google.com/rss/search?q=("AI+data+centre"+OR+"AI+data+center"+OR+"sovereign+AI"+OR+"hyperscale+data+centre")+(Alberta+OR+Ontario+OR+Quebec+OR+"British+Columbia"+OR+Saskatchewan+OR+"Nova+Scotia")+when:14d&hl=en-CA&gl=CA&ceid=CA:en',
+    filterKeywords: false
   }
 ];
+
+const FEED_DC_KEYWORD_RE = /data\s*cent(?:re|er)|sovereign\s+ai|ai\s+compute|ai\s+infrastructure|hyperscale|gpu\s+cloud|colocation|megawatt|\bmw\b.*(?:compute|ai|server)/i;
+
+function unwrapFeedUrl(rawLink) {
+  try {
+    const u = new URL(rawLink);
+    const embedded = u.searchParams.get('url');
+    if (embedded && embedded.startsWith('http')) return embedded;
+  } catch {}
+  return rawLink;
+}
 
 function normalizeForQuoteMatch(s) {
   return String(s || '')
@@ -67,35 +90,45 @@ function htmlToPlainText(html) {
 async function discoverSecFilings(days = 14) {
   const end = new Date().toISOString().slice(0, 10);
   const start = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
-  const q = encodeURIComponent('("data center" OR "data centre" OR "AI compute" OR "GPU") ("Alberta" OR "Ontario" OR "Quebec" OR "British Columbia" OR "Nova Scotia" OR "Saskatchewan")');
-  const url = `https://efts.sec.gov/LATEST/search-index?q=${q}&dateRange=custom&startdt=${start}&enddt=${end}&forms=8-K,6-K,10-Q,10-K`;
-
-  const res = await fetch(url, {
-    headers: { 'User-Agent': SEC_USER_AGENT, 'Accept': 'application/json' },
-    signal: AbortSignal.timeout(20000)
-  });
-  if (!res.ok) throw new Error(`SEC EDGAR EFTS returned HTTP ${res.status}`);
-  const data = await res.json();
-  const hits = data?.hits?.hits || [];
+  const queries = [
+    '"data center" "Alberta"',
+    '"data center" "Ontario"',
+    '"data center" "Quebec"',
+    '"data center" "British Columbia"',
+    '"data centre" "Canada"',
+    '"AI compute" "Canada"'
+  ];
   const items = [];
+  const seenDocs = new Set();
 
-  for (const h of hits.slice(0, 12)) {
-    const src = h._source || {};
-    const cik = String((src.ciks || [])[0] || '').replace(/^0+/, '');
-    const adsh = String(src.adsh || '').replace(/-/g, '');
-    const docFile = String(h._id || '').split(':')[1] || '';
-    if (!cik || !adsh || !docFile) continue;
-    const docUrl = `https://www.sec.gov/Archives/edgar/data/${cik}/${adsh}/${docFile}`;
-    items.push({
-      id: `sec:${h._id}`,
-      channel: 'SEC EDGAR',
-      title: `${(src.display_names || [])[0] || 'SEC Issuer'} · ${src.form || 'Filing'} (${src.file_date || ''})`,
-      url: docUrl,
-      date: src.file_date || end,
-      fetchHeaders: { 'User-Agent': SEC_USER_AGENT }
+  for (const rawQ of queries) {
+    const url = `https://efts.sec.gov/LATEST/search-index?q=${encodeURIComponent(rawQ)}&dateRange=custom&startdt=${start}&enddt=${end}&forms=8-K,6-K,10-Q,10-K`;
+    const res = await fetch(url, {
+      headers: { 'User-Agent': SEC_USER_AGENT, 'Accept': 'application/json' },
+      signal: AbortSignal.timeout(15000)
     });
+    if (!res.ok) continue;
+    const data = await res.json();
+    for (const h of (data?.hits?.hits || []).slice(0, 5)) {
+      if (seenDocs.has(h._id)) continue;
+      seenDocs.add(h._id);
+      const src = h._source || {};
+      const cik = String((src.ciks || [])[0] || '').replace(/^0+/, '');
+      const adsh = String(src.adsh || '').replace(/-/g, '');
+      const docFile = String(h._id || '').split(':')[1] || '';
+      if (!cik || !adsh || !docFile) continue;
+      const docUrl = `https://www.sec.gov/Archives/edgar/data/${cik}/${adsh}/${docFile}`;
+      items.push({
+        id: `sec:${h._id}`,
+        channel: 'SEC EDGAR',
+        title: `${(src.display_names || [])[0] || 'SEC Issuer'} · ${src.form || 'Filing'} (${src.file_date || ''})`,
+        url: docUrl,
+        date: src.file_date || end,
+        fetchHeaders: { 'User-Agent': SEC_USER_AGENT }
+      });
+    }
   }
-  return items;
+  return items.slice(0, 14);
 }
 
 async function discoverRssItems() {
@@ -108,13 +141,21 @@ async function discoverRssItems() {
       });
       if (!res.ok) continue;
       const xml = await res.text();
-      for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)) {
-        const block = m[1];
-        const title = decodeXmlEntities((block.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, '').trim();
-        const link = decodeXmlEntities((block.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '').trim();
-        const pubDate = ((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '').trim();
-        const desc = htmlToPlainText((block.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
+      // Support both RSS <item> and Atom <entry>
+      const blocks = [
+        ...[...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)].map(m => m[1]),
+        ...[...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/gi)].map(m => m[1])
+      ];
+      for (const block of blocks) {
+        const title = decodeXmlEntities((block.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, '').trim();
+        const rssLink = ((block.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '').trim();
+        const atomLink = ((block.match(/<link[^>]+href="([^"]+)"/i) || [])[1] || '').trim();
+        const rawLink = decodeXmlEntities(rssLink || atomLink);
+        const link = unwrapFeedUrl(rawLink);
+        const pubDate = ((block.match(/<(?:pubDate|published|updated)>([\s\S]*?)<\/(?:pubDate|published|updated)>/i) || [])[1] || '').trim();
+        const desc = htmlToPlainText(((block.match(/<(?:description|summary|content)[^>]*>([\s\S]*?)<\/(?:description|summary|content)>/i) || [])[1] || ''));
         if (!title || !link || !link.startsWith('http')) continue;
+        if (feed.filterKeywords && !FEED_DC_KEYWORD_RE.test(title + ' ' + desc)) continue;
         items.push({
           id: `rss:${link}`,
           channel: feed.name,
@@ -495,14 +536,28 @@ async function main() {
     execFileSync('git', ['commit', '-m', `Triage(${today}): ${verified.length} candidate filing update(s) for verification`], { cwd: ROOT, stdio: 'inherit' });
     execFileSync('git', ['push', '-f', 'origin', branch], { cwd: ROOT, stdio: 'inherit' });
 
-    const pr = await openDraftPr({
-      head: branch,
-      base: 'main',
-      title: `[Triage] Weekly filing updates (${today}) — ${verified.length} site(s)`,
-      body: buildPrBody(verified, rejected, llm.provider),
-      labels: ['needs-review', 'automated-triage']
-    });
-    console.log(`✓ Opened Draft PR #${pr.number}: ${pr.url}`);
+    const prBody = buildPrBody(verified, rejected, llm.provider);
+    try {
+      const pr = await openDraftPr({
+        head: branch,
+        base: 'main',
+        title: `[Triage] Weekly filing updates (${today}) — ${verified.length} site(s)`,
+        body: prBody,
+        labels: ['needs-review', 'automated-triage']
+      });
+      console.log(`✓ Opened Draft PR #${pr.number}: ${pr.url}`);
+    } catch (prErr) {
+      console.warn(`Draft PR creation blocked (${prErr.message}); falling back to Triage Issue with 1-click PR link.`);
+      const { repo } = getRepoContext();
+      const compareUrl = `https://github.com/${repo}/compare/main...${encodeURIComponent(branch)}?expand=1`;
+      const issue = await upsertIssue({
+        title: `[Triage Ready] Weekly filing updates (${today}) — ${verified.length} site(s)`,
+        body: `> **1-Click Review & Merge:** [Open Pull Request for \`${branch}\`](${compareUrl})\n> *(Tip: Enable "Allow GitHub Actions to create and approve pull requests" in Settings → Actions → General so future runs open Draft PRs directly.)*\n\n${prBody}`,
+        labels: ['needs-review', 'automated-triage'],
+        dedupeKey: `triage-branch-${today}`
+      });
+      console.log(`✓ Opened Triage Issue #${issue.number}: ${issue.url}`);
+    }
   }
 }
 

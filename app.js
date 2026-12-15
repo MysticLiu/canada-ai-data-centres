@@ -126,6 +126,9 @@ for(const dl of [$('methodDialog'),$('changelogDialog')]){
  dl.onclick=e=>{if(e.target===dl){let b=dl.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dl.close()}};
 }
 
+const fmtIsoDate=iso=>{if(!iso||!/^\d{4}-\d{2}-\d{2}$/.test(iso))return iso||'';const [y,m,d]=iso.split('-').map(Number);const mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1];return d+' '+mo+' '+y};
+if($('datelineDate'))$('datelineDate').textContent=fmtIsoDate(registryMeta.registry_updated);
+if($('fxSummary'))$('fxSummary').innerHTML='All headline amounts are in Canadian dollars at C$'+esc(registryMeta.fx.cad_per_usd)+' per US$1 from the <a href="'+esc(registryMeta.fx.source_url)+'" target="_blank" rel="noopener">Bank of Canada</a> ('+esc(registryMeta.fx.date)+'). <b>Rent</b> pays the property owner; <b>Colocation</b> pays the facility operator; <b>Compute revenue</b> pays for server/accelerator access. These cash flows overlap and must not be summed.';
 $('coverage').textContent='Living Registry v'+registryMeta.registry_version+' (baseline snapshot '+registryMeta.snapshot_date+', updated '+registryMeta.registry_updated+'). The default view covers reported AI use and announced AI projects, including mixed-use and research sites, excluding early proposals and the optional watchlist. Use All types and enable Proposed for all '+sites.length+' records. No qualifying site was verified in Yukon or Nunavut.';
 $('fullExportLabel').textContent='Download all '+sites.length+' records · '+columns.length+' columns (CSV)';
 $('stageDefs').innerHTML=stages.map(s=>'<p>'+statusTag(s)+' '+stageDefs[s]+'</p>').join('');
@@ -301,7 +304,11 @@ function evidenceHtml(d){
   :'';
  const issueUrl=REPO_URL+'/issues/new?template=site-update.yml&site_id='+encodeURIComponent(d.id)+'&title='+encodeURIComponent('[Site Update] '+d.id+' · '+d.name);
  const staleNote=d.evidence.stale60d?'<div class="calloutWarn"><b>60-Day Verification Queue:</b> Active '+esc(stageNames[d.stage])+' record was last reviewed in '+esc(d.date)+' ('+d.evidence.ageDays+'d ago). Help keep this record current by submitting a recent public filing below.</div>':'';
- return '<section class="sources"><h3>Evidence &amp; primary filings</h3><p class="footnote">Source review · '+esc(d.date)+' · Verified '+esc(d.evidence.lastVerified)+'</p>'+staleNote+regHtml+targetHtml+srcHtml+'<h3>Status history</h3>'+histHtml+'<div class="detailFooterActions"><button class="bare model">'+icon('book')+'Methodology</button><a class="submitLink" target="_blank" rel="noopener noreferrer" href="'+esc(issueUrl)+'">'+icon('plus',14)+'Suggest update / submit filing</a></div></section>';
+ const liveSnapshots=(typeof registryRadar!=='undefined'&&registryRadar.bySiteId?.[d.id])||[];
+ const liveSyncHtml=liveSnapshots.length
+  ?'<div class="liveSyncBox"><div class="liveSyncTitle"><span>Auto-Synced Government Queue Status</span><span>'+esc(registryRadar.synced_at||'')+'</span></div>'+liveSnapshots.map(ls=>'<div class="liveSyncRow"><span><b>'+esc(ls.key)+'</b> · '+esc(ls.authority)+'</span><span>'+esc(ls.summary)+'</span></div>').join('')+'</div>'
+  :'';
+ return '<section class="sources"><h3>Evidence &amp; primary filings</h3><p class="footnote">Source review · '+esc(d.date)+' · Verified '+esc(d.evidence.lastVerified)+'</p>'+staleNote+liveSyncHtml+regHtml+targetHtml+srcHtml+'<h3>Status history</h3>'+histHtml+'<div class="detailFooterActions"><button class="bare model">'+icon('book')+'Methodology</button><a class="submitLink" target="_blank" rel="noopener noreferrer" href="'+esc(issueUrl)+'">'+icon('plus',14)+'Suggest update / submit filing</a></div></section>';
 }
 
 let lastScroll=0,lastView=null;
@@ -594,6 +601,17 @@ function renderAnalytics(){
 
   +'<div class="panel"><div class="panelHead"><div><h3>Provincial Supply &amp; Verification Matrix</h3><div class="panelNote">Deduplicated physical campuses by province. Click a row to filter the atlas.</div></div></div>'
   +'<div class="provTableWrap"><table class="provTable"><thead><tr><th>Province</th><th class="num">Dedup / Total</th><th class="num">On / Bld / Plan</th><th class="num">Online IT-Eq</th><th class="num">Pipeline IT-Eq</th><th class="num">Power / Unspec.</th><th class="num">Risk-Weighted</th><th class="num">Tier 1–2 %</th></tr></thead><tbody>'+provRows+'</tbody></table></div></div>'
+  +(typeof registryRadar!=='undefined'&&registryRadar.untrackedQueue?.length?(function(){
+   const pr=$('province').value;
+   const qRows=registryRadar.untrackedQueue.filter(q=>!pr||q.prov===pr);
+   if(!qRows.length)return '';
+   const wBadges=(registryRadar.watchers||[]).filter(w=>w.status==='ok').map(w=>'<span class="radarBadge">'+esc(w.label)+': <b>'+Number(w.total_scanned||0).toLocaleString('en-CA')+'</b> scanned</span>').join('');
+   return '<div class="panel"><div class="panelHead"><div><h3>Live Government Queue Radar · Auto-Synced ('+esc(registryRadar.synced_at||'Live')+')</h3><div class="panelNote">Unverified raw utility &amp; provincial filings detected automatically by scheduled watchers (IESO, AESO Data Load ≥50 MW, Alberta Major Projects). Excluded from verified capacity rollups above until editorial verification confirms dedicated AI scope.</div></div></div>'
+    +'<div class="radarMeta">'+wBadges+'</div>'
+    +'<div class="provTableWrap"><table class="provTable"><thead><tr><th>Queue ID</th><th>Source</th><th>Project / Filing Name</th><th>Applicant / Area</th><th class="num">Requested Load</th><th>Queue Status</th><th>Target ISD</th></tr></thead><tbody>'
+    +qRows.slice(0,16).map(q=>'<tr onclick="window.open(\''+esc(q.url)+'\',\'_blank\',\'noopener\')"><td><code>'+esc(q.key)+'</code></td><td>'+esc(q.source)+'</td><td><b>'+esc(q.name)+'</b></td><td>'+esc(q.applicant)+'</td><td class="num">'+esc(q.mw_label)+'</td><td>'+esc(q.status)+'</td><td>'+esc(q.isd)+'</td></tr>').join('')
+    +'</tbody></table></div></div>';
+  })():'')
   +'</div>';
 
  $('basisIt').onclick=()=>{anaBasis='it';renderAnalytics()};

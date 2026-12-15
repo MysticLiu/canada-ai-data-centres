@@ -264,7 +264,129 @@ function buildCsv(rows) {
   return '\ufeff' + [COLUMNS, ...rows].map(r => r.map(quote).join(',')).join('\r\n') + '\r\n';
 }
 
+function buildWatcherRadar() {
+  const wDir = path.join(DATA_DIR, 'watchers');
+  const readJson = name => {
+    const p = path.join(wDir, name);
+    if (!fs.existsSync(p)) return null;
+    try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; }
+  };
+
+  const amp = readJson('alberta-major-projects.json');
+  const aeso = readJson('aeso-queue.json');
+  const ieso = readJson('ieso-queue.json');
+  const iaac = readJson('iaac-registry.json');
+  const lastRun = readJson('last-run.json');
+
+  const bySiteId = {};
+  const attach = (siteId, entry) => {
+    if (!siteId) return;
+    if (!bySiteId[siteId]) bySiteId[siteId] = [];
+    bySiteId[siteId].push(entry);
+  };
+
+  const untracked = [];
+
+  if (amp?.records) {
+    for (const r of Object.values(amp.records)) {
+      const statusParts = [r.stage_detail || r.stage, r.cost_cad_m ? `C$${Number(r.cost_cad_m).toLocaleString('en-CA')}M` : '', r.schedule_start && r.schedule_end ? `${r.schedule_start}–${r.schedule_end}` : (r.schedule_start || '')].filter(Boolean);
+      if (r.atlas_site_id) {
+        attach(r.atlas_site_id, { authority: 'Alberta Major Projects', key: r.key, summary: statusParts.join(' · '), url: r.url });
+      } else {
+        untracked.push({
+          key: r.key,
+          source: 'Alberta Major Projects',
+          prov: 'AB',
+          name: r.name,
+          applicant: r.developer || 'Undisclosed',
+          location: r.municipalities || 'Alberta',
+          mw_label: r.power_mw ? `${r.power_mw} MW` : (r.cost_cad_m ? `C$${Number(r.cost_cad_m).toLocaleString('en-CA')}M est.` : 'Undisclosed'),
+          mw_sort: Number(r.power_mw) || 0,
+          status: r.stage_detail || r.stage || 'Listed',
+          isd: r.schedule_end || r.schedule_start || '—',
+          url: r.url
+        });
+      }
+    }
+  }
+
+  if (aeso?.records) {
+    for (const r of Object.values(aeso.records)) {
+      const mwStr = r.total_dts_mw > 0 ? `${r.total_dts_mw} MW DTS` : (r.total_sts_mw > 0 ? `${r.total_sts_mw} MW STS` : '');
+      const statusParts = [`Stage ${r.stage}`, mwStr, r.status, r.en1_isd && r.en1_isd !== 'Under Review' ? `ISD ${r.en1_isd}` : ''].filter(Boolean);
+      if (r.atlas_site_id) {
+        attach(r.atlas_site_id, { authority: 'AESO Queue', key: r.key, summary: statusParts.join(' · '), url: r.url });
+      } else if (/data\s*load/i.test(r.mw_type) && r.total_dts_mw >= 50) {
+        untracked.push({
+          key: r.key,
+          source: 'AESO Queue',
+          prov: 'AB',
+          name: r.name.replace(/^P\d+\s+/i, ''),
+          applicant: r.planning_area || 'AESO Applicant',
+          location: r.planning_area || 'Alberta',
+          mw_label: `${r.total_dts_mw} MW DTS`,
+          mw_sort: r.total_dts_mw,
+          status: `Stage ${r.stage} · ${r.status}`,
+          isd: r.en1_isd || '—',
+          url: aeso.index_url || r.url
+        });
+      }
+    }
+  }
+
+  if (ieso?.records) {
+    for (const r of Object.values(ieso.records)) {
+      const statusParts = [r.sia_status, r.size_mw, r.proposed_isd ? `ISD ${r.proposed_isd}` : ''].filter(Boolean);
+      if (r.atlas_site_id) {
+        attach(r.atlas_site_id, { authority: 'IESO Queue', key: r.key, summary: statusParts.join(' · '), url: r.url });
+      } else if (/active/i.test(r.sia_status)) {
+        const mwNum = parseFloat((r.size_mw || '').replace(/[^0-9.]/g, '')) || 0;
+        untracked.push({
+          key: r.key,
+          source: 'IESO Queue',
+          prov: 'ON',
+          name: r.name,
+          applicant: r.applicant || 'IESO Applicant',
+          location: r.location || 'Ontario',
+          mw_label: r.size_mw || 'Undisclosed',
+          mw_sort: mwNum,
+          status: `SIA ${r.sia_status}`,
+          isd: r.proposed_isd || '—',
+          url: r.url
+        });
+      }
+    }
+  }
+
+  if (iaac?.records) {
+    for (const r of Object.values(iaac.records)) {
+      const statusParts = [`${r.document_count} doc${r.document_count === 1 ? '' : 's'}`, r.latest_date ? `latest ${r.latest_date}` : ''].filter(Boolean);
+      if (r.atlas_site_id) {
+        attach(r.atlas_site_id, { authority: 'IAAC Federal Registry', key: r.key, summary: statusParts.join(' · '), url: r.url });
+      }
+    }
+  }
+
+  untracked.sort((a, b) => (a.prov === 'ON' && b.prov !== 'ON' ? -1 : a.prov !== 'ON' && b.prov === 'ON' ? 1 : 0) || (b.mw_sort - a.mw_sort) || a.key.localeCompare(b.key));
+
+  return {
+    synced_at: lastRun?.ran_at ? lastRun.ran_at.slice(0, 10) : null,
+    watchers: (lastRun?.watchers || []).map(w => ({
+      watcher: w.watcher,
+      label: w.label,
+      status: w.status,
+      total_scanned: w.total_scanned,
+      matched_count: w.matched_count,
+      untracked_count: w.untracked_count
+    })),
+    bySiteId,
+    untrackedQueue: untracked.slice(0, 24),
+    untrackedTotal: untracked.length
+  };
+}
+
 function buildDataJs(meta, changelog, orderedSites, rows) {
+  const radar = buildWatcherRadar();
   // Compact runtime enrichment map keyed by site ID (keeps data.js lean while preserving full structured metadata)
   const enrichment = {};
   for (const s of orderedSites) {
@@ -301,6 +423,7 @@ function buildDataJs(meta, changelog, orderedSites, rows) {
     '// Do not hand-edit this file. Edit the JSON files in /data/ and run `node scripts/build.js`.',
     `const registryMeta=${JSON.stringify(meta)};`,
     `const registryChangelog=${JSON.stringify(changelog)};`,
+    `const registryRadar=${JSON.stringify(radar)};`,
     `const columns=${JSON.stringify(COLUMNS)};`,
     `const snapshotRows=[\n${rows.map(r => JSON.stringify(r)).join(',\n')}\n];`,
     `const registryExtras=${JSON.stringify(enrichment)};`,
@@ -367,6 +490,12 @@ async function main() {
   const args = new Set(process.argv.slice(2));
   if (args.has('--update-fx')) {
     await maybeUpdateFx();
+  }
+  if (args.has('--touch-updated')) {
+    const metaPath = path.join(DATA_DIR, 'meta.json');
+    const m = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    m.registry_updated = new Date().toISOString().slice(0, 10);
+    fs.writeFileSync(metaPath, JSON.stringify(m, null, 2) + '\n', 'utf8');
   }
 
   const checkMode = args.has('--check');

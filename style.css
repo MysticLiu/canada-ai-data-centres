@@ -113,6 +113,12 @@ input::placeholder{color:#99adbd}#listheader{padding:12px 19px;justify-content:s
 .sourceRow small{display:block;color:#8fa7b9;font-size:.73rem;margin-top:1px}
 .targetHint{font-size:.77rem;color:#9ab3c5;background:#101f2d;border:1px dashed #294154;border-radius:6px;padding:8px 10px;margin:8px 0 10px;line-height:1.45}
 .targetHint b{color:#c9dfee}
+.liveSyncBox{background:#0e2426;border:1px solid #215750;border-radius:7px;padding:9px 11px;margin:8px 0 12px;display:grid;gap:5px;font-size:.79rem}
+.liveSyncTitle{font-size:.71rem;text-transform:uppercase;letter-spacing:.7px;color:var(--accent);font-weight:630;display:flex;justify-content:space-between}
+.liveSyncRow{display:flex;justify-content:space-between;gap:10px;color:#cde8e3}.liveSyncRow b{font-family:var(--mono);font-size:.75rem;color:#fff}
+.radarMeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.radarBadge{font-size:.75rem;padding:4px 9px;border-radius:6px;background:#132738;border:1px solid #27445a;color:#c7ddec}
+.radarBadge b{color:var(--accent);font-family:var(--mono)}
 
 /* Status History Timeline */
 .histList{display:grid;gap:9px;margin:8px 0 12px;padding-left:12px;border-left:2px solid #243b4e}
