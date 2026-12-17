@@ -1,6 +1,6 @@
 {
   "watcher": "lobbying-registries",
-  "fetched_at": "2026-12-15T05:45:47.125Z",
+  "fetched_at": "2026-12-17T18:31:13.697Z",
   "sources_status": {
     "bc_orl": {
       "status": "ok",
@@ -21,7 +21,7 @@
     }
   },
   "total_scanned": 209092,
-  "matched_count": 5,
+  "matched_count": 4,
   "records": {
     "BC-ORL-6350": {
       "key": "BC-ORL-6350",
@@ -57,18 +57,6 @@
       "status": "Active / Registered",
       "effective_date": "",
       "subject_excerpt": "ECABC is advocating for the provincial government and BC Hydro to adopt policies that support the development and construction of data and AI centres. Intended Outcomes: Attract investment for British Columbia that will create well-paying jobs for BC skilled tradespeople.",
-      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
-    },
-    "BC-ORL-6566": {
-      "key": "BC-ORL-6566",
-      "jurisdiction": "BC-ORL",
-      "reg_id": "R-56583581",
-      "name": "Global Relay Communications Inc.",
-      "organization": "Global Relay Communications Inc.",
-      "firm": "GT & Company Executive Advisors",
-      "status": "Active / Registered",
-      "effective_date": "",
-      "subject_excerpt": "Global Relay is seeking to understand the provincial government's AI infrastructure and security solutions, policies regarding digital sovereignty and discuss options for data security. For government, Global Relay’s workflow automation provides a tangible value add—triaging citi",
       "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
     },
     "BC-ORL-1689": {

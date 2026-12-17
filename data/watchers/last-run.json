@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-15T05:45:47.136Z",
+  "ran_at": "2026-12-17T18:31:15.224Z",
   "watchers": [
     {
       "watcher": "link-and-page-monitor",
@@ -21,8 +21,8 @@
       "watcher": "alberta-major-projects",
       "label": "Alberta Major Projects Registry",
       "status": "ok",
-      "ran_at": "2026-12-15T05:45:27.789Z",
-      "total_scanned": 955,
+      "ran_at": "2026-12-17T18:30:59.124Z",
+      "total_scanned": 956,
       "matched_count": 20,
       "untracked_count": 2,
       "broken_links_count": 0,
@@ -37,7 +37,7 @@
       "watcher": "aeso-queue",
       "label": "AESO Connection Project List",
       "status": "ok",
-      "ran_at": "2026-12-15T05:45:29.513Z",
+      "ran_at": "2026-12-17T18:31:01.193Z",
       "total_scanned": 327,
       "matched_count": 67,
       "untracked_count": 57,
@@ -46,14 +46,14 @@
         "isBaseline": false,
         "added": 0,
         "changed": 0,
-        "removed": 4
+        "removed": 0
       }
     },
     {
       "watcher": "ieso-queue",
       "label": "IESO Connection Application Status",
       "status": "ok",
-      "ran_at": "2026-12-15T05:45:30.732Z",
+      "ran_at": "2026-12-17T18:31:01.575Z",
       "total_scanned": 2100,
       "matched_count": 17,
       "untracked_count": 10,
@@ -62,14 +62,14 @@
         "isBaseline": false,
         "added": 0,
         "changed": 0,
-        "removed": 10
+        "removed": 0
       }
     },
     {
       "watcher": "iaac-registry",
       "label": "IAAC Impact Assessment Registry",
       "status": "ok",
-      "ran_at": "2026-12-15T05:45:32.707Z",
+      "ran_at": "2026-12-17T18:31:03.505Z",
       "total_scanned": 54,
       "matched_count": 4,
       "untracked_count": 0,
@@ -85,16 +85,16 @@
       "watcher": "lobbying-registries",
       "label": "Federal & Provincial Lobbying Registries",
       "status": "ok",
-      "ran_at": "2026-12-15T05:45:47.125Z",
+      "ran_at": "2026-12-17T18:31:13.697Z",
       "total_scanned": 209092,
-      "matched_count": 5,
-      "untracked_count": 5,
+      "matched_count": 4,
+      "untracked_count": 4,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
-        "added": 5,
+        "added": 0,
         "changed": 0,
-        "removed": 59
+        "removed": 1
       },
       "sources_status": {
         "bc_orl": {
