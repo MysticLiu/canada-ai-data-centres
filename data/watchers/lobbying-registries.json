@@ -1,10 +1,10 @@
 {
   "watcher": "lobbying-registries",
-  "fetched_at": "2026-12-17T18:31:13.697Z",
+  "fetched_at": "2026-12-21T21:44:19.385Z",
   "sources_status": {
     "bc_orl": {
       "status": "ok",
-      "scanned": 209092,
+      "scanned": 212402,
       "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
     },
     "federal_ocl": {
@@ -20,9 +20,57 @@
       "note": "Carrefour Lobby Québec does not yet publish an unauthenticated bulk CSV on Données Québec; export CSV from carrefourlobby.quebec and pass --qc-csv=<file>."
     }
   },
-  "total_scanned": 209092,
-  "matched_count": 4,
+  "total_scanned": 212402,
+  "matched_count": 6,
   "records": {
+    "BC-ORL-6906": {
+      "key": "BC-ORL-6906",
+      "jurisdiction": "BC-ORL",
+      "reg_id": "R-56586230",
+      "name": "Bell Canada",
+      "organization": "Bell Canada",
+      "firm": "Upstream Strategy Group",
+      "status": "Active / Registered",
+      "effective_date": "",
+      "subject_excerpt": "Advocacy regarding Bell's proposed development in British Columbia, developed in partnership with a First Nation. Topics include the allocation of electricity and substation capacity from BC Hydro for the project; the treatment of projects that were already in BC Hydro's queue un",
+      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
+    },
+    "BC-ORL-6566": {
+      "key": "BC-ORL-6566",
+      "jurisdiction": "BC-ORL",
+      "reg_id": "R-56586031",
+      "name": "Global Relay Communications Inc.",
+      "organization": "Global Relay Communications Inc.",
+      "firm": "GT & Company Executive Advisors",
+      "status": "Active / Registered",
+      "effective_date": "",
+      "subject_excerpt": "Global Relay is seeking to understand the provincial government's AI infrastructure and security solutions, policies regarding digital sovereignty and discuss options for data security. For government, Global Relay’s workflow automation provides a tangible value add—triaging citi",
+      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
+    },
+    "BC-ORL-1313": {
+      "key": "BC-ORL-1313",
+      "jurisdiction": "BC-ORL",
+      "reg_id": "R-56585996",
+      "name": "Electrical Contractors Association of British Columbia",
+      "organization": "Electrical Contractors Association of British Columbia",
+      "firm": "",
+      "status": "Active / Registered",
+      "effective_date": "",
+      "subject_excerpt": "ECABC is advocating for the provincial government and BC Hydro to adopt policies that support the construction of industrial projects, data and AI centres. Intended Outcomes: Attract investment for British Columbia that will create well-paying jobs for BC skilled tradespeople.",
+      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
+    },
+    "BC-ORL-6829": {
+      "key": "BC-ORL-6829",
+      "jurisdiction": "BC-ORL",
+      "reg_id": "R-56585645",
+      "name": "0768723 BC Ltd.",
+      "organization": "0768723 BC Ltd.",
+      "firm": "Communication Ink Media & Public Relations Ltd.",
+      "status": "Active / Registered",
+      "effective_date": "",
+      "subject_excerpt": "Obtaining information regarding possible acquisition of power from BC Hydro and Fortis BC for micro data centres in BC.",
+      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
+    },
     "BC-ORL-6350": {
       "key": "BC-ORL-6350",
       "jurisdiction": "BC-ORL",
@@ -33,30 +81,6 @@
       "status": "Active / Registered",
       "effective_date": "",
       "subject_excerpt": "Advocacy and recommendations regarding data centres, power allocation, partnerships with First Nations, sustainable economic development, and development of sovereign AI capacity",
-      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
-    },
-    "BC-ORL-6806": {
-      "key": "BC-ORL-6806",
-      "jurisdiction": "BC-ORL",
-      "reg_id": "R-56585381",
-      "name": "Global Relay Communications Inc.",
-      "organization": "Global Relay Communications Inc.",
-      "firm": "Edelman Canada",
-      "status": "Active / Registered",
-      "effective_date": "",
-      "subject_excerpt": "Global Relay is seeking to understand the provincial government's AI infrastructure and security solutions, policies regarding digital sovereignty and discuss options for data security. For government, Global Relay’s workflow automation provides a tangible value add—triaging citi",
-      "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
-    },
-    "BC-ORL-1313": {
-      "key": "BC-ORL-1313",
-      "jurisdiction": "BC-ORL",
-      "reg_id": "R-56584470",
-      "name": "Electrical Contractors Association of British Columbia",
-      "organization": "Electrical Contractors Association of British Columbia",
-      "firm": "",
-      "status": "Active / Registered",
-      "effective_date": "",
-      "subject_excerpt": "ECABC is advocating for the provincial government and BC Hydro to adopt policies that support the development and construction of data and AI centres. Intended Outcomes: Attract investment for British Columbia that will create well-paying jobs for BC skilled tradespeople.",
       "url": "https://www.lobbyistsregistrar.bc.ca/app/secure/orl/lrs/do/mssDtstRprt?file=ORL_Registration_Data.zip"
     },
     "BC-ORL-1689": {
