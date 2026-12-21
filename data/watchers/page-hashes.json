@@ -1,36 +1,15 @@
 {
   "watcher": "link-and-page-monitor",
-  "fetched_at": "2026-12-14T04:12:44.947Z",
-  "total_unique_urls": 276,
-  "broken_count": 13,
+  "fetched_at": "2026-12-21T22:13:35.553Z",
+  "total_unique_urls": 278,
+  "broken_count": 15,
   "hashed_pages_count": 28,
   "hashes": {
-    "https://www.malachite-one.com/faq": {
-      "hash": "e56f6cc40881cb83",
-      "text_len": 16234,
-      "sites": [
-        "ab10"
-      ]
-    },
-    "https://www.borealtechnologyhub.com/": {
-      "hash": "d52c4344113266d0",
-      "text_len": 4251,
-      "sites": [
-        "ab11"
-      ]
-    },
     "https://beacondatacenters.com/heartland-campus/": {
       "hash": "5570d02fab284d56",
       "text_len": 8866,
       "sites": [
         "ab13"
-      ]
-    },
-    "https://yourparkland.ca/TransAltaDataCentre": {
-      "hash": "7dd5258e005f5f6c",
-      "text_len": 27597,
-      "sites": [
-        "ab11"
       ]
     },
     "https://beacondatacenters.com/indus-campus/": {
@@ -40,11 +19,18 @@
         "ab12"
       ]
     },
-    "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/": {
-      "hash": "4194c219e4295bb8",
-      "text_len": 2596,
+    "https://www.malachite-one.com/faq": {
+      "hash": "e56f6cc40881cb83",
+      "text_len": 16234,
       "sites": [
-        "ab13"
+        "ab10"
+      ]
+    },
+    "https://yourparkland.ca/TransAltaDataCentre": {
+      "hash": "af077264e87026ec",
+      "text_len": 24532,
+      "sites": [
+        "ab11"
       ]
     },
     "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/": {
@@ -54,11 +40,18 @@
         "ab12"
       ]
     },
-    "https://pallisergrid.com/": {
-      "hash": "739282587341319d",
-      "text_len": 4290,
+    "https://www.borealtechnologyhub.com/": {
+      "hash": "234d899dd3b3c3fa",
+      "text_len": 5227,
       "sites": [
-        "ab21"
+        "ab11"
+      ]
+    },
+    "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/": {
+      "hash": "4194c219e4295bb8",
+      "text_len": 2596,
+      "sites": [
+        "ab13"
       ]
     },
     "https://stratgrid.ca/": {
@@ -82,6 +75,13 @@
         "ab21"
       ]
     },
+    "https://pallisergrid.com/": {
+      "hash": "b31e211576cdb6dc",
+      "text_len": 4993,
+      "sites": [
+        "ab21"
+      ]
+    },
     "https://iaac-aeic.gc.ca/050/evaluations/proj/90873": {
       "hash": "e290d9992beffb1a",
       "text_len": 31759,
@@ -90,7 +90,7 @@
       ]
     },
     "https://engaged.edmonton.ca/eetpdatacentre": {
-      "hash": "7e2606406ac4eacb",
+      "hash": "76a72e895e69e67d",
       "text_len": 48176,
       "sites": [
         "ab23"
@@ -129,33 +129,12 @@
       ]
     },
     "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status": {
-      "hash": "2eab55c9e1038739",
-      "text_len": 1096,
+      "hash": "1f77eb7d329c5176",
+      "text_len": 1139,
       "sites": [
         "on11",
         "on12",
         "on13"
-      ]
-    },
-    "https://local.microsoft.com/blog/etobicoke-construction-update/": {
-      "hash": "f48a39830ff458d2",
-      "text_len": 2008,
-      "sites": [
-        "on15"
-      ]
-    },
-    "https://local.microsoft.com/blog/markham-construction-update/": {
-      "hash": "a62d4f125a7a2b99",
-      "text_len": 2069,
-      "sites": [
-        "on17"
-      ]
-    },
-    "https://local.microsoft.com/blog/vaughan-construction-update/": {
-      "hash": "6f4e75e18def2494",
-      "text_len": 2196,
-      "sites": [
-        "on16"
       ]
     },
     "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/": {
@@ -165,47 +144,68 @@
         "on7"
       ]
     },
+    "https://local.microsoft.com/blog/etobicoke-construction-update/": {
+      "hash": "7ee14d2ebeba7b03",
+      "text_len": 4820,
+      "sites": [
+        "on15"
+      ]
+    },
+    "https://local.microsoft.com/blog/vaughan-construction-update/": {
+      "hash": "883aab393dd7a2d8",
+      "text_len": 5008,
+      "sites": [
+        "on16"
+      ]
+    },
     "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html": {
-      "hash": "0d0cb34b7d7ca856",
-      "text_len": 39356,
+      "hash": "68813201e84ec6e1",
+      "text_len": 42501,
       "sites": [
         "other7"
       ]
     },
+    "https://local.microsoft.com/blog/markham-construction-update/": {
+      "hash": "262808b615a88850",
+      "text_len": 4881,
+      "sites": [
+        "on17"
+      ]
+    },
     "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA": {
-      "hash": "0b22f5b31221569a",
-      "text_len": 39273,
+      "hash": "55ad70415f0f334f",
+      "text_len": 39467,
       "sites": [
         "other7"
       ]
     },
     "https://everwinddc.com/": {
-      "hash": "5f419ac83fcd1c4d",
-      "text_len": 29637,
+      "hash": "b5ea8efcdf2faf9b",
+      "text_len": 29512,
       "sites": [
         "other8",
         "other9"
       ]
     },
+    "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/": {
+      "hash": "8bd70ee3d96f4404",
+      "text_len": 5755,
+      "sites": [
+        "qc19"
+      ]
+    },
     "https://local.microsoft.com/blog/levis-datacenter-project-updates/": {
-      "hash": "73aaeb02097f20f8",
-      "text_len": 4336,
+      "hash": "29c125ff404a3b1f",
+      "text_len": 7148,
       "sites": [
         "qc17"
       ]
     },
     "https://local.microsoft.com/blog/lancienne-lorette-datacentre-construction-update/": {
-      "hash": "63be79a2a542df79",
-      "text_len": 2960,
+      "hash": "9c34d7b6c7ed5609",
+      "text_len": 5772,
       "sites": [
         "qc18"
-      ]
-    },
-    "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/": {
-      "hash": "ce70ed7a86c9c30a",
-      "text_len": 2943,
-      "sites": [
-        "qc19"
       ]
     }
   }
