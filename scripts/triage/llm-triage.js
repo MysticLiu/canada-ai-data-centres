@@ -6,8 +6,8 @@
  *    - SEC EDGAR Full-Text Search API (8-K, 6-K, 10-Q, 10-K mentioning Canadian data centres)
  *    - Public RSS feeds covering Canadian municipal council portals (CivicWeb, eScribe, AUC, Régie) & newswires
  * 2. Deduplicates against data/watchers/triage-seen.json.
- * 3. Uses a zero-cost/BYOK LLM (GEMINI_API_KEY, OPENAI_API_KEY, or free GitHub Models via GITHUB_TOKEN)
- *    to extract candidate updates into a strict JSON diff requiring a VERBATIM QUOTE + PRIMARY URL.
+ * 3. Uses a BYOK LLM (GEMINI_API_KEY, which has a free tier, or OPENAI_API_KEY) to extract candidate updates
+ *    into a strict JSON diff requiring a VERBATIM QUOTE + PRIMARY URL. Without a key, extraction is skipped with a warning.
  * 4. Verifies every verbatim quote against the actual fetched source text (anti-hallucination gate),
  *    applies verified patches to data/sites/*.json + data/changelog.json, runs scripts/validate.js + scripts/build.js,
  *    and opens a Draft Pull Request (`needs-review`, `automated-triage`) for 60-second human approval.
@@ -220,12 +220,16 @@ async function fetchCandidateText(item) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. Provider-Agnostic LLM Extraction (Gemini / OpenAI / Free GitHub Models)
+// 2. Provider-Agnostic LLM Extraction (Gemini / OpenAI)
 // ---------------------------------------------------------------------------
+// Providers retire models regularly; if a run fails with a 404 / model-not-found error, update these IDs.
+const GEMINI_MODEL = 'gemini-3.8-flash';
+const OPENAI_MODEL = 'gpt-6-luna';
+const LLM_TIMEOUT_MS = 180000;
+
 function selectLlmProvider() {
   if (process.env.GEMINI_API_KEY) return { provider: 'gemini', key: process.env.GEMINI_API_KEY };
   if (process.env.OPENAI_API_KEY) return { provider: 'openai', key: process.env.OPENAI_API_KEY };
-  if (process.env.GITHUB_TOKEN) return { provider: 'github-models', key: process.env.GITHUB_TOKEN };
   return null;
 }
 
@@ -244,16 +248,16 @@ async function callLlmExtractor(llm, promptPayload) {
   const userContent = JSON.stringify(promptPayload);
 
   if (llm.provider === 'gemini') {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(llm.key)}`;
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
     const res = await fetch(url, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': llm.key },
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: systemPrompt }] },
         contents: [{ role: 'user', parts: [{ text: userContent }] }],
-        generationConfig: { temperature: 0, responseMimeType: 'application/json' }
+        generationConfig: { responseMimeType: 'application/json' }
       }),
-      signal: AbortSignal.timeout(45000)
+      signal: AbortSignal.timeout(LLM_TIMEOUT_MS)
     });
     if (!res.ok) throw new Error(`Gemini API failed [${res.status}]: ${(await res.text()).slice(0, 250)}`);
     const json = await res.json();
@@ -261,29 +265,23 @@ async function callLlmExtractor(llm, promptPayload) {
     return JSON.parse(text);
   }
 
-  const endpoint = llm.provider === 'openai'
-    ? 'https://api.openai.com/v1/chat/completions'
-    : 'https://models.inference.ai.azure.com/chat/completions';
-  const model = llm.provider === 'openai' ? 'gpt-4o-mini' : 'gpt-4o-mini';
-
-  const res = await fetch(endpoint, {
+  const res = await fetch('https://api.openai.com/v1/chat/completions', {
     method: 'POST',
     headers: {
       'Authorization': `Bearer ${llm.key}`,
       'Content-Type': 'application/json'
     },
     body: JSON.stringify({
-      model,
-      temperature: 0,
+      model: OPENAI_MODEL,
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: userContent }
       ]
     }),
-    signal: AbortSignal.timeout(45000)
+    signal: AbortSignal.timeout(LLM_TIMEOUT_MS)
   });
-  if (!res.ok) throw new Error(`${llm.provider} API failed [${res.status}]: ${(await res.text()).slice(0, 250)}`);
+  if (!res.ok) throw new Error(`OpenAI API failed [${res.status}]: ${(await res.text()).slice(0, 250)}`);
   const json = await res.json();
   const text = json?.choices?.[0]?.message?.content || '{"updates":[]}';
   return JSON.parse(text);
@@ -480,7 +478,8 @@ async function main() {
 
   const llm = selectLlmProvider();
   if (!llm) {
-    console.log('No LLM credential (GEMINI_API_KEY, OPENAI_API_KEY, or GITHUB_TOKEN) set. Skipping extraction.');
+    // `::warning::` surfaces this as an annotation on the GitHub Actions run page
+    console.log('::warning title=LLM triage skipped::No LLM credential set. Add a GEMINI_API_KEY (free tier) or OPENAI_API_KEY repository secret under Settings > Secrets and variables > Actions to enable extraction.');
     return;
   }
 
