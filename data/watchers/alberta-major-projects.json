@@ -1,8 +1,8 @@
 {
   "watcher": "alberta-major-projects",
   "source_url": "https://majorprojects.alberta.ca/api/MajorProjects",
-  "fetched_at": "2026-12-14T04:13:18.386Z",
-  "total_scanned": 953,
+  "fetched_at": "2026-12-24T19:35:34.950Z",
+  "total_scanned": 956,
   "matched_count": 20,
   "records": {
     "AMP-11416": {
@@ -25,7 +25,7 @@
     "AMP-11477": {
       "key": "AMP-11477",
       "amp_id": "11477",
-      "atlas_site_id": null,
+      "atlas_site_id": "ab8",
       "name": "Wonder Valley AI Data Centre Park (Phase 1)",
       "stage": "Proposed",
       "stage_detail": "Proposed",
@@ -93,14 +93,14 @@
     "AMP-11493": {
       "key": "AMP-11493",
       "amp_id": "11493",
-      "atlas_site_id": null,
+      "atlas_site_id": "ab13",
       "name": "Beacon Heartland AI Data Centre Hub",
       "stage": "Proposed",
       "stage_detail": "Proposed",
       "status": "Approved",
       "cost_cad_m": 13000,
       "power_mw": null,
-      "schedule_start": "2026",
+      "schedule_start": "",
       "schedule_end": "",
       "developer": "Beacon Data Centers",
       "municipalities": "Sturgeon County",
@@ -338,8 +338,8 @@
       "status": "Approved",
       "cost_cad_m": 20000,
       "power_mw": null,
-      "schedule_start": "",
-      "schedule_end": "2030",
+      "schedule_start": "2027",
+      "schedule_end": "",
       "developer": "Emerald Energy Technologies Corp",
       "municipalities": "Yellowhead County",
       "coords": null,

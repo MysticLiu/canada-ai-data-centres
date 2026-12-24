@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-21T22:13:37.335Z",
+  "ran_at": "2026-12-24T19:35:50.975Z",
   "watchers": [
     {
       "watcher": "link-and-page-monitor",
@@ -21,7 +21,7 @@
       "watcher": "alberta-major-projects",
       "label": "Alberta Major Projects Registry",
       "status": "ok",
-      "ran_at": "2026-12-21T21:44:05.427Z",
+      "ran_at": "2026-12-24T19:35:34.950Z",
       "total_scanned": 956,
       "matched_count": 20,
       "untracked_count": 2,
@@ -29,7 +29,7 @@
       "diff_counts": {
         "isBaseline": false,
         "added": 0,
-        "changed": 0,
+        "changed": 2,
         "removed": 0
       }
     },
@@ -37,7 +37,7 @@
       "watcher": "aeso-queue",
       "label": "AESO Connection Project List",
       "status": "ok",
-      "ran_at": "2026-12-21T21:44:07.096Z",
+      "ran_at": "2026-12-24T19:35:38.384Z",
       "total_scanned": 327,
       "matched_count": 67,
       "untracked_count": 57,
@@ -53,7 +53,7 @@
       "watcher": "ieso-queue",
       "label": "IESO Connection Application Status",
       "status": "ok",
-      "ran_at": "2026-12-21T21:44:07.432Z",
+      "ran_at": "2026-12-24T19:35:38.992Z",
       "total_scanned": 2100,
       "matched_count": 17,
       "untracked_count": 10,
@@ -69,7 +69,7 @@
       "watcher": "iaac-registry",
       "label": "IAAC Impact Assessment Registry",
       "status": "ok",
-      "ran_at": "2026-12-21T21:44:09.121Z",
+      "ran_at": "2026-12-24T19:35:40.810Z",
       "total_scanned": 54,
       "matched_count": 4,
       "untracked_count": 0,
@@ -85,16 +85,16 @@
       "watcher": "lobbying-registries",
       "label": "Federal & Provincial Lobbying Registries",
       "status": "ok",
-      "ran_at": "2026-12-21T21:44:19.385Z",
+      "ran_at": "2026-12-24T19:35:50.974Z",
       "total_scanned": 212402,
       "matched_count": 6,
       "untracked_count": 6,
       "broken_links_count": 0,
       "diff_counts": {
         "isBaseline": false,
-        "added": 3,
-        "changed": 1,
-        "removed": 1
+        "added": 0,
+        "changed": 0,
+        "removed": 0
       },
       "sources_status": {
         "bc_orl": {
