@@ -5,12 +5,12 @@
   "site_url": "https://mysticliu.github.io/canada-ai-data-centres/",
   "repo_url": "https://github.com/MysticLiu/canada-ai-data-centres",
   "snapshot_date": "2026-12-11",
-  "registry_updated": "2026-12-23",
+  "registry_updated": "2026-12-24",
   "fx": {
-    "cad_per_usd": 1.4347,
-    "date": "2026-12-22",
+    "cad_per_usd": 1.4377,
+    "date": "2026-12-23",
     "source_name": "Bank of Canada",
-    "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&startRange=2026-12-22&endRange=2026-12-22",
+    "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/?series=FXUSDCAD&startRange=2026-12-23&endRange=2026-12-23",
     "valet_api_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
   },
   "benchmarks": {
