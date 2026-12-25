@@ -2,7 +2,7 @@
 
 [Explore the interactive atlas](https://mysticliu.github.io/canada-ai-data-centres/) · [RSS 2.0 Feed](https://mysticliu.github.io/canada-ai-data-centres/feed.xml) · [JSON Feed](https://mysticliu.github.io/canada-ai-data-centres/changes.json) · [Full CSV (`dataset.csv`)](https://mysticliu.github.io/canada-ai-data-centres/dataset.csv)
 
-A primary-filing verified **Living Registry** tracking 152 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Powered by a **zero-cost GitHub Actions continuous pipeline** requiring zero external database or paid hosting.
+A primary-filing verified **Living Registry** tracking 158 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Powered by a **zero-cost GitHub Actions continuous pipeline** requiring zero external database or paid hosting.
 
 ## Core Architecture
 
@@ -23,7 +23,7 @@ A primary-filing verified **Living Registry** tracking 152 Canadian AI data cent
 | **[Validate & Verify](.github/workflows/validate-and-build.yml)** | Every push & PR | Runs `scripts/validate.js` (schema, Canadian bounds, cycle/dedup checks, tier truthfulness, record-flag and economics-label rules, changelog order, lead decisions), `scripts/build.js --check` and the economics fixtures in `scripts/test-economics.js`. |
 | **[Daily FX Refresh & Rebuild](.github/workflows/daily-fx-and-build.yml)** | Weekdays 22:17 UTC | Pulls live USD/CAD from the Bank of Canada Valet API (`--update-fx`) and rebuilds `data.js`, `dataset.csv`, `feed.xml`, and `changes.json` when changed. |
 | **[Deterministic Government Watchers](.github/workflows/deterministic-watchers.yml)** | Mon & Thu 13:23 UTC | Fetches & diffs **Alberta Major Projects GeoJSON API**, **AESO monthly Connection Project List XLSX**, **IESO Connection Application JSON queue**, **IAAC Registry**, and **Federal/BC/QC Lobbying Open Data** against `data/watchers/*.json`, opening deduplicated GitHub Issues on diffs. |
-| **[Link-Rot & Page-Change Monitor](.github/workflows/check-links.yml)** | Weekly Mon 14:37 UTC | Checks HTTP health on all 376+ source URLs and diffs normalized SHA-256 hashes of monitored municipal/regulatory project pages, opening deduplicated GitHub Issues for broken links or page updates. |
+| **[Link-Rot & Page-Change Monitor](.github/workflows/check-links.yml)** | Weekly Mon 14:37 UTC | Checks HTTP health on every unique source URL in the registry and diffs normalized SHA-256 hashes of monitored municipal/regulatory project pages, opening deduplicated GitHub Issues for broken links or page updates. |
 | **[Weekly Filing & News Scan](.github/workflows/weekly-llm-triage.yml)** | Weekly Tue 14:41 UTC | Scans SEC EDGAR EFTS (8-K/6-K/10-Q/10-K) and Canadian municipal/wire RSS feeds and saves each new item, with a short excerpt, to `data/watchers/triage-queue.json` for the Wednesday Claude Code review. No API key needed. |
 | **[Keep the Weekly Update PR Mergeable](.github/workflows/refresh-weekly-pr.yml)** | After each FX or watcher run | Merges `main` into the open `claude/weekly-update-*` branch, rebuilds the generated files and re-runs the checks, so the bots' rebuilds never leave the weekly pull request in conflict. |
 | **[Monthly 60-Day Staleness Queue](.github/workflows/monthly-staleness-queue.yml)** | 1st of month 13:19 UTC | Flags every active `Construction` or `Planning & permits` record whose verification age exceeds **60 days** and opens a grouped provincial verification checklist Issue. |

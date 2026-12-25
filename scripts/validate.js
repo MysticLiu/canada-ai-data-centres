@@ -51,7 +51,7 @@ function loadRegistry() {
   return { meta, changelog, sites };
 }
 
-function validateRegistry({ quiet = false } = {}) {
+function validateRegistry({ quiet = false, checkReadme = false } = {}) {
   const errors = [];
   const warnings = [];
   const err = (ctx, msg) => errors.push(`[ERROR] ${ctx}: ${msg}`);
@@ -326,6 +326,18 @@ function validateRegistry({ quiet = false } = {}) {
     if (o?.result === 'applied' && !o?.site_id) err(ctx, `${itemId}: an applied item needs the site_id it changed`);
   }
 
+  // 6. The record count stated in README.md. Only the command line (and so CI) checks it,
+  // so a stale README can never block the bots' builds.
+  if (checkReadme) {
+    const readmePath = path.join(ROOT, 'README.md');
+    const stated = fs.existsSync(readmePath)
+      ? fs.readFileSync(readmePath, 'utf8').match(/tracking (\d+) Canadian AI data centre/)
+      : null;
+    if (stated && Number(stated[1]) !== sites.length) {
+      err('README.md', `says the registry tracks ${stated[1]} records, but data/sites has ${sites.length}: update the count`);
+    }
+  }
+
   if (!quiet) {
     console.log(`Validated ${sites.length} site files, meta.json, and ${changelog.length} changelog entries.`);
     if (warnings.length) {
@@ -344,7 +356,7 @@ function validateRegistry({ quiet = false } = {}) {
 }
 
 if (require.main === module) {
-  const res = validateRegistry();
+  const res = validateRegistry({ checkReadme: true });
   process.exit(res.ok ? 0 : 1);
 }
 
