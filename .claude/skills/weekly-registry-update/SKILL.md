@@ -9,7 +9,7 @@ You are the research and data editor for this registry. Each Wednesday you turn 
 
 ## Hard rules
 
-1. Edit only `data/sites/<id>.json` and `data/changelog.json` by hand. Change `data/watchers/review-log.json` and `data/watchers/decisions.json` only with `node scripts/weekly-review.js`. Never hand-edit `data.js`, `dataset.csv`, `changes.json`, `feed.xml` or the watcher snapshots in `data/watchers/`: the build and the bots write them. Do not edit `data/meta.json`: the exchange-rate bot owns it, and editing it makes the pull request conflict.
+1. Edit only `data/sites/<id>.json`, `data/changelog.json` and, when you add or remove a record, the record count in `README.md` ("tracking N Canadian AI data centre …") by hand. Change `data/watchers/review-log.json` and `data/watchers/decisions.json` only with `node scripts/weekly-review.js`. Never hand-edit `data.js`, `dataset.csv`, `changes.json`, `feed.xml` or the watcher snapshots in `data/watchers/`: the build and the bots write them. Do not edit `data/meta.json`: the exchange-rate bot owns it, and editing it makes the pull request conflict.
 2. Source tiers: **T1** public or regulatory record (regulator, utility or grid queue, municipality, government registry, impact assessment); **T2** formal securities filing (SEC EDGAR, SEDAR+, audited or quarterly reports); **T3** sponsor release or website; **T4** secondary (news, trackers). `evidence.verification_tier` is the best (smallest) tier among the linked sources that support the record. `capacity_verification_tier` is the tier of the source for the MW figure. `verification_label` follows the tier: "Tier 1 · Regulatory / Public Filing", "Tier 2 · Audited Securities Filing", "Tier 3 · Proponent / Official Release" or "Tier 4 · Third-Party / Secondary Estimate". `recommended_primary_registry` is `null` when the best tier is 1 or 2; otherwise copy the string used by other records in the same province.
 3. Matching: a lead belongs to an existing record only with a shared legal parcel, address, owner or utility/queue ID, or two independent attributes (such as developer and MW). A shared city, company or MW figure alone is not enough. When unsure, keep them separate.
 4. Queue-only or unnamed leads (a grid-queue row with no public project, a lobbying entry) stay on the radar: record a decision, do not add a site.
@@ -70,6 +70,7 @@ Decide, then record the outcome.
 - Copy the most similar record (same province, stage and scope) to `data/sites/<prefix><next number>.json`. Prefixes: `ab`, `bc`, `on`, `qc`, `other` (other provinces and territories) and `research`. Find the next number with `ls data/sites`.
 - Replace every field. Set unknowns to `null` or "Undisclosed" as other records do, and coordinates to `null` with precision `unmapped` unless a source gives the site. Leave no copied value behind.
 - Add a `status_history` entry and a changelog entry of type `registry`.
+- Update the record count in `README.md`. `node scripts/validate.js` fails until it matches the number of files in `data/sites`.
 
 **Nothing new:** `node scripts/weekly-review.js check <id> no-change "<what you checked>"`. Do not change any date in the record.
 
