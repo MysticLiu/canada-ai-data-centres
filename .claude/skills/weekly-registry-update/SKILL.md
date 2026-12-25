@@ -90,7 +90,7 @@ The validator enforces these record conventions, so keep them true:
 - `mapped_commercial_default` needs the default view, a precision other than `unmapped`, a campus or phase role, not hosted, region-only or non-site, and not Research.
 - Each economics `fallback_label` is "Scenario only" exactly when the build produces that scenario, otherwise "Undisclosed".
 
-Save your work as you go. After every five or so items, run `node scripts/validate.js && node scripts/build.js`, then `git add data data.js dataset.csv feed.xml changes.json`, commit and `git push -u origin <branch>`, so a session that stops early loses nothing. Open the pull request after the first push (section 5) and keep its description current.
+Save your work as you go. After every five or so items, run `node scripts/validate.js && node scripts/build.js`, then `git add data data.js dataset.csv feed.xml changes.json README.md`, commit and `git push -u origin <branch>`, so a session that stops early loses nothing. Open the pull request after the first push (section 5) and keep its description current.
 
 ## 4. Checks (all must pass before the final push)
 
