@@ -6,8 +6,215 @@
   "description": "Primary-filing verified updates to Canadian AI data centre projects, regulatory filings, and timelines.",
   "registry_version": "2.0.0",
   "snapshot_date": "2026-12-11",
-  "registry_updated": "2026-12-24",
+  "registry_updated": "2026-12-25",
   "items": [
+    {
+      "id": "chg-2026-12-23-registry-review",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/",
+      "external_url": "https://github.com/MysticLiu/canada-ai-data-centres",
+      "title": "December 2026 registry review: six sites added and three stage changes",
+      "content_text": "Reviewed all 152 records against regulatory, securities and sponsor sources to 23 December 2026. Added six sites, moved IREN Mackenzie to Online, Teton Black Bear to Planning & permits and StratGrid Project Wheatland to Proposed, linked new AESO and IESO queue files, corrected two timelines and refreshed notes and sources.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": null
+      }
+    },
+    {
+      "id": "chg-2026-12-23-stratgrid-proposed",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab20",
+      "external_url": "https://finviz.com/news/426301/jetai-backed-stratgrid-outlines-cooling-and-water-management-plans-for-240-mw-alberta-data-centre-project",
+      "title": "StratGrid Project Wheatland reclassified to Proposed",
+      "content_text": "The sponsor’s November update reports design-stage work with no approvals and a planned AUC application. No submitted planning file or AESO application was found, so the project leaves the default view.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "stage_change",
+        "site:ab20"
+      ],
+      "_registry": {
+        "type": "stage_change",
+        "site_id": "ab20"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-black-bear-aeso",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab28",
+      "external_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+      "title": "Teton Black Bear moves to Planning & permits on its AESO data load file",
+      "content_text": "AESO file P3211 requests 200 MW of data centre demand with 466 MW of gas generation (Cluster 3, June 2029 in-service date). The record stays on the watchlist.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "stage_change",
+        "site:ab28"
+      ],
+      "_registry": {
+        "type": "stage_change",
+        "site_id": "ab28"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-meta-sturgeon-aeso",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab3",
+      "external_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+      "title": "Meta Sturgeon linked to AESO Greenlight Data Center load files",
+      "content_text": "AESO files P2936 (970 MW, first energization May 2027) and P3151 (830 MW) match the first phase’s reported 970 MW grid supply.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:ab3"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "ab3"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-ab40-goldfinch",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab40",
+      "external_url": "https://www.diodeventures.com/goldfinch-project-updates",
+      "title": "Added: Diode Ventures Goldfinch Technology Park (watchlist, 950 MW)",
+      "content_text": "Wheatland County approved land-use changes in August for a 250–950 MW hyperscale campus near Carseland. AESO file P3102 requests 950 MW. AI use is unconfirmed.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:ab40"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "ab40"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-ab41-wild-rose",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab41",
+      "external_url": "https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/wild-rose-power-hub-area-structure-plan",
+      "title": "Added: Wild Rose Power Hub near Langdon (watchlist, 1,300 MW)",
+      "content_text": "Rocky View County is reviewing a developer-led area structure plan for a 479-acre site to be developed primarily as a data centre. AESO file P3108 requests 1,300 MW.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:ab41"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "ab41"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-ab42-genesee",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab42",
+      "external_url": "https://www.capitalpower.com/wp-content/uploads/2026/08/Capital-Power-Genesee-Generating-Station-Newsletter-Summer-2026.pdf",
+      "title": "Added: Capital Power Genesee data centre (watchlist, 1,500 MW)",
+      "content_text": "Capital Power is evaluating a large co-located data centre at Genesee with up to 1,500 MW of new generation. AESO files P2942 and P2946 request 1,500 MW of load.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:ab42"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "ab42"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-ab43-captus",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab43",
+      "external_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+      "title": "Added: Captus Generation near Pincher Creek (watchlist, 74.9 MW)",
+      "content_text": "An 850-acre power hub marketed for AI and HPC. AESO file P3079 is at Stage 3 with a September 2027 in-service date. No tenant is confirmed.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:ab43"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "ab43"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-bc21-dmg",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=bc21",
+      "external_url": "https://www.globenewswire.com/news-release/2026/06/01/3304040/0/en/DMG-Blockchain-Solutions-Inc-Announces-50-Megawatt-AI-Data-Center-Letter-of-Intent.html",
+      "title": "Added: DMG Blockchain Christina Lake AI conversion (proposed, 50 MW IT)",
+      "content_text": "DMG holds a non-binding letter of intent for 50 MW of AI colocation and is working toward a definitive agreement, permits and financing.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:bc21"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "bc21"
+      }
+    },
+    {
+      "id": "chg-2026-12-23-new-qc33-bell-shawinigan",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=qc33",
+      "external_url": "https://www.shawinigan.ca/download/197/ordre-du-jour/35106/2026-05-12_odj.pdf",
+      "title": "Added: Bell Canada Shawinigan (watchlist, 100 MW)",
+      "content_text": "Shawinigan’s May council agenda proposed supporting Bell Canada’s request to Hydro-Québec for a 100 MW power block for a data centre.",
+      "date_published": "2026-12-23T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:qc33"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "qc33"
+      }
+    },
+    {
+      "id": "chg-2026-12-22-everwind-backup-approval",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=other8",
+      "external_url": "https://everwinddc.com/",
+      "title": "EverWind Point Tupper reports approval for emergency backup generation",
+      "content_text": "EverWind reported an industrial approval for the campus’s emergency backup generation, after a community open house on 14–15 December.",
+      "date_published": "2026-12-22T12:00:00Z",
+      "tags": [
+        "milestone",
+        "site:other8"
+      ],
+      "_registry": {
+        "type": "milestone",
+        "site_id": "other8"
+      }
+    },
+    {
+      "id": "chg-2026-12-17-iren-mackenzie-online",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=bc1",
+      "external_url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-brings-first-managed-services-capacity-online-mackenzie",
+      "title": "IREN Mackenzie moves to Online with its first managed AI capacity",
+      "content_text": "IREN handed over its first managed B300 Kubernetes capacity at Mackenzie to a customer. Liquid-cooled halls 5–6 remain under construction.",
+      "date_published": "2026-12-17T12:00:00Z",
+      "tags": [
+        "stage_change",
+        "site:bc1"
+      ],
+      "_registry": {
+        "type": "stage_change",
+        "site_id": "bc1"
+      }
+    },
+    {
+      "id": "chg-2026-12-17-malachite-county-approval",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab10",
+      "external_url": "https://albertadatacentrewatch.ca/projects/malachite-one-data-centre/",
+      "title": "Yellowhead County approves Malachite One Phase 1 with conditions",
+      "content_text": "The county approved Phase 1, about 540 MW of on-site gas generation, subject to an appeal period ending 7 January 2027.",
+      "date_published": "2026-12-17T12:00:00Z",
+      "tags": [
+        "milestone",
+        "site:ab10"
+      ],
+      "_registry": {
+        "type": "milestone",
+        "site_id": "ab10"
+      }
+    },
     {
       "id": "chg-2026-12-13-living-registry",
       "url": "https://mysticliu.github.io/canada-ai-data-centres/",
@@ -53,6 +260,22 @@
       "_registry": {
         "type": "filing",
         "site_id": "on18"
+      }
+    },
+    {
+      "id": "chg-2026-12-10-google-beauharnois-hearing",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=qc21",
+      "external_url": "https://www.noovo.info/fils-de-presse/article/google-a-tente-de-conclure-un-accord-special-avec-le-quebec-pour-un-centre-de-donnees/",
+      "title": "Google tells Québec’s regulator Beauharnois construction awaits power",
+      "content_text": "At the Régie rate hearing Google said it had not started building on its 63-hectare site while awaiting electricity access, and opposed the proposed data centre rate.",
+      "date_published": "2026-12-10T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:qc21"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "qc21"
       }
     },
     {

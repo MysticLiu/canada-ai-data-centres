@@ -87,10 +87,17 @@
     "capacity_verification_tier": 1,
     "primary_filing_basis": "Government Filing / Notice",
     "has_secondary_estimate": false,
-    "regulatory_ids": [],
+    "regulatory_ids": [
+      {
+        "authority": "IESO",
+        "id": "IESO-2024-795",
+        "kind": "Grid Connection Assessment",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
+      }
+    ],
     "recommended_primary_registry": null,
-    "review_month": "2026-08",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Related / CPP Investments",
@@ -109,6 +116,12 @@
         "url": "https://www.cambridgetoday.ca/local-news/region-to-study-data-centre-impacts-on-water-power-supply-and-environment-12656976",
         "tier": 4,
         "kind": "News / Market Report"
+      },
+      {
+        "title": "IESO · TOR1 load connection (file 2024-795)",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
       }
     ]
   },
@@ -120,6 +133,6 @@
       "source_url": "https://www.related.com/press-releases/2025-07-31/cpp-investments-commits-225-million-construction-financing-ontario-data"
     }
   ],
-  "notes": "CPP Investments reports 54 MW for the long-term, pre-leased expansion. AI servers are operating. The share commissioned and billed is private. This excludes the legacy hosting business.",
+  "notes": "CPP Investments reports 54 MW for the long-term, pre-leased expansion. AI servers are operating. The share commissioned and billed is private. This excludes the legacy hosting business. IESO lists the TOR1 data centre’s 80 MW load connection (file 2024-795, GrandBridge Energy) as in service; the record keeps the 54 MW expansion figure.",
   "sort_priority": 3
 }

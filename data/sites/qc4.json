@@ -89,8 +89,8 @@
     "has_secondary_estimate": false,
     "regulatory_ids": [],
     "recommended_primary_registry": "Régie de l'énergie / Hydro-Québec Grande Puissance / MELCCFP",
-    "review_month": "2026-06",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "QScale campus specifications",
@@ -103,6 +103,12 @@
         "url": "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure",
         "tier": 3,
         "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "DCD · campus status (Nov 2026)",
+        "url": "https://www.datacenterdynamics.com/en/news/lambda-deploys-nvidia-photonics-switches-at-qscale-data-center/",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -114,6 +120,6 @@
       "source_url": "https://www.qscale.com/q01-campus"
     }
   ],
-  "notes": "Construction confirmed in June. The 60 MW IT addition forms part of the 114 MW IT campus plan, with 142 MW of utility power. Tenant allocations are undisclosed.",
+  "notes": "Construction confirmed in June, and a November report still described the 60 MW building as under construction. The 60 MW IT addition forms part of the 114 MW IT campus plan, with 142 MW of utility power. Tenant allocations are undisclosed.",
   "sort_priority": 500
 }

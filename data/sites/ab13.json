@@ -115,7 +115,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Beacon",
@@ -134,6 +134,12 @@
         "url": "https://majorprojects.alberta.ca/details/Beacon-Heartland-AI-Data-Centre-Hub/11493",
         "tier": 1,
         "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "The Logic · plant approval and county permit",
+        "url": "https://thelogic.co/briefing/power-plant-for-alberta-data-centre-campus-gets-green-light/",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -145,6 +151,6 @@
       "source_url": "https://beacondatacenters.com/heartland-campus/"
     }
   ],
-  "notes": "Planned AI and HPC hall demand. The regulator conditionally approved a separate 920 MW power plant in October. This campus is distinct from Meta’s Sturgeon project.",
+  "notes": "Planned AI and HPC hall demand. The regulator conditionally approved a separate 920 MW power plant in October, and Sturgeon County has issued a master development permit. Plant construction was targeted to start in Q4 2026, with service by the end of 2027. This campus is distinct from Meta’s Sturgeon project.",
   "sort_priority": 500
 }

@@ -90,7 +90,7 @@
     "regulatory_ids": [],
     "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Uniserve · project update",
@@ -115,6 +115,12 @@
         "url": "https://www.uniserve.com/about/newsroom/press-coverage/uniserve-signs-five-year-ai-compute-services-agreement-for-nvidia-b300-servers",
         "tier": 3,
         "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Uniserve · B300 servers in service",
+        "url": "https://www.webull.com/news/16097613086671872",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -126,6 +132,6 @@
       "source_url": "https://www.uniserve.com/about/newsroom/press-coverage/uniserve-provides-vancouver-data-centre-update-and-advances-canadian-digital-infrastructure-strategy"
     }
   ],
-  "notes": "Initial 1 MW targeted for Q4 2026, expandable to 2 MW. Base rent on 10,174 sq ft is C$305,220/year for years 1–5 and C$335,742 for years 6–10 before incentives. A US$630k/year B300 minimum was announced for Vancouver, but the specific building is unconfirmed.",
+  "notes": "Initial 1 MW targeted for Q4 2026, expandable to 2 MW. Base rent on 10,174 sq ft is C$305,220/year for years 1–5 and C$335,742 for years 6–10 before incentives. A US$630k/year B300 minimum was announced for Vancouver, but the specific building is unconfirmed. On 15 December Uniserve said four B300 servers were installed and running customer workloads at its Vancouver data centre, without naming the building.",
   "sort_priority": 500
 }

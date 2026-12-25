@@ -1,0 +1,132 @@
+{
+  "id": "ab43",
+  "name": "Captus Generation · Pincher Creek",
+  "location": {
+    "city": "MD of Pincher Creek, about 20 km south of Pincher Creek",
+    "province": "AB",
+    "lat": 49.31,
+    "lon": -113.95,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Captus Generation · Pincher Creek",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 74.9,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Captus Generation (owned by Summit Point Capital)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "AESO",
+        "id": "AESO-P3079",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
+    "sources": [
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P3079",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "Gryphon Digital Mining · site agreement (Jan 2025)",
+        "url": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/gryphon-digital-mining-signs-definitive-agreement-for-hpcai-asset-sca-966406",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Captus Generation · site profile",
+        "url": "https://www.datacenters.com/captus-generation-captus-generation-gryphon-digital-alberta-ai",
+        "tier": 4,
+        "kind": "Secondary Tracker / Directory"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Added in December 2026 registry review (Tier 1 · Regulatory / Public Filing · 74.9 MW Power).",
+      "source_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+    }
+  ],
+  "notes": "An 850-acre industrial site around the Drywood gas plant is marketed as a power hub for AI and high-performance computing. Gryphon Digital Mining agreed in January 2025 to buy it for AI and HPC use; Summit Point Capital acquired Captus in October 2025. AESO file P3079 (Stage 3) requests 74.9 MW with a September 2027 in-service date. No tenant or current AI commitment is confirmed.",
+  "sort_priority": 500
+}

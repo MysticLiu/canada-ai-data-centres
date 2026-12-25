@@ -37,10 +37,10 @@
     "gpu_estimated": false
   },
   "timeline": {
-    "target_cod_initial": "2028-Q1",
-    "target_cod_full": "2028-Q2",
+    "target_cod_initial": "2028-Q2",
+    "target_cod_full": "2028-Q3",
     "cod_year": 2028,
-    "cod_label": "Q1–H1 2028 (IESO / HIVE)",
+    "cod_label": "H1 2028 (HIVE) · Q3 2028 (IESO)",
     "cod_status": "Targeted"
   },
   "ownership": {
@@ -103,7 +103,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "HIVE · Q2 FY27",
@@ -134,6 +134,12 @@
         "url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=15",
         "tier": 2,
         "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "IESO · application status (file 2023-771)",
+        "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
       }
     ]
   },
@@ -143,8 +149,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 240 MW IT).",
       "source_url": "https://www.hivedigitaltechnologies.com/medias/hivesite/reporting/HIVE%20Earnings%20Q2%20F2027.pdf#page=11"
+    },
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Corrected the IESO proposed in-service date for file 2023-771 from Q1 2028 to Q3 2028, shown as committed in the December queue (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status"
     }
   ],
-  "notes": "320 MW utility load (IESO file 2023-771, in connection process, Q1 2028) and 240 MW IT design. Oakville passed an interim control by-law on 11 August for up to one year and reported no formal data centre application. HIVE targets H1 2028.",
+  "notes": "320 MW utility load (IESO file 2023-771, committed, proposed in-service Q3 2028) and 240 MW IT design. Oakville passed an interim control by-law on 11 August for up to one year and reported no formal data centre application. HIVE targets H1 2028.",
   "sort_priority": 10
 }

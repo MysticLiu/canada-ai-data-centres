@@ -99,11 +99,23 @@
         "id": "AMP-12183",
         "kind": "Provincial Registry",
         "url": "https://majorprojects.alberta.ca/details/Meta-Data-Centre/12183"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2936",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3151",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Meta",
@@ -122,6 +134,18 @@
         "url": "https://majorprojects.alberta.ca/details/Meta-Data-Centre/12183",
         "tier": 1,
         "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P2936 and P3151",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "Canadian Press · grid supply and timing",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/07/10/meta-data-centre-north-of-edmonton-to-start-up-ahead-of-adjacent-greenlight-power-plant/",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -131,8 +155,14 @@
       "stage": "Construction",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 1000 MW Unspecified).",
       "source_url": "https://datacenters.atmeta.com/2026/07/hello-sturgeon-county/"
+    },
+    {
+      "date": "2026-12-23",
+      "stage": "Construction",
+      "summary": "Linked AESO files P2936 and P3151 (Greenlight Data Center load, 970 MW and 830 MW); stage unchanged (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
     }
   ],
-  "notes": "Full campus rating. The federal agency confirmed substantial physical work in November. Meta’s C$13bn+ commitment is capital investment. No separable compute sales or property lease was identified.",
+  "notes": "Full campus rating. The federal agency confirmed substantial physical work in November. AESO files P2936 (970 MW, Greenlight Data Center phase 1.1, first energization May 2027) and P3151 (830 MW, phase 1.2, date under review) match the first phase’s reported 970 MW grid supply. Meta’s C$13bn+ commitment is capital investment. No separable compute sales or property lease was identified.",
   "sort_priority": 7
 }

@@ -1,0 +1,138 @@
+{
+  "id": "ab42",
+  "name": "Capital Power · Genesee",
+  "location": {
+    "city": "Genesee, near Warburg",
+    "province": "AB",
+    "lat": 53.34,
+    "lon": -114.3,
+    "precision": "site"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Capital Power · Genesee",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 1500,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Capital Power (site owner and power developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "AESO",
+        "id": "AESO-P2942",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P2946",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Capital Power · Genesee newsletter (summer 2026)",
+        "url": "https://www.capitalpower.com/wp-content/uploads/2026/08/Capital-Power-Genesee-Generating-Station-Newsletter-Summer-2026.pdf",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Capital Power · data centre sites",
+        "url": "https://www.capitalpower.com/solutions/data-centres/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P2942 and P2946",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Added in December 2026 registry review (Tier 1 · Regulatory / Public Filing · 1500 MW Power).",
+      "source_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+    }
+  ],
+  "notes": "Capital Power is evaluating a large data centre co-located with its Genesee generating station, supported by up to 1,500 MW of new generation, and markets adjacent development-ready land with power from 2027. AESO files P2942 (1,000 MW) and P2946 (500 MW) request data centre load at Genesee. No partner, tenant or AI-specific commitment has been announced.",
+  "sort_priority": 500
+}

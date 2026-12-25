@@ -1,0 +1,119 @@
+{
+  "id": "bc21",
+  "name": "DMG Blockchain · Christina Lake",
+  "location": {
+    "city": "Christina Lake",
+    "province": "BC",
+    "lat": 49.04,
+    "lon": -118.21,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "DMG Blockchain · Christina Lake",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 50,
+    "basis": "IT",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "DMG Blockchain Solutions (site owner)",
+    "compute_provider_tenant": "Unnamed prospective tenant (non-binding LOI)",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 3,
+    "verification_label": "Tier 3 · Proponent / Official Release",
+    "capacity_verification_tier": 3,
+    "primary_filing_basis": "Proponent / Official Release",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [],
+    "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
+    "sources": [
+      {
+        "title": "DMG · 50 MW AI colocation LOI",
+        "url": "https://www.globenewswire.com/news-release/2026/06/01/3304040/0/en/DMG-Blockchain-Solutions-Inc-Announces-50-Megawatt-AI-Data-Center-Letter-of-Intent.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "DMG · Q3 2026 results",
+        "url": "https://investingnews.com/dmg-blockchain-solutions-reports-third-quarter-2026-financial-results/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-23",
+      "stage": "Proposed",
+      "summary": "Added in December 2026 registry review (Tier 3 · Proponent / Official Release · 50 MW IT).",
+      "source_url": "https://www.globenewswire.com/news-release/2026/06/01/3304040/0/en/DMG-Blockchain-Solutions-Inc-Announces-50-Megawatt-AI-Data-Center-Letter-of-Intent.html"
+    }
+  ],
+  "notes": "DMG signed a non-binding letter of intent in June to provide 50 MW of critical IT load for AI colocation to one unnamed tenant for an initial 12-year term, with a goal of delivering the first phase by 31 December 2026. In August DMG said it was working toward a definitive agreement, selecting contractors, applying for permits and exploring financing. The site keeps mining bitcoin until a definitive agreement is signed. No permit filing or binding contract was verified.",
+  "sort_priority": 500
+}

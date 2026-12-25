@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Developer FAQ",
@@ -125,8 +125,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 930 MW Power).",
       "source_url": "https://www.malachite-one.com/faq"
+    },
+    {
+      "date": "2026-12-17",
+      "stage": "Planning & permits",
+      "summary": "Yellowhead County approved Phase 1 with conditions. The appeal period runs to 7 January 2027 (Tier 4 · Third-Party / Secondary Estimate).",
+      "source_url": "https://albertadatacentrewatch.ca/projects/malachite-one-data-centre/"
     }
   ],
-  "notes": "The plan calls for 930 MW of generation and a 74.9 MW grid request. Data hall load is unverified. A December county review covers matching lands. Stream Data Centers supports design and development.",
+  "notes": "The plan calls for 930 MW of generation and a 74.9 MW grid request. On 17 December Yellowhead County approved Phase 1, with about 540 MW of on-site gas generation, subject to conditions; the appeal period runs to 7 January 2027. Data hall load is unverified. Stream Data Centers supports design and development.",
   "sort_priority": 500
 }

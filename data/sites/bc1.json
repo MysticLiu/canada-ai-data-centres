@@ -8,7 +8,7 @@
     "lon": -123.1,
     "precision": "municipality"
   },
-  "stage": "Construction",
+  "stage": "Online",
   "scope": {
     "category": "Dedicated AI",
     "label": "Dedicated AI",
@@ -37,11 +37,11 @@
     "gpu_estimated": false
   },
   "timeline": {
-    "target_cod_initial": null,
+    "target_cod_initial": "2026-Q4",
     "target_cod_full": null,
-    "cod_year": null,
-    "cod_label": "Undisclosed",
-    "cod_status": "Undisclosed"
+    "cod_year": 2026,
+    "cod_label": "Online (Dec 2026 · ramping)",
+    "cod_status": "Commissioned"
   },
   "ownership": {
     "landlord_developer": "IREN (freehold)",
@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "IREN · November update",
@@ -116,6 +116,12 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm?output=1",
         "tier": 2,
         "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "IREN · first managed capacity online",
+        "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-brings-first-managed-services-capacity-online-mackenzie",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -125,8 +131,14 @@
       "stage": "Construction",
       "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 100 MW Facility).",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "stage": "Online",
+      "summary": "Stage changed from Construction to Online: IREN handed over its first managed B300 Kubernetes capacity at Mackenzie to a customer. Halls 5–6 remain under construction (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-brings-first-managed-services-capacity-online-mackenzie"
     }
   ],
-  "notes": "The November update raised the campus figure from 80 to 100 MW. Air-cooled retrofits of halls 1–4 continued and construction had started on liquid-cooled halls 5–6. No site-wide AI handover confirmed.",
+  "notes": "On 17 December IREN handed over its first managed-services capacity at Mackenzie, a Kubernetes deployment of B300 GPUs for an unnamed customer. GPU count and live MW were not disclosed, and liquid-cooled halls 5–6 remain under construction. The November update raised the campus figure from 80 to 100 MW, which covers the whole campus.",
   "sort_priority": 500
 }
