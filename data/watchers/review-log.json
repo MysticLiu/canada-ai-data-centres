@@ -1,0 +1,796 @@
+{
+  "_about": "Rolling-review log, written with node scripts/weekly-review.js. checks.<site id> = {date, result: no-change | updated, note} is the latest check of each record, so the weekly run does not re-check the same records every week. Until the maintainer decides otherwise, a check that finds nothing new is logged here and does not move evidence.last_verified or review_month. queue.<scan item id> = {date, result: applied | no-change | not-relevant | duplicate, site_id, note} is the outcome for each item in triage-queue.json. scripts/registry-index.js --due and the Tuesday scan read this file; scripts/validate.js checks it.",
+  "checks": {
+    "ab0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab1": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab3": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab4": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab6": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab7": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab8": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab10": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab11": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab12": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab13": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab14": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab15": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab16": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab17": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab18": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab19": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab20": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab21": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab22": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab23": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab24": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab25": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab26": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab27": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab28": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab29": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab30": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab31": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab32": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab33": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab34": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab35": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab36": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab37": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab38": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab39": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "ab40": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab41": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab42": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "ab43": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "bc0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc1": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "bc2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc3": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc4": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc6": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc7": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc8": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc10": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc11": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc12": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc13": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "bc14": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc15": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc16": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "bc17": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc18": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc19": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc20": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "bc21": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "nt0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on0": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "on1": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on3": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on4": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on6": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on7": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "on8": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on10": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on11": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on12": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on13": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "on14": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on15": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on16": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "on17": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on18": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on19": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on20": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on21": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on22": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on23": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on24": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on25": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "on26": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other1": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other3": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other4": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "other5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other6": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other7": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other8": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "other9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other10": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "other11": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "pe0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc1": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc3": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "qc4": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "qc5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc6": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc7": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc8": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc10": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc11": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc12": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc13": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc14": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc15": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc16": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc17": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc18": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc19": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc20": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc21": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "qc22": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc23": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc24": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc25": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc26": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc27": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc28": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc29": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc30": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc31": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc32": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "qc33": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "research0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research1": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research2": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research3": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research4": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research5": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research6": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research7": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research8": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research9": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research10": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research11": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research12": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research13": {
+      "date": "2026-12-23",
+      "result": "updated",
+      "note": "December 2026 full review (PR #6): record updated or added."
+    },
+    "research14": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "research15": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    },
+    "sk0": {
+      "date": "2026-12-23",
+      "result": "no-change",
+      "note": "December 2026 full review (PR #6): no new public information."
+    }
+  },
+  "queue": {}
+}

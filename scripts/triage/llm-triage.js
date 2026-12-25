@@ -6,13 +6,16 @@
  *    - SEC EDGAR Full-Text Search API (8-K, 6-K, 10-Q, 10-K mentioning Canadian data centres)
  *    - Public RSS feeds covering Canadian municipal council portals (CivicWeb, eScribe, AUC, Régie) & newswires
  * 2. Deduplicates against data/watchers/triage-seen.json.
- * 3. Uses a BYOK LLM (GEMINI_API_KEY, which has a free tier, or OPENAI_API_KEY) to extract candidate updates
- *    into a strict JSON diff requiring a VERBATIM QUOTE + PRIMARY URL. Without a key, extraction is skipped with a warning.
+ * 3. Default (no API key, or --queue): saves each new candidate with a short excerpt to
+ *    data/watchers/triage-queue.json for the weekly Claude Code review (.claude/skills/weekly-registry-update),
+ *    so no external LLM is called. With a BYOK key (GEMINI_API_KEY or OPENAI_API_KEY) and no --queue, extracts
+ *    candidate updates into a strict JSON diff requiring a VERBATIM QUOTE + PRIMARY URL (steps 4 below).
  * 4. Verifies every verbatim quote against the actual fetched source text (anti-hallucination gate),
  *    applies verified patches to data/sites/*.json + data/changelog.json, runs scripts/validate.js + scripts/build.js,
  *    and opens a Draft Pull Request (`needs-review`, `automated-triage`) for 60-second human approval.
  *
  * Flags:
+ *   --queue      Queue candidates for the weekly Claude review even if an LLM key is set (what the workflow uses)
  *   --dry-run    Run discovery and print candidates without calling LLM or writing files
  *   --apply      Apply verified LLM patches locally & run validate/build
  *   --open-pr    Create branch `triage/weekly-YYYY-MM-DD`, push, and open a Draft PR (requires GITHUB_TOKEN)
@@ -201,7 +204,7 @@ async function discoverRssItems() {
   return items.slice(0, 16);
 }
 
-async function fetchCandidateText(item) {
+async function fetchCandidateText(item, maxChars = 12000) {
   try {
     const res = await fetch(item.url, {
       headers: item.fetchHeaders || { 'User-Agent': USER_AGENT },
@@ -213,10 +216,112 @@ async function fetchCandidateText(item) {
     if (!ct.includes('text') && !ct.includes('json') && !ct.includes('xml')) return item.snippet || '';
     const raw = await res.text();
     const plain = htmlToPlainText(raw);
-    return plain.slice(0, 12000);
+    return plain.slice(0, maxChars);
   } catch {
     return item.snippet || '';
   }
+}
+
+// ---------------------------------------------------------------------------
+// 1b. Queue mode (no API key): save candidates for the weekly Claude review
+// ---------------------------------------------------------------------------
+const QUEUE_PATH = path.join(ROOT, 'data', 'watchers', 'triage-queue.json');
+const QUEUE_KEEP_DAYS = 120;
+const REVIEW_LOG_PATH = path.join(ROOT, 'data', 'watchers', 'review-log.json');
+const QUEUE_ABOUT = 'Filings and news found by the Tuesday scan (scripts/triage/llm-triage.js), waiting for the weekly Claude review. The scan only adds items here; the review logs each outcome under queue in review-log.json (node scripts/weekly-review.js item ...), so the two never edit the same file. Items whose outcome was logged more than 120 days ago drop out; triage-seen.json keeps the dedupe history.';
+const CANADA_RE = /\b(?:canada|canadian|alberta|ontario|qu[eé]bec|british columbia|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|prince edward island|yukon|northwest territories|nunavut|calgary|edmonton|toronto|montr[eé]al|vancouver|ottawa|winnipeg|regina|saskatoon|halifax)\b/i;
+const EXCERPT_KEY_RE = /data\s*cent(?:re|er)s?|centres?\s+de\s+donn[eé]es|\b\d+(?:\.\d+)?\s*(?:mw|gw|megawatts?|gigawatts?)\b|hyperscale|colocation|\bgpus?\b|ai\s+(?:compute|factory|infrastructure)/gi;
+const MW_RE = /\b(\d{1,3}(?:,\d{3})*(?:\.\d+)?)\s*(mw|gw|megawatts?|gigawatts?)\b/gi;
+
+/** Up to two short windows of text around data-centre or capacity terms, preferring windows near a Canadian place name. */
+function buildExcerpt(text, maxWindows = 2, half = 110) {
+  const plain = String(text || '').replace(/\s+/g, ' ').trim();
+  if (!plain) return '';
+  const hits = [...plain.matchAll(EXCERPT_KEY_RE)].map(m => m.index);
+  if (hits.length === 0) return plain.length > 2 * half ? `${plain.slice(0, 2 * half).trim()}…` : plain;
+  const ranked = hits
+    .map(i => ({ i, near: CANADA_RE.test(plain.slice(Math.max(0, i - 300), i + 300)) }))
+    .sort((a, b) => Number(b.near) - Number(a.near) || a.i - b.i);
+  const picked = [];
+  for (const { i } of ranked) {
+    if (picked.length >= maxWindows) break;
+    if (picked.some(p => Math.abs(p - i) < 2 * half)) continue;
+    picked.push(i);
+  }
+  return picked.sort((a, b) => a - b).map(i => {
+    const start = Math.max(0, i - half);
+    const end = Math.min(plain.length, i + half);
+    return `${start > 0 ? '…' : ''}${plain.slice(start, end).trim()}${end < plain.length ? '…' : ''}`;
+  }).join(' ');
+}
+
+/** Distinct capacity figures in the text, such as "300 MW" or "1.2 GW" (at most six). */
+function mwMentions(text) {
+  const out = [];
+  for (const m of String(text || '').matchAll(MW_RE)) {
+    const figure = `${m[1]} ${/^g/i.test(m[2]) ? 'GW' : 'MW'}`;
+    if (!out.includes(figure)) out.push(figure);
+    if (out.length >= 6) break;
+  }
+  return out;
+}
+
+/**
+ * Appends new items (the first occurrence of an id wins) and drops items whose outcome was logged
+ * (review-log.json queue: id -> {date}) more than QUEUE_KEEP_DAYS before today.
+ */
+function mergeQueueItems(existing, added, today, logged = {}) {
+  const cutoff = new Date(Date.parse(`${today}T00:00:00Z`) - QUEUE_KEEP_DAYS * 86400000).toISOString().slice(0, 10);
+  const known = new Set();
+  const out = [];
+  for (const item of [...(existing || []), ...(added || [])]) {
+    if (!item || !item.id || known.has(item.id)) continue;
+    known.add(item.id);
+    const outcome = logged[item.id];
+    if (outcome && outcome.date && outcome.date < cutoff) continue;
+    out.push(item);
+  }
+  return out;
+}
+
+async function queueForClaude(fresh, seenSet) {
+  const today = new Date().toISOString().slice(0, 10);
+  const queue = loadSnapshot(QUEUE_PATH) || {};
+  const existing = Array.isArray(queue.items) ? queue.items : [];
+  const known = new Set(existing.map(i => i.id));
+  const added = [];
+  let filtered = 0;
+  let retryLater = 0;
+  for (const item of fresh) {
+    if (known.has(item.id)) { seenSet.add(item.id); continue; }
+    if (!isReputableTriageUrl(item.url)) { seenSet.add(item.id); filtered++; continue; }
+    // Google News links are redirect pages, so keep the feed's own text; the weekly review opens the original.
+    const isAggregator = /(^|\.)news\.google\.com$/i.test(new URL(item.url).hostname);
+    const text = isAggregator
+      ? [item.title, item.snippet].filter(Boolean).join(' — ')
+      : await fetchCandidateText(item, item.channel === 'SEC EDGAR' ? 400000 : 12000);
+    if (!text) { retryLater++; continue; } // fetch failed and no feed text: try again next week
+    if (item.channel === 'SEC EDGAR' && !SEC_INFRA_RE.test(text)) { seenSet.add(item.id); filtered++; continue; }
+    added.push({
+      id: item.id,
+      channel: item.channel,
+      title: item.title,
+      url: item.url,
+      date: item.date,
+      found: today,
+      canada: CANADA_RE.test(`${item.title} ${text}`),
+      mw: mwMentions(text),
+      excerpt: buildExcerpt(text)
+    });
+    seenSet.add(item.id);
+  }
+  const logged = loadSnapshot(REVIEW_LOG_PATH)?.queue || {};
+  const items = mergeQueueItems(existing, added, today, logged);
+  const stamp = new Date().toISOString();
+  saveSnapshot(QUEUE_PATH, { _about: QUEUE_ABOUT, updated_at: stamp, items });
+  saveSnapshot(SEEN_PATH, { updated_at: stamp, seen_ids: [...seenSet].slice(-500) });
+  const waiting = items.filter(i => !logged[i.id]).length;
+  console.log(`Queued ${added.length} new item(s) for the weekly Claude review (${filtered} filtered out, ${retryLater} to retry next week). ${waiting} item(s) now wait in data/watchers/triage-queue.json.`);
 }
 
 // ---------------------------------------------------------------------------
@@ -447,6 +552,7 @@ function buildPrBody(verified, rejected, providerName) {
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
+  const queueOnly = args.includes('--queue');
   const applyFlag = args.includes('--apply') || args.includes('--open-pr');
   const openPr = args.includes('--open-pr');
   const daysArg = args.find(a => a.startsWith('--days='));
@@ -471,15 +577,15 @@ async function main() {
     return;
   }
 
-  if (fresh.length === 0) {
-    console.log('No new unseen unstructured candidates to triage.');
+  const llm = selectLlmProvider();
+  if (queueOnly || !llm) {
+    // No external LLM call: save the candidates for the weekly Claude review instead.
+    await queueForClaude(fresh, seenSet);
     return;
   }
 
-  const llm = selectLlmProvider();
-  if (!llm) {
-    // `::warning::` surfaces this as an annotation on the GitHub Actions run page
-    console.log('::warning title=LLM triage skipped::No LLM credential set. Add a GEMINI_API_KEY (free tier) or OPENAI_API_KEY repository secret under Settings > Secrets and variables > Actions to enable extraction.');
+  if (fresh.length === 0) {
+    console.log('No new unseen unstructured candidates to triage.');
     return;
   }
 
@@ -590,7 +696,11 @@ async function main() {
   }
 }
 
-main().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
+}
+
+module.exports = { buildExcerpt, mwMentions, mergeQueueItems };

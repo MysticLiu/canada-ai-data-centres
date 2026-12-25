@@ -1,0 +1,92 @@
+name: Keep the Weekly Update PR Mergeable
+
+# The daily FX refresh and the watchers rebuild every generated file on main, so an open weekly
+# update pull request (branch claude/weekly-update-*) would conflict within a day. After each of
+# those runs, this merges main into the branch, rebuilds the generated files, re-runs the checks
+# and pushes. It stops and warns if anything other than the generated files conflicts.
+
+on:
+  workflow_run:
+    workflows:
+      - Daily Bank of Canada FX Refresh & Rebuild
+      - Scheduled Deterministic Government Watchers
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  pull-requests: read
+
+concurrency:
+  group: weekly-pr-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Merge main into each open weekly update branch and rebuild the generated files
+        env:
+          GH_TOKEN: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
+          HAS_PAT: ${{ secrets.ACTIONS_PAT != '' }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branches=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&per_page=100" \
+            --jq ".[] | select(.head.repo.full_name == \"${GITHUB_REPOSITORY}\") | .head.ref | select(startswith(\"claude/weekly-update-\"))")
+          if [ -z "$branches" ]; then
+            echo "No open weekly update pull request."
+            exit 0
+          fi
+          generated="data.js dataset.csv feed.xml changes.json"
+          for branch in $branches; do
+            echo "::group::$branch"
+            git fetch origin "$branch"
+            git checkout -B "$branch" "origin/$branch"
+            if git merge-base --is-ancestor origin/main HEAD; then
+              echo "Already contains main."
+              echo "::endgroup::"
+              continue
+            fi
+            if ! git merge --no-edit origin/main; then
+              others=$(git diff --name-only --diff-filter=U | grep -vxF -e data.js -e dataset.csv -e feed.xml -e changes.json || true)
+              if [ -n "$others" ]; then
+                git merge --abort
+                echo "::warning title=Weekly update needs a manual merge::$branch conflicts with main outside the generated files: $others"
+                echo "::endgroup::"
+                continue
+              fi
+              # Only generated files conflict: take either side, then rebuild them from the merged data below.
+              git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
+            fi
+            node scripts/build.js
+            node scripts/validate.js
+            node scripts/build.js --check
+            node scripts/test-economics.js
+            git add $generated
+            if git rev-parse -q --verify MERGE_HEAD >/dev/null; then
+              git commit --no-edit
+            elif ! git diff --cached --quiet; then
+              git commit -m "Rebuild generated files after merging main"
+            fi
+            git push origin "HEAD:${branch}"
+            if [ "$HAS_PAT" != "true" ]; then
+              # Pushes made with GITHUB_TOKEN do not start workflows, so start the PR checks explicitly.
+              gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/validate-and-build.yml/dispatches" -f ref="$branch" \
+                || echo "::warning::Could not start the checks for $branch"
+            fi
+            echo "::endgroup::"
+          done

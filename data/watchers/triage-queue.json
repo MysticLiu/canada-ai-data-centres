@@ -1,0 +1,5 @@
+{
+  "_about": "Filings and news found by the Tuesday scan (scripts/triage/llm-triage.js), waiting for the weekly Claude review. The scan only adds items here; the review logs each outcome under queue in review-log.json (node scripts/weekly-review.js item ...), so the two never edit the same file. Items whose outcome was logged more than 120 days ago drop out; triage-seen.json keeps the dedupe history.",
+  "updated_at": null,
+  "items": []
+}
