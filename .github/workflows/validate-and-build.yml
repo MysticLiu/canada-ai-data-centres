@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   validate:
@@ -29,6 +30,9 @@ jobs:
 
       - name: Verify compiled outputs (data.js, dataset.csv, feed.xml, changes.json) are in sync
         run: node scripts/build.js --check
+
+      - name: Check the economics scenario formulas against fixed test cases
+        run: node scripts/test-economics.js
 
       - name: Verify JSON Feed, RSS XML, and static Pages bundle integrity
         run: |

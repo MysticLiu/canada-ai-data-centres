@@ -1,8 +1,9 @@
-name: Weekly LLM-Assisted Triage Draft PR
+name: Weekly Filing & News Scan (queue for Claude review)
 
 on:
   schedule:
-    # Weekly Tuesdays at 14:41 UTC (off top-of-hour for cron reliability)
+    # Weekly Tuesdays at 14:41 UTC (off top-of-hour for cron reliability).
+    # The Claude Code scheduled task reviews the queue on Wednesdays (.claude/skills/weekly-registry-update).
     - cron: '41 14 * * 2'
   workflow_dispatch:
     inputs:
@@ -13,17 +14,18 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
-  issues: write
+
+concurrency:
+  group: registry-write
+  cancel-in-progress: false
 
 jobs:
-  llm-triage:
+  scan:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
           token: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
 
       - name: Set up Node.js
@@ -31,16 +33,24 @@ jobs:
         with:
           node-version: 24
 
-      - name: Configure Git identity
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      - name: Discover unstructured filings, verify verbatim quotes & open Draft PR
+      - name: Discover new filings and news and queue them for the weekly Claude review (no API key)
         env:
-          GITHUB_TOKEN: ${{ secrets.ACTIONS_PAT || secrets.GITHUB_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DAYS: ${{ github.event.inputs.days || '14' }}
+        run: node scripts/triage/llm-triage.js --days="$DAYS" --queue
+
+      - name: Commit the queue to main
         run: |
-          DAYS="${{ github.event.inputs.days || '14' }}"
-          node scripts/triage/llm-triage.js --days="$DAYS" --open-pr
+          if [ "$(git rev-parse --abbrev-ref HEAD)" != "main" ]; then
+            echo "Not on main, so the queue is not committed."
+            exit 0
+          fi
+          if [ -n "$(git status --porcelain data/watchers/triage-queue.json data/watchers/triage-seen.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/watchers/triage-queue.json data/watchers/triage-seen.json
+            git commit -m "chore(triage): queue new filings and news for the weekly review"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No queue changes."
+          fi

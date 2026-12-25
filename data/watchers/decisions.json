@@ -1,0 +1,222 @@
+{
+  "_about": "One decision per government-queue entry (AESO, IESO, Alberta Major Projects, IAAC, lobbying) that is not linked to a site, so no entry is assessed twice. decision: radar-only (queue-only or unnamed; stays on the radar), possible-match (may be site_id; the matching rule is not yet met), not-ai, not-a-site, excluded (withdrawn, refused or denied). Remove an entry once a site lists its ID in evidence.regulatory_ids. scripts/validate.js checks this file.",
+  "decisions": {
+    "AESO-P2952": {
+      "decision": "radar-only",
+      "reason": "North Calgary One, Two and Three: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P2953": {
+      "decision": "radar-only",
+      "reason": "North Calgary One, Two and Three: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3066": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3077": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3078": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3101": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3106": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3107": {
+      "decision": "possible-match",
+      "site_id": "ab14",
+      "reason": "Chestermere Enterprise A.I. Load matches ab14 on name and area only; the matching rule needs a second independent attribute (owner, parcel, MW or a filing that names both).",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3109": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3112": {
+      "decision": "radar-only",
+      "reason": "North Calgary One, Two and Three: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3116": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3136": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3137": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3198": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3204": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3227": {
+      "decision": "radar-only",
+      "reason": "Queue-only: no public project identification or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3280": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3281": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3282": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3283": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3284": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3285": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3312": {
+      "decision": "possible-match",
+      "site_id": "ab21",
+      "reason": "Travers Battery Data Load (300 MW DTS) matches ab21 on name and area only; the matching rule needs a second independent attribute.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3326": {
+      "decision": "radar-only",
+      "reason": "Nexilon / Teton cluster gas data loads (AESO Cluster 3): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3340": {
+      "decision": "radar-only",
+      "reason": "Brooks-area data load: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3341": {
+      "decision": "radar-only",
+      "reason": "Brooks-area data load: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3342": {
+      "decision": "radar-only",
+      "reason": "Brooks-area data load: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3343": {
+      "decision": "radar-only",
+      "reason": "Brooks-area data load: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3347": {
+      "decision": "radar-only",
+      "reason": "Brooks-area data load: queue-only, no public developer or AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AESO-P3348": {
+      "decision": "radar-only",
+      "reason": "Vulcan data load (AmpBase): queue-only, no AI link found in the December 2026 review.",
+      "decided": "2026-12-23"
+    },
+    "AMP-11866": {
+      "decision": "radar-only",
+      "reason": "Alterations to the existing eStruxture CAL-1 colocation facility; no AI-specific capacity stated (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "AMP-12068": {
+      "decision": "radar-only",
+      "reason": "Clive data centre: purpose and AI use not stated (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2024-805": {
+      "decision": "radar-only",
+      "reason": "Milton DC1: on hold, no AI link (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2025-831": {
+      "decision": "radar-only",
+      "reason": "Toronto Hydro transformer-station data centre load: no named project or AI link (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2025-836": {
+      "decision": "radar-only",
+      "reason": "Mikinak data centre phases (200 MW each): IESO queue-only (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2025-840": {
+      "decision": "radar-only",
+      "reason": "Toronto Hydro transformer-station data centre load: no named project or AI link (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2025-851": {
+      "decision": "radar-only",
+      "reason": "Toronto Hydro transformer-station data centre load: no named project or AI link (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2025-862": {
+      "decision": "radar-only",
+      "reason": "IESO queue-only, no public identification beyond the queue row (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2026-866": {
+      "decision": "radar-only",
+      "reason": "Project ONT1 (QTS, 450 MW): IESO queue-only, no public site identification beyond the queue row (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2026-877": {
+      "decision": "radar-only",
+      "reason": "IESO queue-only, no public identification beyond the queue row (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2026-894": {
+      "decision": "radar-only",
+      "reason": "Mikinak data centre phases (200 MW each): IESO queue-only (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2026-916": {
+      "decision": "radar-only",
+      "reason": "IESO queue-only, no public identification beyond the queue row (December 2026 review).",
+      "decided": "2026-12-23"
+    },
+    "IESO-2026-930": {
+      "decision": "radar-only",
+      "reason": "IESO queue-only, no public identification beyond the queue row (December 2026 review).",
+      "decided": "2026-12-23"
+    }
+  }
+}

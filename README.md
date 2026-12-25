@@ -20,12 +20,15 @@ A primary-filing verified **Living Registry** tracking 152 Canadian AI data cent
 
 | Workflow | Schedule | What It Does |
 | :--- | :--- | :--- |
-| **[Validate & Verify](.github/workflows/validate-and-build.yml)** | Every push & PR | Runs `scripts/validate.js` (schema, Canadian bounds, cycle/dedup checks, tier truthfulness) and `scripts/build.js --check`. |
+| **[Validate & Verify](.github/workflows/validate-and-build.yml)** | Every push & PR | Runs `scripts/validate.js` (schema, Canadian bounds, cycle/dedup checks, tier truthfulness, record-flag and economics-label rules, changelog order, lead decisions), `scripts/build.js --check` and the economics fixtures in `scripts/test-economics.js`. |
 | **[Daily FX Refresh & Rebuild](.github/workflows/daily-fx-and-build.yml)** | Weekdays 22:17 UTC | Pulls live USD/CAD from the Bank of Canada Valet API (`--update-fx`) and rebuilds `data.js`, `dataset.csv`, `feed.xml`, and `changes.json` when changed. |
 | **[Deterministic Government Watchers](.github/workflows/deterministic-watchers.yml)** | Mon & Thu 13:23 UTC | Fetches & diffs **Alberta Major Projects GeoJSON API**, **AESO monthly Connection Project List XLSX**, **IESO Connection Application JSON queue**, **IAAC Registry**, and **Federal/BC/QC Lobbying Open Data** against `data/watchers/*.json`, opening deduplicated GitHub Issues on diffs. |
 | **[Link-Rot & Page-Change Monitor](.github/workflows/check-links.yml)** | Weekly Mon 14:37 UTC | Checks HTTP health on all 376+ source URLs and diffs normalized SHA-256 hashes of monitored municipal/regulatory project pages, opening deduplicated GitHub Issues for broken links or page updates. |
-| **[Weekly LLM-Assisted Triage PR](.github/workflows/weekly-llm-triage.yml)** | Weekly Tue 14:41 UTC | Scans SEC EDGAR EFTS (8-K/6-K/10-Q/10-K) and Canadian municipal/wire RSS feeds, extracts candidate updates with strict **verbatim-quote verification** + deterministic tiering (requires a `GEMINI_API_KEY` (free tier) or `OPENAI_API_KEY` repository secret; without one, extraction is skipped with a warning), runs `validate.js` + `build.js`, and opens a **Draft PR (`needs-review`)**. |
+| **[Weekly Filing & News Scan](.github/workflows/weekly-llm-triage.yml)** | Weekly Tue 14:41 UTC | Scans SEC EDGAR EFTS (8-K/6-K/10-Q/10-K) and Canadian municipal/wire RSS feeds and saves each new item, with a short excerpt, to `data/watchers/triage-queue.json` for the Wednesday Claude Code review. No API key needed. |
+| **[Keep the Weekly Update PR Mergeable](.github/workflows/refresh-weekly-pr.yml)** | After each FX or watcher run | Merges `main` into the open `claude/weekly-update-*` branch, rebuilds the generated files and re-runs the checks, so the bots' rebuilds never leave the weekly pull request in conflict. |
 | **[Monthly 60-Day Staleness Queue](.github/workflows/monthly-staleness-queue.yml)** | 1st of month 13:19 UTC | Flags every active `Construction` or `Planning & permits` record whose verification age exceeds **60 days** and opens a grouped provincial verification checklist Issue. |
+
+**Weekly Claude Code update (Wednesdays 10:34 UTC).** A Claude Code scheduled task follows [`.claude/skills/weekly-registry-update/SKILL.md`](.claude/skills/weekly-registry-update/SKILL.md): it works through the scan queue, the government-queue entries that are neither linked to a site nor decided, and the records due a check, verifies each against primary sources, logs every outcome (`data/watchers/review-log.json`, `data/watchers/decisions.json`) and opens one pull request for the maintainer to approve. It never merges.
 
 ## Local Commands (Zero npm dependencies)
 
@@ -47,6 +50,15 @@ node scripts/watchers/run-watchers.js --only=links --write
 
 # Dry-run unstructured filing discovery (SEC EDGAR EFTS + municipal/wire RSS)
 node scripts/triage/llm-triage.js --dry-run
+
+# This week's work list: scan queue, undecided government-queue entries, records due a check
+node scripts/weekly-review.js inputs
+
+# Compact one-line-per-record index (or --due=10, --ids=ab3,qc21)
+node scripts/registry-index.js
+
+# Economics scenario fixtures
+node scripts/test-economics.js
 
 # Run the 60-day active-site staleness SLA audit
 node scripts/staleness-audit.js --days=60
