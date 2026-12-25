@@ -90,17 +90,11 @@
     "regulatory_ids": [],
     "recommended_primary_registry": "BC Hydro Interconnection Queue / BCUC / Municipal Development Permit",
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Datacellar · facility and rates",
         "url": "https://datacellar.ca/",
-        "tier": 3,
-        "kind": "Proponent / Official Release"
-      },
-      {
-        "title": "Datacellar · operator",
-        "url": "https://datacellar.ca/sovereign-ai-compute-canada/",
         "tier": 3,
         "kind": "Proponent / Official Release"
       }

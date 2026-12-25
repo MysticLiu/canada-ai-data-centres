@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "SooToday · proponent statements",
@@ -116,6 +116,12 @@
         "url": "https://www.ieso.ca/Sector-Participants/Connection-Process/Application-Status",
         "tier": 1,
         "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "CTV News · city pause on large data centres",
+        "url": "https://guelph.ctvnews.ca/northern-ontario/article/sault-approves-motion-pausing-approval-of-data-centres/",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -127,6 +133,6 @@
       "source_url": "https://www.sootoday.com/local-news/400mw-data-centre-proposed-for-algoma-region-12708207"
     }
   ],
-  "notes": "IESO file 2026-881 is under assessment, with Q4 2029 shown in the queue. The companies confirmed the AI proposal. The grid application does not establish approval or a final investment decision.",
+  "notes": "IESO file 2026-881 is under assessment, with Q4 2029 shown in the queue. The companies confirmed the AI proposal. Sault Ste. Marie council has paused approvals of large data centres until a policy framework is in place, expected in early 2027 (reported 1 September). The grid application does not establish approval or a final investment decision.",
   "sort_priority": 500
 }

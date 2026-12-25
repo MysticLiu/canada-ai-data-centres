@@ -8,7 +8,7 @@
     "lon": -113.47,
     "precision": "site"
   },
-  "stage": "Planning & permits",
+  "stage": "Proposed",
   "scope": {
     "category": "Dedicated AI",
     "label": "Dedicated AI",
@@ -16,8 +16,8 @@
     "hosted": false,
     "region_only": false,
     "non_site": false,
-    "in_default_view": true,
-    "mapped_commercial_default": true
+    "in_default_view": false,
+    "mapped_commercial_default": false
   },
   "hierarchy": {
     "record_role": "campus",
@@ -57,7 +57,7 @@
       "figure_type": "",
       "original_amount": null,
       "original_currency": "",
-      "fallback_label": "Scenario only"
+      "fallback_label": "Undisclosed"
     },
     "colocation": {
       "cad_yearly": null,
@@ -65,7 +65,7 @@
       "figure_type": "",
       "original_amount": null,
       "original_currency": "",
-      "fallback_label": "Scenario only"
+      "fallback_label": "Undisclosed"
     },
     "compute": {
       "cad_yearly": null,
@@ -73,7 +73,7 @@
       "figure_type": "",
       "original_amount": null,
       "original_currency": "",
-      "fallback_label": "Scenario only"
+      "fallback_label": "Undisclosed"
     },
     "suppress_shell": false,
     "suppress_colo": false,
@@ -96,8 +96,8 @@
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "StratGrid",
@@ -116,6 +116,12 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226035824/ex99-1.htm",
         "tier": 2,
         "kind": "Audited Securities Filing"
+      },
+      {
+        "title": "StratGrid · November project update",
+        "url": "https://finviz.com/news/426301/jetai-backed-stratgrid-outlines-cooling-and-water-management-plans-for-240-mw-alberta-data-centre-project",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -125,8 +131,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 198 MW Facility).",
       "source_url": "https://stratgrid.ca/"
+    },
+    {
+      "date": "2026-12-23",
+      "stage": "Proposed",
+      "summary": "Stage corrected from Planning & permits to Proposed: the sponsor reports design-stage work with no approvals, and no submitted planning file or AESO application was found (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://finviz.com/news/426301/jetai-backed-stratgrid-outlines-cooling-and-water-management-plans-for-240-mw-alberta-data-centre-project"
     }
   ],
-  "notes": "The November design assigns about 198 MW to four buildings. The on-site power plant has 240 MW of normal output. Design and approvals are in progress.",
+  "notes": "StratGrid’s 23 November update describes front-end engineering design for about 198 MW across four buildings, powered by a 240 MW on-site plant. No municipal, utility regulator or grid approval has been granted: an AUC application is planned and a public open house is expected in early 2027. No submitted planning file or AESO application was found, so the project is classed as Proposed. Separate from Diode Ventures’ Goldfinch site.",
   "sort_priority": 500
 }

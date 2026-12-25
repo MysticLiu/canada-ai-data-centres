@@ -93,11 +93,29 @@
         "id": "Parkland-Keephills",
         "kind": "Municipal Planning Notice",
         "url": "https://yourparkland.ca/TransAltaDataCentre"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3083",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3152",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3095",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Project overview",
@@ -110,6 +128,12 @@
         "url": "https://yourparkland.ca/TransAltaDataCentre",
         "tier": 1,
         "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P3083, P3152 and P3095",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
       }
     ]
   },
@@ -119,8 +143,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 230 MW Power).",
       "source_url": "https://www.borealtechnologyhub.com/"
+    },
+    {
+      "date": "2026-12-21",
+      "stage": "Planning & permits",
+      "summary": "Parkland County reports the master site development plan and a stripping and grading permit under review, with a public hearing tentatively in February 2027. AESO files P3083, P3152 and P3095 linked (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://yourparkland.ca/TransAltaDataCentre"
     }
   ],
-  "notes": "Initial 230 MW grid allocation. Developers target up to 1.6 GW at full build for cloud and AI. The county expects a development application. Final commitments remain unconfirmed.",
+  "notes": "Initial 230 MW grid allocation, matching AESO file P3083 (Keephills Data Centre phase 1.1). Further AESO requests cover 165 MW (P3152) and 466 MW (P3095, phase 2). Developers target up to 1.6 GW at full build for cloud and AI. Parkland County is reviewing the facility developer’s master site development plan and a stripping and grading permit, with no approvals yet and a public hearing tentatively set for February 2027. Final commitments remain unconfirmed.",
   "sort_priority": 500
 }

@@ -1,0 +1,132 @@
+{
+  "id": "ab40",
+  "name": "Diode Ventures · Goldfinch Technology Park",
+  "location": {
+    "city": "Carseland, Wheatland County",
+    "province": "AB",
+    "lat": 50.84,
+    "lon": -113.45,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Diode Ventures · Goldfinch Technology Park",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 950,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Diode Ventures (developer)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Grid Operator Queue",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "AESO",
+        "id": "AESO-P3102",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Diode Ventures · Goldfinch project updates",
+        "url": "https://www.diodeventures.com/goldfinch-project-updates",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P3102",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "Strathmore Times · county approval",
+        "url": "https://strathmoretimes.com/2026/county-council-approves-bylaw-amendments-for-goldfinch-data-centre/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Added in December 2026 registry review (Tier 1 · Regulatory / Public Filing · 950 MW Power).",
+      "source_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+    }
+  ],
+  "notes": "Diode Ventures plans a hyperscale data centre campus of 250–950 MW on about 600 acres near Carseland. Wheatland County approved the area concept plan, an area structure plan amendment and land-use bylaw changes on 11 August 2026 in a 4–3 vote, and a development permit is the next step. AESO file P3102 requests 950 MW. AI use and tenants are unconfirmed, and residents have threatened a legal challenge. Separate from StratGrid’s Project Wheatland.",
+  "sort_priority": 500
+}

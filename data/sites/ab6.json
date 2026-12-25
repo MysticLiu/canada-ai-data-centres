@@ -102,8 +102,8 @@
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-06",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "SEC release",
@@ -127,6 +127,6 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2049187/000121390026067526/ea029445401ex99-1.htm"
     }
   ],
-  "notes": "The partners reported construction and testing of a pilot for AI, HPC and crypto. Alberta’s registry uses Calgary. The physical site and AI share remain unknown.",
+  "notes": "The partners reported construction and testing of a pilot for AI, HPC and crypto. Alberta’s registry, which uses Calgary, still listed it as under construction in December. The physical site and AI share remain unknown.",
   "sort_priority": 500
 }

@@ -90,7 +90,7 @@
     "regulatory_ids": [],
     "recommended_primary_registry": "Nova Scotia Environment / Nova Scotia UARB",
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "EverWind · contract award",
@@ -124,8 +124,14 @@
       "stage": "Construction",
       "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 95 MW Power).",
       "source_url": "https://www.globenewswire.com/de/news-release/2026/12/11/3419799/0/en/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus.html"
+    },
+    {
+      "date": "2026-12-22",
+      "stage": "Construction",
+      "summary": "EverWind reported an industrial approval for the campus’s emergency backup generation (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://everwinddc.com/"
     }
   ],
-  "notes": "EverWind awarded the engineering, procurement and construction contract for the 95 MW first phase to Hypertec on 11 December, with Kiewit subcontracted. Local firms are already carrying out site preparation and earthworks. The developer targets late 2027 for the first 95 MW. Anthropic’s lease covers this phase for at least 20 years.",
+  "notes": "EverWind awarded the engineering, procurement and construction contract for the 95 MW first phase to Hypertec on 11 December, with Kiewit subcontracted. Local firms are already carrying out site preparation and earthworks. The developer targets late 2027 for the first 95 MW. Anthropic’s lease covers this phase for at least 20 years. EverWind reported an industrial approval for the campus’s emergency backup generation on 22 December, after a community open house on 14–15 December.",
   "sort_priority": 8
 }

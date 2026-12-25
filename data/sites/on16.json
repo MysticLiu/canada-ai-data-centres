@@ -37,10 +37,10 @@
     "gpu_estimated": false
   },
   "timeline": {
-    "target_cod_initial": "2027-Q2",
+    "target_cod_initial": "2028-Q1",
     "target_cod_full": "2028-Q1",
-    "cod_year": 2027,
-    "cod_label": "Mid-2027 Ph 2 · Early 2028 fit-out",
+    "cod_year": 2028,
+    "cod_label": "Early 2028 testing/fit-out",
     "cod_status": "Targeted"
   },
   "ownership": {
@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Microsoft · Vaughan",
@@ -125,8 +125,14 @@
       "stage": "Construction",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing).",
       "source_url": "https://local.microsoft.com/blog/vaughan-construction-update/"
+    },
+    {
+      "date": "2026-12-23",
+      "stage": "Construction",
+      "summary": "Timeline corrected: mid-2027 is the planned start of second-building construction, not a service date. Installation and testing run through early 2028 (Tier 3 · Proponent / Official Release).",
+      "source_url": "https://local.microsoft.com/blog/vaughan-construction-update/"
     }
   ],
-  "notes": "Building completed July 2026. Fit-out and testing run into early 2028. A second phase is targeted for mid-2027. Power reports conflict and Microsoft gives no site MW.",
+  "notes": "The building was completed on 2 July 2026 and is not yet operational. Equipment installation and testing run through early 2028. Construction of a second building is expected to begin in mid-2027. Power reports conflict and Microsoft gives no site MW.",
   "sort_priority": 500
 }

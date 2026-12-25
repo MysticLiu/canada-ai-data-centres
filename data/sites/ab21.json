@@ -89,8 +89,8 @@
     "has_secondary_estimate": false,
     "regulatory_ids": [],
     "recommended_primary_registry": "AESO Connection Project List / AUC eFiling / Municipal Development Permit",
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Palliser Grid",
@@ -109,6 +109,18 @@
         "url": "https://albertadatacentrewatch.ca/projects/travers-ai-data-centre-campus/",
         "tier": 4,
         "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "Canadian Press · first phase and water",
+        "url": "https://www.moneysense.ca/news/data-centres-alberta-public-buy-in/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "Court challenge to rezoning",
+        "url": "https://aibusinessweekly.net/p/vulcan-county-ai-data-centre-court-challenge",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -118,8 +130,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 3 · Proponent / Official Release · 10 MW Unspecified).",
       "source_url": "https://pallisergrid.com/"
+    },
+    {
+      "date": "2026-12-15",
+      "stage": "Planning & permits",
+      "summary": "Developer describes a first phase under 20 MW and an approved irrigation water allocation. The rezoning faces a court challenge (Tier 4 · Third-Party / Secondary Estimate).",
+      "source_url": "https://www.moneysense.ca/news/data-centres-alberta-public-buy-in/"
     }
   ],
-  "notes": "The county approved rezoning. The November roadmap targets 10 MW initially and up to 1 GW long term, below an earlier 2 GW IT concept. Final service size remains open.",
+  "notes": "Vulcan County rezoned about 595 acres near Lomond, beside the Travers Reservoir, and residents have asked the Court of King’s Bench to review the bylaw. Palliser Grid describes a first phase under 20 MW (10 MW in its November roadmap) and an approved irrigation water allocation, with up to 1 GW long term, below an earlier 2 GW IT concept. Final service size remains open.",
   "sort_priority": 500
 }

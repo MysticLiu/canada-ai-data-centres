@@ -8,7 +8,7 @@
     "lon": -115.41,
     "precision": "region"
   },
-  "stage": "Proposed",
+  "stage": "Planning & permits",
   "scope": {
     "category": "Watchlist",
     "label": "Watchlist",
@@ -93,11 +93,17 @@
         "id": "AMP-11537",
         "kind": "Provincial Registry",
         "url": "https://majorprojects.alberta.ca/details/Black-Bear-Power-Plant-Project/11537"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3211",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
       }
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Teton Digital",
@@ -116,6 +122,12 @@
         "url": "https://albertadatacentrewatch.ca/projects/",
         "tier": 4,
         "kind": "Secondary Tracker / Directory"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P3211",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
       }
     ]
   },
@@ -125,8 +137,14 @@
       "stage": "Proposed",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 460 MW Power).",
       "source_url": "https://www.tetondigital.io/black-bear"
+    },
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Stage changed from Proposed to Planning & permits: AESO file P3211 is an identifiable utility application for the data centre load (Tier 1 · Regulatory / Public Filing · 460 MW Power).",
+      "source_url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
     }
   ],
-  "notes": "The power approval covers 460 MW. Teton describes 466 MW plus possible expansion. The adjacent data centre proposal has no confirmed AI customer or IT rating.",
+  "notes": "The power approval covers 460 MW, and Teton describes 466 MW plus possible expansion. AESO file P3211 (Black Bear Gas Data Load, Cluster 3) requests 200 MW of data centre demand alongside 466 MW of generation, with a June 2029 in-service date. The data centre has no confirmed AI customer or IT rating.",
   "sort_priority": 500
 }

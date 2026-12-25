@@ -1,0 +1,120 @@
+{
+  "id": "qc33",
+  "name": "Bell Canada · Shawinigan",
+  "location": {
+    "city": "Shawinigan",
+    "province": "QC",
+    "lat": 46.57,
+    "lon": -72.75,
+    "precision": "municipality"
+  },
+  "stage": "Planning & permits",
+  "scope": {
+    "category": "Watchlist",
+    "label": "Watchlist",
+    "watchlist": true,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Bell Canada · Shawinigan",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 100,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Bell Canada (proponent)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Municipal Permit / Council Filing",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Ville de Shawinigan",
+        "id": "Shawinigan-ODJ-2026-05-12-35",
+        "kind": "Municipal Council Filing",
+        "url": "https://www.shawinigan.ca/download/197/ordre-du-jour/35106/2026-05-12_odj.pdf"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Ville de Shawinigan · council agenda, item 35",
+        "url": "https://www.shawinigan.ca/download/197/ordre-du-jour/35106/2026-05-12_odj.pdf",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-12-23",
+      "stage": "Planning & permits",
+      "summary": "Added in December 2026 registry review (Tier 1 · Regulatory / Public Filing · 100 MW Power).",
+      "source_url": "https://www.shawinigan.ca/download/197/ordre-du-jour/35106/2026-05-12_odj.pdf"
+    }
+  ],
+  "notes": "Shawinigan’s 12 May 2026 council agenda proposed supporting Bell Canada’s request to Hydro-Québec for a 100 MW power block to build a data centre. The site, schedule, adoption of the resolution and any AI use are unconfirmed, and no allocation by Hydro-Québec or the province was found.",
+  "sort_priority": 500
+}

@@ -96,8 +96,8 @@
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-09",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Google regulatory filing, §6–7",
@@ -110,6 +110,18 @@
         "url": "https://www.tvanouvelles.ca/2026/09/26/amazon-qscale-et--microsoft--une-premiere-carte-des-centres-de-donnees-au-quebec",
         "tier": 4,
         "kind": "News / Market Report"
+      },
+      {
+        "title": "La Presse Canadienne · Régie hearing",
+        "url": "https://www.noovo.info/fils-de-presse/article/google-a-tente-de-conclure-un-accord-special-avec-le-quebec-pour-un-centre-de-donnees/",
+        "tier": 4,
+        "kind": "News / Market Report"
+      },
+      {
+        "title": "BNN Bloomberg · rate case",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
+        "tier": 4,
+        "kind": "News / Market Report"
       }
     ]
   },
@@ -119,8 +131,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 380 MW Power).",
       "source_url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026/doc/R-4333-2026-C-Google-0002-DemInterv-Dem-2026_03_16.pdf#page=2"
+    },
+    {
+      "date": "2026-12-10",
+      "stage": "Planning & permits",
+      "summary": "At the Régie rate hearing Google said construction had not started while it awaits electricity access (Tier 4 · Third-Party / Secondary Estimate).",
+      "source_url": "https://www.noovo.info/fils-de-presse/article/google-a-tente-de-conclure-un-accord-special-avec-le-quebec-pour-un-centre-de-donnees/"
     }
   ],
-  "notes": "Reported electricity request for a prospective hyperscale site. Google confirmed land acquisition. No verified power allocation, construction start or site-specific AI mandate.",
+  "notes": "Google’s regulatory filing reports a 380 MW electricity request for a prospective hyperscale site. At the December rate hearing Google said it had bought a 63-hectare site but had not started construction while awaiting power, and that its request had changed several times. It sought a special agreement and urged the regulator to reject the proposed data centre rate increase. No power allocation or site-specific AI mandate is verified.",
   "sort_priority": 500
 }

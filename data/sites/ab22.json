@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "Alberta Major Projects",
@@ -112,8 +112,8 @@
         "kind": "Secondary Tracker / Directory"
       },
       {
-        "title": "Colocation offering",
-        "url": "https://prairieskydata.com/colocation-for-ai/",
+        "title": "Prairie Sky Data · AI-ready colocation",
+        "url": "https://prairieskydata.com/",
         "tier": 3,
         "kind": "Proponent / Official Release"
       }
@@ -127,6 +127,6 @@
       "source_url": "https://majorprojects.alberta.ca/details/Prairie-Sky-Data-Solutions-Strathmore-Data-Center-Phase-1/11820"
     }
   ],
-  "notes": "The 2 MW first-phase retrofit received a change-of-use permit. The provincial register has shown completion. A December review could not confirm an opening or energization. Status is provisional.",
+  "notes": "The 2 MW first-phase retrofit received a change-of-use permit. The provincial register now lists it as Proposed after previously showing completion. The operator’s website is a placeholder describing AI-ready colocation, and no opening or energization was confirmed. Status is provisional.",
   "sort_priority": 500
 }

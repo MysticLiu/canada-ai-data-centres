@@ -96,8 +96,8 @@
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-23",
     "sources": [
       {
         "title": "BlueFlare company profile",
@@ -116,6 +116,12 @@
         "url": "https://www.nasdaq.com/press-release/fingermotion-announces-non-binding-expression-interest-7-mw-ai-hpc-colocation",
         "tier": 3,
         "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "BlueFlare · exclusivity extension",
+        "url": "https://finviz.com/news/426932/fingermotion-extends-exclusivity-period-for-alberta-data-centre-colocation-agreement",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -127,6 +133,6 @@
       "source_url": "https://ir.blueflareinc.com/company-information"
     }
   ],
-  "notes": "The 9.6 MW generation design targets 7.2 MW of critical IT. A prospective client represented by Cascadia Power is negotiating for up to 7 MW. BlueFlare would operate the facility.",
+  "notes": "The 9.6 MW generation design targets 7.2 MW of critical IT, and the site is permitted for up to 9.9 MW. In late November BlueFlare (then FingerMotion) reported completing design-basis work and extending exclusivity with Cascadia Power, which represents a prospective client negotiating for up to 7 MW. No binding agreement is signed. BlueFlare would operate the facility.",
   "sort_priority": 500
 }
