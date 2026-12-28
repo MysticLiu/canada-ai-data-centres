@@ -1,19 +1,19 @@
 {
-  "ran_at": "2026-12-24T19:35:50.975Z",
+  "ran_at": "2026-12-28T23:57:28.687Z",
   "watchers": [
     {
       "watcher": "link-and-page-monitor",
       "label": "Source Link-Rot & Page-Change Monitor",
       "status": "ok",
-      "ran_at": "2026-12-21T22:13:35.553Z",
-      "total_scanned": 278,
-      "matched_count": 28,
+      "ran_at": "2026-12-28T23:57:27.122Z",
+      "total_scanned": 301,
+      "matched_count": 26,
       "untracked_count": 0,
-      "broken_links_count": 15,
+      "broken_links_count": 34,
       "diff_counts": {
         "isBaseline": false,
         "added": 0,
-        "changed": 14,
+        "changed": 5,
         "removed": 0
       }
     },

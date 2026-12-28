@@ -1,43 +1,15 @@
 {
   "watcher": "link-and-page-monitor",
-  "fetched_at": "2026-12-21T22:13:35.553Z",
-  "total_unique_urls": 278,
-  "broken_count": 15,
-  "hashed_pages_count": 28,
+  "fetched_at": "2026-12-28T23:57:27.122Z",
+  "total_unique_urls": 301,
+  "broken_count": 34,
+  "hashed_pages_count": 26,
   "hashes": {
-    "https://beacondatacenters.com/heartland-campus/": {
-      "hash": "5570d02fab284d56",
-      "text_len": 8866,
-      "sites": [
-        "ab13"
-      ]
-    },
-    "https://beacondatacenters.com/indus-campus/": {
-      "hash": "fcd0142bc21dd331",
-      "text_len": 6750,
-      "sites": [
-        "ab12"
-      ]
-    },
     "https://www.malachite-one.com/faq": {
       "hash": "e56f6cc40881cb83",
       "text_len": 16234,
       "sites": [
         "ab10"
-      ]
-    },
-    "https://yourparkland.ca/TransAltaDataCentre": {
-      "hash": "af077264e87026ec",
-      "text_len": 24532,
-      "sites": [
-        "ab11"
-      ]
-    },
-    "https://www.auc.ab.ca/featured/beacon-ai-centers-indus-project-thermal-power-plant/": {
-      "hash": "fa50fe57cd59fc50",
-      "text_len": 2691,
-      "sites": [
-        "ab12"
       ]
     },
     "https://www.borealtechnologyhub.com/": {
@@ -47,18 +19,25 @@
         "ab11"
       ]
     },
-    "https://www.auc.ab.ca/featured/beacon-ai-centers-heartland-project-thermal-power-plant-application/": {
-      "hash": "4194c219e4295bb8",
-      "text_len": 2596,
+    "https://beacondatacenters.com/indus-campus/": {
+      "hash": "fcd0142bc21dd331",
+      "text_len": 6750,
+      "sites": [
+        "ab12"
+      ]
+    },
+    "https://beacondatacenters.com/heartland-campus/": {
+      "hash": "5570d02fab284d56",
+      "text_len": 8866,
       "sites": [
         "ab13"
       ]
     },
-    "https://stratgrid.ca/": {
-      "hash": "6fda0f24e5b9244c",
-      "text_len": 5737,
+    "https://yourparkland.ca/TransAltaDataCentre": {
+      "hash": "3f7acb5cded7c763",
+      "text_len": 24532,
       "sites": [
-        "ab20"
+        "ab11"
       ]
     },
     "https://thecityofchestermere.ca/cityhall/community-information/proposed-beacon-data-centre/": {
@@ -68,11 +47,11 @@
         "ab14"
       ]
     },
-    "https://pallisergrid.com/stewardship/power/": {
-      "hash": "66c0b8a4e24fd98a",
-      "text_len": 267,
+    "https://stratgrid.ca/": {
+      "hash": "6fda0f24e5b9244c",
+      "text_len": 5737,
       "sites": [
-        "ab21"
+        "ab20"
       ]
     },
     "https://pallisergrid.com/": {
@@ -82,18 +61,25 @@
         "ab21"
       ]
     },
-    "https://iaac-aeic.gc.ca/050/evaluations/proj/90873": {
-      "hash": "e290d9992beffb1a",
-      "text_len": 31759,
+    "https://pallisergrid.com/stewardship/power/": {
+      "hash": "66c0b8a4e24fd98a",
+      "text_len": 267,
       "sites": [
-        "ab3"
+        "ab21"
       ]
     },
     "https://engaged.edmonton.ca/eetpdatacentre": {
-      "hash": "76a72e895e69e67d",
+      "hash": "abad074ac9c59d00",
       "text_len": 48176,
       "sites": [
         "ab23"
+      ]
+    },
+    "https://iaac-aeic.gc.ca/050/evaluations/proj/90873": {
+      "hash": "fa1b0ad8200a80fa",
+      "text_len": 32102,
+      "sites": [
+        "ab3"
       ]
     },
     "https://engage.olds.ca/data-centre-developments/history-timeline": {
@@ -104,8 +90,8 @@
       ]
     },
     "https://iaac-aeic.gc.ca/050/evaluations/proj/90892": {
-      "hash": "057dbdc94211e238",
-      "text_len": 7970,
+      "hash": "bb48a577c9d659c9",
+      "text_len": 8100,
       "sites": [
         "ab8"
       ]
@@ -132,15 +118,10 @@
       "hash": "1f77eb7d329c5176",
       "text_len": 1139,
       "sites": [
+        "on0",
         "on11",
         "on12",
-        "on13"
-      ]
-    },
-    "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/": {
-      "hash": "1dfeae2f191218c9",
-      "text_len": 2039,
-      "sites": [
+        "on13",
         "on7"
       ]
     },
@@ -158,18 +139,25 @@
         "on16"
       ]
     },
-    "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html": {
-      "hash": "68813201e84ec6e1",
-      "text_len": 42501,
-      "sites": [
-        "other7"
-      ]
-    },
     "https://local.microsoft.com/blog/markham-construction-update/": {
       "hash": "262808b615a88850",
       "text_len": 4881,
       "sites": [
         "on17"
+      ]
+    },
+    "https://www.oakville.ca/town-hall/news-notices/2026-news-releases-archive/oakville-moves-forward-with-data-centre-planning-review/": {
+      "hash": "1dfeae2f191218c9",
+      "text_len": 2039,
+      "sites": [
+        "on7"
+      ]
+    },
+    "https://www.gnb.ca/en/topic/environment-resources/environmental-assessment/registrations-determinations/1657-most-recent.html": {
+      "hash": "68813201e84ec6e1",
+      "text_len": 42501,
+      "sites": [
+        "other7"
       ]
     },
     "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA": {
@@ -180,18 +168,11 @@
       ]
     },
     "https://everwinddc.com/": {
-      "hash": "b5ea8efcdf2faf9b",
-      "text_len": 29512,
+      "hash": "1f07b246b92ed7c8",
+      "text_len": 29569,
       "sites": [
         "other8",
         "other9"
-      ]
-    },
-    "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/": {
-      "hash": "8bd70ee3d96f4404",
-      "text_len": 5755,
-      "sites": [
-        "qc19"
       ]
     },
     "https://local.microsoft.com/blog/levis-datacenter-project-updates/": {
@@ -206,6 +187,13 @@
       "text_len": 5772,
       "sites": [
         "qc18"
+      ]
+    },
+    "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/": {
+      "hash": "8bd70ee3d96f4404",
+      "text_len": 5755,
+      "sites": [
+        "qc19"
       ]
     }
   }
