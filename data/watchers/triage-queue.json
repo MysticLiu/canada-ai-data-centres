@@ -1,5 +1,262 @@
 {
   "_about": "Filings and news found by the Tuesday scan (scripts/triage/llm-triage.js), waiting for the weekly Claude review. The scan only adds items here; the review logs each outcome under queue in review-log.json (node scripts/weekly-review.js item ...), so the two never edit the same file. Items whose outcome was logged more than 120 days ago drop out; triage-seen.json keeps the dedupe history.",
-  "updated_at": null,
-  "items": []
+  "updated_at": "2026-12-29T21:34:07.820Z",
+  "items": [
+    {
+      "id": "sec:0001493152-26-057889:form8-k.htm",
+      "channel": "SEC EDGAR",
+      "title": "Caring Brands, Inc.  (CABR)  (CIK 0002020737) · 8-K (2026-12-22)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/form8-k.htm",
+      "date": "2026-12-22",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [
+        "8 MW",
+        "13 MW",
+        "6.4 MW",
+        "3.2 MW",
+        "9.6 MW",
+        "43 MW"
+      ],
+      "excerpt": "…Forge Power to retain and use the investment proceeds solely in connection with its proposed acquisition of a data center property in Waterloo, Ontario, Canada. There is no escrow or holdback, and the Subscription Agreem… …terms no less favorable than those agreed to by other participating Forge Power shareholders. &#160; Waterloo Data Center Development and Strategic Investment Rationale &#160; Forge Power is pursuing the acquisition and…"
+    },
+    {
+      "id": "sec:0001493152-26-056741:ex99-1.htm",
+      "channel": "SEC EDGAR",
+      "title": "Electrovaya Inc.  (ELVA)  (CIK 0001844450) · 6-K (2026-12-15)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226056741/ex99-1.htm",
+      "date": "2026-12-15",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [
+        "7 MW"
+      ],
+      "excerpt": "…vy-duty trucking and the launch of ElvaPulse&trade;, its high-power stationary energy storage platform for AI data centers and other critical infrastructure. Management views fiscal 2027 as a foundational year and antici… …and a 1500-volt DC architecture, with up to approximately 2.88 MWh of nominal energy and up to approximately 7 MW of configurable continuous power, which the Company believes is the highest power density in the industry…"
+    },
+    {
+      "id": "sec:0001493152-26-056968:ex99-1.htm",
+      "channel": "SEC EDGAR",
+      "title": "Jet.AI Inc.  (JTAI)  (CIK 0001861622) · 8-K (2026-12-16)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226056968/ex99-1.htm",
+      "date": "2026-12-16",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "…(NASDAQ: JTAI) (&ldquo;Jet.AI&rdquo; or the &ldquo;Company&rdquo;), an emerging provider of high-performance GPU infrastructure and AI cloud services, today announced that it has entered into a binding letter of intent… …mbined company and Jet.AI&rsquo;s legacy shareholders approximately 4%, along with shares in the newly formed data center spin-off. Upon completion, the combined company is expected to be valued at approximately $520 mil…"
+    },
+    {
+      "id": "sec:0001062993-26-006592:exhibit99-1.htm",
+      "channel": "SEC EDGAR",
+      "title": "Bitzero Holdings Inc.  (AIBZ)  (CIK 0002100457) · 6-K (2026-12-17)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100457/000106299326006592/exhibit99-1.htm",
+      "date": "2026-12-17",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [
+        "80 MW",
+        "110 MW"
+      ],
+      "excerpt": "…BZ.U) (FSE: 000) (\"Bitzero\" or the \"Company\") today announced significant year-end progress across its Nordic data center portfolio, reinforcing its strategic position as a provider of scarce, high-value AI infrastructur… …stone : Installation of two 60 MVA transformers advancing on schedule. Finland development momentum : Initial 80 MW development on wholly owned, industrially zoned land, with further permitting milestones expected in Jan…"
+    },
+    {
+      "id": "sec:0001104659-26-140595:tm2632374d1_ex99-8.htm",
+      "channel": "SEC EDGAR",
+      "title": "EMERA INC  (EMA, EMICF, EMRJF, ERRAF)  (CIK 0001127248) · 6-K (2026-12-23)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1127248/000110465926140595/tm2632374d1_ex99-8.htm",
+      "date": "2026-12-23",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "…ments to power the increased use in AI, could create opportunities through potential interconnections between data centres and electricity infrastructure. Like all new technologies, proper governance and risk management… …mendment Act, 2025 &nbsp; Bill 8 builds on Bill 52 to address surging demand from AI-driven, energy-intensive data centres. The bill enables \"bring-your-own-power&rdquo; models, prioritizes grid access for self-supplied…"
+    },
+    {
+      "id": "sec:0001213900-26-132452:ea031607401ex99-1.htm",
+      "channel": "SEC EDGAR",
+      "title": "Digi Power X Inc.  (DGXX)  (CIK 0001854368) · 8-K (2026-12-23)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex99-1.htm",
+      "date": "2026-12-23",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [
+        "1.6 MW"
+      ],
+      "excerpt": "…; &nbsp; SCHEDULE &ldquo;A&rdquo; &nbsp; DIGI POWER X INC. Nasdaq: DGXX | Cboe Canada: DGX A Fully Integrated AI Infrastructure Company &nbsp; &nbsp; &nbsp; Digi Power X Announces $171.6 Million, Five-Year AI Compute Con… …oyment, targeted to commence in June 2027; $45 million in customer deposits expected to fund more than 50% of GPU acquisition costs &nbsp; MIAMI, FL &ndash; December 18, 2026 &ndash; Digi Power X Inc. (Nasdaq: DGXX / Cbo…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9xLTlTZWlnTkZSLWZMU2plOHBuZjJoaHhlMW12MXp4MTZQTjlXcEI5MFVZZFZKWDVSeEd3TXFlcWFsaFdWTWhBMldzZVJOUEJ4UkEyZUpnbG9KRDl4MFhMT3BuS2pMVl85V0pyUEdfRUhGMkZ0RldaQ1NDYWRvdEpfMGxiNklkMkNEVWJxQmVBb2pYT0xEcGVzZVNJLUdSQ0NWT3lTODhoUHBCVzNJaEVnV0dKMnFDMDEyMFdaT25kc0Faems1RG1NaHdvZw?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Data Centre Playbook (November 2026) - ontario.ca",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9xLTlTZWlnTkZSLWZMU2plOHBuZjJoaHhlMW12MXp4MTZQTjlXcEI5MFVZZFZKWDVSeEd3TXFlcWFsaFdWTWhBMldzZVJOUEJ4UkEyZUpnbG9KRDl4MFhMT3BuS2pMVl85V0pyUEdfRUhGMkZ0RldaQ1NDYWRvdEpfMGxiNklkMkNEVWJxQmVBb2pYT0xEcGVzZVNJLUdSQ0NWT3lTODhoUHBCVzNJaEVnV0dKMnFDMDEyMFdaT25kc0Faems1RG1NaHdvZw?oc=5",
+      "date": "2026-11-30",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "Data Centre Playbook (November 2026) - ontario.ca — <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95… …xQmVBb2pYT0xEcGVzZVNJLUdSQ0NWT3lTODhoUHBCVzNJaEVnV0dKMnFDMDEyMFdaT25kc0Faems1RG1NaHdvZw?oc=5\" target=\"_blank\">Data Centre Playbook (November 2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ontario.ca</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE5EOGJrSTNzTUEzXzhxVnYyMFVkbzJkYk1ZR0tMVUt4a1l1WmcyS3M1VWVhQXVYZGdsV0tnS2RtTDRVMHY0UXNMcGtxcVFYQlA3c2d6Wkh5STRaWlZhWkR6VTVzYm81ZlA0SDNOc1dFVVo5WE41c0REVmdKdjBzd1U?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Public Presentation Committee - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EOGJrSTNzTUEzXzhxVnYyMFVkbzJkYk1ZR0tMVUt4a1l1WmcyS3M1VWVhQXVYZGdsV0tnS2RtTDRVMHY0UXNMcGtxcVFYQlA3c2d6Wkh5STRaWlZhWkR6VTVzYm81ZlA0SDNOc1dFVVo5WE41c0REVmdKdjBzd1U?oc=5",
+      "date": "2024-07-17",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Public Presentation Committee - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5EOGJrSTNzTUEzXzhxVnYyMFVkbzJkYk1ZR0tMVUt4a1l1WmcyS3M1VWVhQXVYZGdsV0tnS2RtTDRVMHY0UXNMcGtxcVFYQlA3c2d6Wkh5STR…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGwwa3Q1c1BZRGlwcGFNV0VBM2FUTVl1aWs0eHZfN0YtQ0JCSXZuVzUzaEVyeng2RTREbkJPVXowSXpidHVEWUNLdkJIM0JzSHROZTdNSUYwR0JPYUZKLW1GMVQwMURaSkRkX1FVTnlKRXVhZ3JNcVBzVkR5UWllZHRYd3FWQQ?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Data Centres - Town of Oakville",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGwwa3Q1c1BZRGlwcGFNV0VBM2FUTVl1aWs0eHZfN0YtQ0JCSXZuVzUzaEVyeng2RTREbkJPVXowSXpidHVEWUNLdkJIM0JzSHROZTdNSUYwR0JPYUZKLW1GMVQwMURaSkRkX1FVTnlKRXVhZ3JNcVBzVkR5UWllZHRYd3FWQQ?oc=5",
+      "date": "2026-07-24",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Data Centres - Town of Oakville — <a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGwwa3Q1c1BZRG… …EWUNLdkJIM0JzSHROZTdNSUYwR0JPYUZKLW1GMVQwMURaSkRkX1FVTnlKRXVhZ3JNcVBzVkR5UWllZHRYd3FWQQ?oc=5\" target=\"_blank\">Data Centres</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Town of Oakville</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbWFqS3ExdmZ2WEt1bi1NUVlFaFYwVWh0eFhPdmZveWlHVndtZVZGTm1hZkdFZzE0dmo0R3VFVGgtTzZzOGtKclE0YkxJOFJlN3U5V3lpRnFmN0hpTkMxUUlDR1htbjNSZGlEd1FST1NscFU2?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Agenda Item History - 2026.MM43.75 - City of Toronto",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbWFqS3ExdmZ2WEt1bi1NUVlFaFYwVWh0eFhPdmZveWlHVndtZVZGTm1hZkdFZzE0dmo0R3VFVGgtTzZzOGtKclE0YkxJOFJlN3U5V3lpRnFmN0hpTkMxUUlDR1htbjNSZGlEd1FST1NscFU2?oc=5",
+      "date": "2026-07-30",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "Agenda Item History - 2026.MM43.75 - City of Toronto — <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbWFqS3ExdmZ2WEt1bi1NUVlFaFYwVWh0eFhPdmZveWlHVndtZVZGTm1hZkdFZzE0dmo0R3VFVGgtTzZzOGtKclE0YkxJOFJlN3U5V3l…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE92QWNkWllpTnZTbXd1YzBlak5EMzY1T25ITGprXzRWdnNsTW1wQkwyWHR5ZzVidDlfZlpKZkwtZEJqVHMyc2FxaHotT3VvWHlaZHFEZE9LNnAwbWFWX2p3aFlnd2tYVzhSYzd0UnNsM2lDdDV6Q21hakhPNkdXRXM?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Kineticor - Proposed Data Centre Complex - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92QWNkWllpTnZTbXd1YzBlak5EMzY1T25ITGprXzRWdnNsTW1wQkwyWHR5ZzVidDlfZlpKZkwtZEJqVHMyc2FxaHotT3VvWHlaZHFEZE9LNnAwbWFWX2p3aFlnd2tYVzhSYzd0UnNsM2lDdDV6Q21hakhPNkdXRXM?oc=5",
+      "date": "2025-04-16",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Kineticor - Proposed Data Centre Complex - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE92QWNkWll… …HlaZHFEZE9LNnAwbWFWX2p3aFlnd2tYVzhSYzd0UnNsM2lDdDV6Q21hakhPNkdXRXM?oc=5\" target=\"_blank\">Kineticor - Proposed Data Centre Complex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">eScribe Meetings</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMifEFVX3lxTE9DY09MZnBzVkp5N1JSZTNjR2VhcDB5UFoyendoNnhsaVduamZzb3hXaU02Q05QdUdubGtjXzhic1ZrRnhVakFGODdUUk9HZHBKLTNXYjVRTTluOHptNHJmUlBuTTB4N0RTV1c3c1o3aExkTGJuN0RXbUZvWlo?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Attachment 7 - CPC2019-0823 - Data Centre DC.docx - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DY09MZnBzVkp5N1JSZTNjR2VhcDB5UFoyendoNnhsaVduamZzb3hXaU02Q05QdUdubGtjXzhic1ZrRnhVakFGODdUUk9HZHBKLTNXYjVRTTluOHptNHJmUlBuTTB4N0RTV1c3c1o3aExkTGJuN0RXbUZvWlo?oc=5",
+      "date": "2019-07-02",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Attachment 7 - CPC2019-0823 - Data Centre DC.docx - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9DY09MZnB… …NXYjVRTTluOHptNHJmUlBuTTB4N0RTV1c3c1o3aExkTGJuN0RXbUZvWlo?oc=5\" target=\"_blank\">Attachment 7 - CPC2019-0823 - Data Centre DC.docx</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">eScribe Meetings</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWZXa29rc1E4b1FMSllnYXZpQ0JqNjhLT3A3MS1UdzF5c1lLM0gwSTRKSjB6MnhkMHlGa2NuajZwbVlLVERTV0dJbjVabWg0Sm04aFpZU3hLUzFhclZCeVJLdjM3cGFhb2ZBOUlxVVZ5akZ1Q1RYbmtOZXZhWWdtYktrUQ?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Moratorium on Toronto Data Centres: Public Health Impacts - City of Toronto",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWZXa29rc1E4b1FMSllnYXZpQ0JqNjhLT3A3MS1UdzF5c1lLM0gwSTRKSjB6MnhkMHlGa2NuajZwbVlLVERTV0dJbjVabWg0Sm04aFpZU3hLUzFhclZCeVJLdjM3cGFhb2ZBOUlxVVZ5akZ1Q1RYbmtOZXZhWWdtYktrUQ?oc=5",
+      "date": "2026-07-29",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "Moratorium on Toronto Data Centres: Public Health Impacts - City of Toronto — <a href=\"https://news.google.com/rss/articles/CBMigwFB… …FpZU3hLUzFhclZCeVJLdjM3cGFhb2ZBOUlxVVZ5akZ1Q1RYbmtOZXZhWWdtYktrUQ?oc=5\" target=\"_blank\">Moratorium on Toronto Data Centres: Public Health Impacts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Toronto</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTTQ2OEx5T2FVUGpoWVVqbFM1eGdQZkRGQmlsR204QjNjWjFKZzRMME1ibjBJZ3ByM3hKRjRRQXZ2TFRLUG5uTW83UjJkM2hQVkFJUFJ3NnE2TTV4Xy1Ob2VaZGxCdW1HWHVjX3ZvcHkzWkRW?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Agenda Item History - 2026.MM39.47 - City of Toronto",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTTQ2OEx5T2FVUGpoWVVqbFM1eGdQZkRGQmlsR204QjNjWjFKZzRMME1ibjBJZ3ByM3hKRjRRQXZ2TFRLUG5uTW83UjJkM2hQVkFJUFJ3NnE2TTV4Xy1Ob2VaZGxCdW1HWHVjX3ZvcHkzWkRW?oc=5",
+      "date": "2026-03-29",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "Agenda Item History - 2026.MM39.47 - City of Toronto — <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTTQ2OEx5T2FVUGpoWVVqbFM1eGdQZkRGQmlsR204QjNjWjFKZzRMME1ibjBJZ3ByM3hKRjRRQXZ2TFRLUG5uTW83UjJkM2hQVkFJUFJ…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVcxVllEdjZZVTZ0Zy1qZENYd0xILVRrZEJfcDJ4Ni1GQTcxSzU0UVU1SUdaMEJoU0JTTkRHZnBuMFBGTXB2aTRmUE5mZERrNEQ5T0NFblljanFnSC1xVzVVaXc0cFZEVWVXcjYtZzNqNE9Oci1PaXlfTmtxR1pYd3pCOA?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "MEMBER MOTION - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVcxVllEdjZZVTZ0Zy1qZENYd0xILVRrZEJfcDJ4Ni1GQTcxSzU0UVU1SUdaMEJoU0JTTkRHZnBuMFBGTXB2aTRmUE5mZERrNEQ5T0NFblljanFnSC1xVzVVaXc0cFZEVWVXcjYtZzNqNE9Oci1PaXlfTmtxR1pYd3pCOA?oc=5",
+      "date": "2026-07-08",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "MEMBER MOTION - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVcxVllEdjZZVTZ0Zy1qZENYd0xILVRrZEJfcDJ4Ni1GQTcxSzU0UVU1SUdaMEJoU0JTTkRHZnBuMFBGTXB2aTRmUE5mZERrNEQ5T0NFblljanFnSC1xVzVVaXc…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE9vaHRzS0V0STBaV1J1WS1kZXNGb1RCaTFiYV9vSnFGSTFCVlNEdm1Lc1RmY3hPOWZ6elpIRTd1QzdPM3J4bWVmaUhSOXYyamR0UGdEaGNPZnZ1Vm95MVFobDVJV3lOU1RoV1JObFJpNW9Ia2w3REJtUXJlRjVIUmc?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Council Memo - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vaHRzS0V0STBaV1J1WS1kZXNGb1RCaTFiYV9vSnFGSTFCVlNEdm1Lc1RmY3hPOWZ6elpIRTd1QzdPM3J4bWVmaUhSOXYyamR0UGdEaGNPZnZ1Vm95MVFobDVJV3lOU1RoV1JObFJpNW9Ia2w3REJtUXJlRjVIUmc?oc=5",
+      "date": "2026-08-04",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Council Memo - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9vaHRzS0V0STBaV1J1WS1kZXNGb1RCaTFiYV9vSnFGSTFCVlNEdm1Lc1RmY3hPOWZ6elpIRTd1QzdPM3J4bWVmaUhSOXYyamR0UGdEaGNPZnZ1Vm95MVFobDVJV3lO…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE0wMEtUdXJoOWFMYllTVmFNVmFGbUtHSDluUnRGeEpyTjkxcHZjZGRQNWRzR2VVTDBnZGotcUs0YmV5ZF94d0wyT2JMUERBY1Z6UGFBUkVWZzZWU2E5VG1waHBNM3dXakVSenRwZzlyQ2VEMXVzT080eDVtZjhtMkE?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "NOTICE OF MOTION Ensuring due diligence on data centres in Scarborough Southwest - City of Toronto",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wMEtUdXJoOWFMYllTVmFNVmFGbUtHSDluUnRGeEpyTjkxcHZjZGRQNWRzR2VVTDBnZGotcUs0YmV5ZF94d0wyT2JMUERBY1Z6UGFBUkVWZzZWU2E5VG1waHBNM3dXakVSenRwZzlyQ2VEMXVzT080eDVtZjhtMkE?oc=5",
+      "date": "2026-07-27",
+      "found": "2026-12-29",
+      "canada": true,
+      "mw": [],
+      "excerpt": "NOTICE OF MOTION Ensuring due diligence on data centres in Scarborough Southwest - City of Toronto — <a href=\"https://news.google.com/rss/articles/CBMif0… …waHBNM3dXakVSenRwZzlyQ2VEMXVzT080eDVtZjhtMkE?oc=5\" target=\"_blank\">NOTICE OF MOTION Ensuring due diligence on data centres in Scarborough Southwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">City of Toronto</font>"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0tmSVBLalZpejlYN2M0czRpOFhERkdVMlJ4N0FXVGViS18zbk1HNTdWZGx0Tmp5dnZIX3NmUHFvTHRLTjA4NFFoMjh4MHRlbndGM2diY1hwTjlTTTNKRFpVWjlCTUV5b2hkR0w4emVvOFhJcjhzTm5CdHR4V2wwTjNQSWFVZm9qMjc5cWFOWUw5MkVkVFdSZGNEajMxUnU1RERCRDktSFZEMC1zZDI4ckxfRWt5Z0d4MmpMTTJodWlSUTRBaE9VSTJwUnl4aGNhZmNfZ2puS09CUQ?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Report to Council - centrewellington.civicweb.net",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0tmSVBLalZpejlYN2M0czRpOFhERkdVMlJ4N0FXVGViS18zbk1HNTdWZGx0Tmp5dnZIX3NmUHFvTHRLTjA4NFFoMjh4MHRlbndGM2diY1hwTjlTTTNKRFpVWjlCTUV5b2hkR0w4emVvOFhJcjhzTm5CdHR4V2wwTjNQSWFVZm9qMjc5cWFOWUw5MkVkVFdSZGNEajMxUnU1RERCRDktSFZEMC1zZDI4ckxfRWt5Z0d4MmpMTTJodWlSUTRBaE9VSTJwUnl4aGNhZmNfZ2puS09CUQ?oc=5",
+      "date": "2026-09-28",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Report to Council - centrewellington.civicweb.net — <a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0tmSVBLalZpejlYN2M0czRpOFhERkdVMlJ4N0FXVGViS18zbk1HNTdWZGx0Tmp5dnZIX3NmUHFvTHRLTjA4NFFoMjh4MHRlbndGM2diY1…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE1WVnQ1dnRUaDg1bGlfbGl1bVEtXzlZOXB4NXBlRzdRbW9iNGZLZEU2aEtIMEZoN0ZwX0RDbDNSSTVoWjVvVlpGclBEU1h3TDZ1aC1vbWhhRENGM29XWGF5a1VGbzZSbFJBMGp0MWRybmlzMGpLdzJoME1xRHFRS0k?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Beacon AI Hub Area Structure Plan and Redesignation - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WVnQ1dnRUaDg1bGlfbGl1bVEtXzlZOXB4NXBlRzdRbW9iNGZLZEU2aEtIMEZoN0ZwX0RDbDNSSTVoWjVvVlpGclBEU1h3TDZ1aC1vbWhhRENGM29XWGF5a1VGbzZSbFJBMGp0MWRybmlzMGpLdzJoME1xRHFRS0k?oc=5",
+      "date": "2025-06-17",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Beacon AI Hub Area Structure Plan and Redesignation - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1WVnQ1dnRUaDg1bGlfbGl1bVEtXzlZOXB4NXBlRzdRbW9iNGZLZEU2aEtIMEZoN0ZwX0RDbDNSSTVoWjVvVlpGc…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE5Tek8wbGRiYi1xYTJmS2NSS0Q1eXlmbDFBZWhVZmhIVkZrN0xRdFVjc1RHSXR4YVlfR0JuWlY1a25JeUxNUjMwOXpNSmwyYmg3THhoZHlVRW9aZTFIbEF5VURuZ0FmSVNDdF9QRm9UN3M1bC0xUkljaWVmTHlyOUk?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Introducing Lone Pine Energy and Data Park - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Tek8wbGRiYi1xYTJmS2NSS0Q1eXlmbDFBZWhVZmhIVkZrN0xRdFVjc1RHSXR4YVlfR0JuWlY1a25JeUxNUjMwOXpNSmwyYmg3THhoZHlVRW9aZTFIbEF5VURuZ0FmSVNDdF9QRm9UN3M1bC0xUkljaWVmTHlyOUk?oc=5",
+      "date": "2025-05-13",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Introducing Lone Pine Energy and Data Park - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5Tek8wbGRiYi1xYTJmS2NSS0Q1eXlmbDFBZWhVZmhIVkZrN0xRdFVjc1RHSXR4YVlfR0JuWlY1a25JeUxNUjMwOXpNSmwyYm…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcjV2QnFjT21kTExYUElzNTZXNTNDcmhjVTFwZnd0QnR5WlY5Z2tURHZtSW9WY3l3bzA4dkhkRm9yZnFTYUlLUWJMU1lWT3k0cWlEeFpUejNHRjdIR0IycU95QjE0bzREOUVjOUhlS2FpRlBOeXJsWFFvc2ltZw?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Memo template - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcjV2QnFjT21kTExYUElzNTZXNTNDcmhjVTFwZnd0QnR5WlY5Z2tURHZtSW9WY3l3bzA4dkhkRm9yZnFTYUlLUWJMU1lWT3k0cWlEeFpUejNHRjdIR0IycU95QjE0bzREOUVjOUhlS2FpRlBOeXJsWFFvc2ltZw?oc=5",
+      "date": "2025-11-04",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Memo template - eScribe Meetings — <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcjV2QnFjT21kTExYUElzNTZXNTNDcmhjVTFwZnd0QnR5WlY5Z2tURHZtSW9WY3l3bzA4dkhkRm9yZnFTYUlLUWJMU1lWT3k0cWlEeFpUejNHRjdIR0IycU95QjE…"
+    },
+    {
+      "id": "rss:https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2NXcEZJa3JfU1cyTFVHclRDaC1ocFJqdFpGTVNGRmo4dzc0Q0tzcHdKUWkycFlKVUVNRllMY3BNLW80eHU3dXVwR2JsYVM1OXN5UzQ5YVVuTDJwbTRRMkY4djUtWWx6ZENUai1rQW9LYXhTX0tEQTdVaDJjaWFqTWFB?oc=5",
+      "channel": "Canadian Municipal & Regulatory Portals",
+      "title": "Data Centres Study Scope and Engagement Strategy - eScribe Meetings",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2NXcEZJa3JfU1cyTFVHclRDaC1ocFJqdFpGTVNGRmo4dzc0Q0tzcHdKUWkycFlKVUVNRllMY3BNLW80eHU3dXVwR2JsYVM1OXN5UzQ5YVVuTDJwbTRRMkY4djUtWWx6ZENUai1rQW9LYXhTX0tEQTdVaDJjaWFqTWFB?oc=5",
+      "date": "2026-12-07",
+      "found": "2026-12-29",
+      "canada": false,
+      "mw": [],
+      "excerpt": "Data Centres Study Scope and Engagement Strategy - eScribe Meetings — <a href=\"https://news.google.com/rss/art… …W80eHU3dXVwR2JsYVM1OXN5UzQ5YVVuTDJwbTRRMkY4djUtWWx6ZENUai1rQW9LYXhTX0tEQTdVaDJjaWFqTWFB?oc=5\" target=\"_blank\">Data Centres Study Scope and Engagement Strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">eScribe Meetings</font>"
+    }
+  ]
 }
