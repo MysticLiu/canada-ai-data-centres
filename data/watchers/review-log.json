@@ -792,5 +792,122 @@
       "note": "December 2026 full review (PR #6): no new public information."
     }
   },
-  "queue": {}
+  "queue": {
+    "sec:0001493152-26-057889:form8-k.htm": {
+      "date": "2026-12-30",
+      "result": "applied",
+      "site_id": "on27",
+      "note": "Forge Power is pursuing a former BlackBerry data centre in Waterloo (8 MW live, 13 MW approved). Matched to 176 Columbia St W on former use, city and both MW figures; new record on27."
+    },
+    "sec:0001493152-26-056741:ex99-1.htm": {
+      "date": "2026-12-30",
+      "result": "not-relevant",
+      "note": "Battery storage products marketed to data centres; no Canadian data centre project."
+    },
+    "sec:0001493152-26-056968:ex99-1.htm": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "site_id": "ab20",
+      "note": "Binding LOI with Green Bridge Metals and a planned spin-off of Jet.AI data centre assets. The release does not name StratGrid or any Canadian site; ownership is unchanged until the spin-off closes."
+    },
+    "sec:0001062993-26-006592:exhibit99-1.htm": {
+      "date": "2026-12-30",
+      "result": "not-relevant",
+      "note": "Covers sites in Norway and Finland only."
+    },
+    "sec:0001104659-26-140595:tm2632374d1_ex99-8.htm": {
+      "date": "2026-12-30",
+      "result": "not-relevant",
+      "note": "Discusses data centre policy in general; no Canadian data centre project, customer or load is named in the part that could be read."
+    },
+    "sec:0001213900-26-132452:ea031607401ex99-1.htm": {
+      "date": "2026-12-30",
+      "result": "not-relevant",
+      "note": "1.6 MW AI compute contract at an unnamed company power site; no Canadian site mentioned."
+    },
+    "rss:https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9xLTlTZWlnTkZSLWZMU2plOHBuZjJoaHhlMW12MXp4MTZQTjlXcEI5MFVZZFZKWDVSeEd3TXFlcWFsaFdWTWhBMldzZVJOUEJ4UkEyZUpnbG9KRDl4MFhMT3BuS2pMVl85V0pyUEdfRUhGMkZ0RldaQ1NDYWRvdEpfMGxiNklkMkNEVWJxQmVBb2pYT0xEcGVzZVNJLUdSQ0NWT3lTODhoUHBCVzNJaEVnV0dKMnFDMDEyMFdaT25kc0Faems1RG1NaHdvZw?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "Ontario policy framework, not a project. Useful for future approvals; no record changes."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE5EOGJrSTNzTUEzXzhxVnYyMFVkbzJkYk1ZR0tMVUt4a1l1WmcyS3M1VWVhQXVYZGdsV0tnS2RtTDRVMHY0UXNMcGtxcVFYQlA3c2d6Wkh5STRaWlZhWkR6VTVzYm81ZlA0SDNOc1dFVVo5WE41c0REVmdKdjBzd1U?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "The Google News link could not be opened and the title names no project or place."
+    },
+    "rss:https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGwwa3Q1c1BZRGlwcGFNV0VBM2FUTVl1aWs0eHZfN0YtQ0JCSXZuVzUzaEVyeng2RTREbkJPVXowSXpidHVEWUNLdkJIM0JzSHROZTdNSUYwR0JPYUZKLW1GMVQwMURaSkRkX1FVTnlKRXVhZ3JNcVBzVkR5UWllZHRYd3FWQQ?oc=5": {
+      "date": "2026-12-30",
+      "result": "duplicate",
+      "site_id": "on7",
+      "note": "Oakville planning review and interim control by-law are already recorded."
+    },
+    "rss:https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbWFqS3ExdmZ2WEt1bi1NUVlFaFYwVWh0eFhPdmZveWlHVndtZVZGTm1hZkdFZzE0dmo0R3VFVGgtTzZzOGtKclE0YkxJOFJlN3U5V3lpRnFmN0hpTkMxUUlDR1htbjNSZGlEd1FST1NscFU2?oc=5": {
+      "date": "2026-12-30",
+      "result": "duplicate",
+      "site_id": "on22",
+      "note": "Council motion already linked to the STACK Scarborough records."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE92QWNkWllpTnZTbXd1YzBlak5EMzY1T25ITGprXzRWdnNsTW1wQkwyWHR5ZzVidDlfZlpKZkwtZEJqVHMyc2FxaHotT3VvWHlaZHFEZE9LNnAwbWFWX2p3aFlnd2tYVzhSYzd0UnNsM2lDdDV6Q21hakhPNkdXRXM?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "2025 presentation on the Rocky View complex that county council refused in September 2025; no current project."
+    },
+    "rss:https://news.google.com/rss/articles/CBMifEFVX3lxTE9DY09MZnBzVkp5N1JSZTNjR2VhcDB5UFoyendoNnhsaVduamZzb3hXaU02Q05QdUdubGtjXzhic1ZrRnhVakFGODdUUk9HZHBKLTNXYjVRTTluOHptNHJmUlBuTTB4N0RTV1c3c1o3aExkTGJuN0RXbUZvWlo?oc=5": {
+      "date": "2026-12-30",
+      "result": "not-relevant",
+      "note": "2019 Calgary direct-control zoning attachment; predates AI projects and names no AI use."
+    },
+    "rss:https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWZXa29rc1E4b1FMSllnYXZpQ0JqNjhLT3A3MS1UdzF5c1lLM0gwSTRKSjB6MnhkMHlGa2NuajZwbVlLVERTV0dJbjVabWg0Sm04aFpZU3hLUzFhclZCeVJLdjM3cGFhb2ZBOUlxVVZ5akZ1Q1RYbmtOZXZhWWdtYktrUQ?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "Letter to council on a citywide moratorium; no site facts. The resulting by-law is recorded on on22 and on23."
+    },
+    "rss:https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTTQ2OEx5T2FVUGpoWVVqbFM1eGdQZkRGQmlsR204QjNjWjFKZzRMME1ibjBJZ3ByM3hKRjRRQXZ2TFRLUG5uTW83UjJkM2hQVkFJUFJ3NnE2TTV4Xy1Ob2VaZGxCdW1HWHVjX3ZvcHkzWkRW?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "City-wide direction to study data centre impacts; no site named."
+    },
+    "rss:https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVcxVllEdjZZVTZ0Zy1qZENYd0xILVRrZEJfcDJ4Ni1GQTcxSzU0UVU1SUdaMEJoU0JTTkRHZnBuMFBGTXB2aTRmUE5mZERrNEQ5T0NFblljanFnSC1xVzVVaXc0cFZEVWVXcjYtZzNqNE9Oci1PaXlfTmtxR1pYd3pCOA?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "The Google News link could not be opened and the title names no project or place."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE9vaHRzS0V0STBaV1J1WS1kZXNGb1RCaTFiYV9vSnFGSTFCVlNEdm1Lc1RmY3hPOWZ6elpIRTd1QzdPM3J4bWVmaUhSOXYyamR0UGdEaGNPZnZ1Vm95MVFobDVJV3lOU1RoV1JObFJpNW9Ia2w3REJtUXJlRjVIUmc?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "The Google News link could not be opened and the title names no project or place."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE0wMEtUdXJoOWFMYllTVmFNVmFGbUtHSDluUnRGeEpyTjkxcHZjZGRQNWRzR2VVTDBnZGotcUs0YmV5ZF94d0wyT2JMUERBY1Z6UGFBUkVWZzZWU2E5VG1waHBNM3dXakVSenRwZzlyQ2VEMXVzT080eDVtZjhtMkE?oc=5": {
+      "date": "2026-12-30",
+      "result": "applied",
+      "site_id": "on22",
+      "note": "City motion confirms the 3650 Danforth Avenue expansion is in delegated site plan approval; added as a source."
+    },
+    "rss:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0tmSVBLalZpejlYN2M0czRpOFhERkdVMlJ4N0FXVGViS18zbk1HNTdWZGx0Tmp5dnZIX3NmUHFvTHRLTjA4NFFoMjh4MHRlbndGM2diY1hwTjlTTTNKRFpVWjlCTUV5b2hkR0w4emVvOFhJcjhzTm5CdHR4V2wwTjNQSWFVZm9qMjc5cWFOWUw5MkVkVFdSZGNEajMxUnU1RERCRDktSFZEMC1zZDI4ckxfRWt5Z0d4MmpMTTJodWlSUTRBaE9VSTJwUnl4aGNhZmNfZ2puS09CUQ?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "Interim control by-law of 28 September. Lead: Spur Innovation, 10 MW at 865 Gartshore St, Fergus. No application filed and only news sources could be read, so not added."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE1WVnQ1dnRUaDg1bGlfbGl1bVEtXzlZOXB4NXBlRzdRbW9iNGZLZEU2aEtIMEZoN0ZwX0RDbDNSSTVoWjVvVlpGclBEU1h3TDZ1aC1vbWhhRENGM29XWGF5a1VGbzZSbFJBMGp0MWRybmlzMGpLdzJoME1xRHFRS0k?oc=5": {
+      "date": "2026-12-30",
+      "result": "duplicate",
+      "site_id": "ab12",
+      "note": "Rocky View planning file behind the Beacon Indus campus, already recorded."
+    },
+    "rss:https://news.google.com/rss/articles/CBMif0FVX3lxTE5Tek8wbGRiYi1xYTJmS2NSS0Q1eXlmbDFBZWhVZmhIVkZrN0xRdFVjc1RHSXR4YVlfR0JuWlY1a25JeUxNUjMwOXpNSmwyYmg3THhoZHlVRW9aZTFIbEF5VURuZ0FmSVNDdF9QRm9UN3M1bC0xUkljaWVmTHlyOUk?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "KALiNA proposal near Airdrie; a tracker reports it withdrew its pre-application in April 2026. No active project."
+    },
+    "rss:https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcjV2QnFjT21kTExYUElzNTZXNTNDcmhjVTFwZnd0QnR5WlY5Z2tURHZtSW9WY3l3bzA4dkhkRm9yZnFTYUlLUWJMU1lWT3k0cWlEeFpUejNHRjdIR0IycU95QjE0bzREOUVjOUhlS2FpRlBOeXJsWFFvc2ltZw?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "The Google News link could not be opened and the title names no project or place."
+    },
+    "rss:https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2NXcEZJa3JfU1cyTFVHclRDaC1ocFJqdFpGTVNGRmo4dzc0Q0tzcHdKUWkycFlKVUVNRllMY3BNLW80eHU3dXVwR2JsYVM1OXN5UzQ5YVVuTDJwbTRRMkY4djUtWWx6ZENUai1rQW9LYXhTX0tEQTdVaDJjaWFqTWFB?oc=5": {
+      "date": "2026-12-30",
+      "result": "no-change",
+      "note": "Municipal study scope; the link could not be opened and the title names no project."
+    }
+  }
 }

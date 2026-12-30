@@ -1,5 +1,32 @@
 [
   {
+    "id": "chg-2026-12-30-on27-new-waterloo",
+    "date": "2026-12-30",
+    "type": "registry",
+    "site_id": "on27",
+    "title": "New record: Hyperion Compute · 176 Columbia, Waterloo",
+    "summary": "Court filings show Hyperion Compute Corp., a Launch Capital platform, bought the former BlackBerry data centre at 176 Columbia Street West on 10 November. Launch plans AI infrastructure there. 8 MW is in place and a 13 MW upgrade has been requested. Listed as Proposed.",
+    "source_url": "https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on"
+  },
+  {
+    "id": "chg-2026-12-30-ab7-opal-filings",
+    "date": "2026-12-30",
+    "type": "filing",
+    "site_id": "ab7",
+    "title": "Bitdeer Fox Creek linked to its provincial and AESO files",
+    "summary": "Alberta Major Projects file 11568 shows the 101 MW site under construction, and AESO file P3141 \"Opal Data Load\" gives an October 2027 in-service date, in line with Bitdeer’s Q4 2027 target.",
+    "source_url": "https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568"
+  },
+  {
+    "id": "chg-2026-12-30-on22-toronto-icbl",
+    "date": "2026-12-30",
+    "type": "filing",
+    "site_id": "on22",
+    "title": "Toronto by-law pauses large data centres while STACK’s Scarborough expansion is under review",
+    "summary": "By-law 61-2027, enacted on 10 December, bars data centres above 5,000 m² in listed employment zones for one year. Whether it stops the site plan application for STACK’s two 24 MW buildings (on22 and on23) is not confirmed.",
+    "source_url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf"
+  },
+  {
     "id": "chg-2026-12-23-registry-review",
     "date": "2026-12-23",
     "type": "registry",

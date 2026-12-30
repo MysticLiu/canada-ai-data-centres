@@ -8,6 +8,30 @@
     <language>en-ca</language>
     <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
+      <title>New record: Hyperion Compute · 176 Columbia, Waterloo</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=on27</link>
+      <guid isPermaLink="false">chg-2026-12-30-on27-new-waterloo</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>registry</category>
+      <description>Court filings show Hyperion Compute Corp., a Launch Capital platform, bought the former BlackBerry data centre at 176 Columbia Street West on 10 November. Launch plans AI infrastructure there. 8 MW is in place and a 13 MW upgrade has been requested. Listed as Proposed. (Source: https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on)</description>
+    </item>
+    <item>
+      <title>Bitdeer Fox Creek linked to its provincial and AESO files</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab7</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab7-opal-filings</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>Alberta Major Projects file 11568 shows the 101 MW site under construction, and AESO file P3141 &quot;Opal Data Load&quot; gives an October 2027 in-service date, in line with Bitdeer’s Q4 2027 target. (Source: https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568)</description>
+    </item>
+    <item>
+      <title>Toronto by-law pauses large data centres while STACK’s Scarborough expansion is under review</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=on22</link>
+      <guid isPermaLink="false">chg-2026-12-30-on22-toronto-icbl</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>By-law 61-2027, enacted on 10 December, bars data centres above 5,000 m² in listed employment zones for one year. Whether it stops the site plan application for STACK’s two 24 MW buildings (on22 and on23) is not confirmed. (Source: https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf)</description>
+    </item>
+    <item>
       <title>December 2026 registry review: six sites added and three stage changes</title>
       <link>https://github.com/MysticLiu/canada-ai-data-centres</link>
       <guid isPermaLink="false">chg-2026-12-23-registry-review</guid>

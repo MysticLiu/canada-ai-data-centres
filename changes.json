@@ -9,6 +9,54 @@
   "registry_updated": "2026-12-30",
   "items": [
     {
+      "id": "chg-2026-12-30-on27-new-waterloo",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=on27",
+      "external_url": "https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on",
+      "title": "New record: Hyperion Compute · 176 Columbia, Waterloo",
+      "content_text": "Court filings show Hyperion Compute Corp., a Launch Capital platform, bought the former BlackBerry data centre at 176 Columbia Street West on 10 November. Launch plans AI infrastructure there. 8 MW is in place and a 13 MW upgrade has been requested. Listed as Proposed.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "registry",
+        "site:on27"
+      ],
+      "_registry": {
+        "type": "registry",
+        "site_id": "on27"
+      }
+    },
+    {
+      "id": "chg-2026-12-30-ab7-opal-filings",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab7",
+      "external_url": "https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568",
+      "title": "Bitdeer Fox Creek linked to its provincial and AESO files",
+      "content_text": "Alberta Major Projects file 11568 shows the 101 MW site under construction, and AESO file P3141 \"Opal Data Load\" gives an October 2027 in-service date, in line with Bitdeer’s Q4 2027 target.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:ab7"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "ab7"
+      }
+    },
+    {
+      "id": "chg-2026-12-30-on22-toronto-icbl",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=on22",
+      "external_url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf",
+      "title": "Toronto by-law pauses large data centres while STACK’s Scarborough expansion is under review",
+      "content_text": "By-law 61-2027, enacted on 10 December, bars data centres above 5,000 m² in listed employment zones for one year. Whether it stops the site plan application for STACK’s two 24 MW buildings (on22 and on23) is not confirmed.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:on22"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "on22"
+      }
+    },
+    {
       "id": "chg-2026-12-23-registry-review",
       "url": "https://mysticliu.github.io/canada-ai-data-centres/",
       "external_url": "https://github.com/MysticLiu/canada-ai-data-centres",

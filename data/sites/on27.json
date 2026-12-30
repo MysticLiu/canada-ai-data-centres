@@ -1,0 +1,162 @@
+{
+  "id": "on27",
+  "name": "Hyperion Compute · 176 Columbia",
+  "location": {
+    "city": "Waterloo (176 Columbia St W)",
+    "province": "ON",
+    "lat": 43.4643,
+    "lon": -80.5204,
+    "precision": "municipality"
+  },
+  "stage": "Proposed",
+  "scope": {
+    "category": "Dedicated AI",
+    "label": "Dedicated AI",
+    "watchlist": false,
+    "hosted": false,
+    "region_only": false,
+    "non_site": false,
+    "in_default_view": false,
+    "mapped_commercial_default": false
+  },
+  "hierarchy": {
+    "record_role": "campus",
+    "parent_campus_id": null,
+    "campus_group": "Hyperion Compute · 176 Columbia",
+    "rollup_eligible": true,
+    "rollup_exclusion_reason": null
+  },
+  "capacity": {
+    "mw": 8,
+    "basis": "Power",
+    "mw_estimated": false,
+    "site_it_override_mw": null,
+    "treat_as_gross": false,
+    "gpu_count": null,
+    "gpu_type": "",
+    "gpu_estimated": false
+  },
+  "timeline": {
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
+  },
+  "ownership": {
+    "landlord_developer": "Hyperion Compute Corp. (owner, a Launch Capital platform)",
+    "compute_provider_tenant": "Undisclosed",
+    "owner_operated": false
+  },
+  "economics": {
+    "site_financials_filter": false,
+    "notes": "",
+    "rent": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "colocation": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "compute": {
+      "cad_yearly": null,
+      "evidence": "",
+      "figure_type": "",
+      "original_amount": null,
+      "original_currency": "",
+      "fallback_label": "Undisclosed"
+    },
+    "suppress_shell": false,
+    "suppress_colo": false,
+    "suppress_compute": false,
+    "owner_note_override": null,
+    "compute_note_override": null
+  },
+  "evidence": {
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Government Filing / Notice",
+    "has_secondary_estimate": false,
+    "regulatory_ids": [
+      {
+        "authority": "Ontario Superior Court of Justice",
+        "id": "CV-25-00734870-00CL",
+        "kind": "Court Receivership File",
+        "url": "https://fullerllp.com/wp-content/uploads/2025/02/AMENDED-Waygar-Capital-et-al-v.-Waterloo-Innovation-et-al-Oct-30-2026-AMENDED-ARVO-Order-Black-J-002.pdf"
+      },
+      {
+        "authority": "SEC EDGAR",
+        "id": "CIK-2020737",
+        "kind": "Audited Securities Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/form8-k.htm"
+      }
+    ],
+    "recommended_primary_registry": null,
+    "review_month": "2026-12",
+    "last_verified": "2026-12-30",
+    "sources": [
+      {
+        "title": "Launch Capital · Waterloo data centre acquisition (11 Nov 2026)",
+        "url": "https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Ontario Superior Court · amended approval and reverse vesting order, para. 3 and Schedule A",
+        "url": "https://fullerllp.com/wp-content/uploads/2025/02/AMENDED-Waygar-Capital-et-al-v.-Waterloo-Innovation-et-al-Oct-30-2026-AMENDED-ARVO-Order-Black-J-002.pdf",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      },
+      {
+        "title": "Receiver’s Sixth Report (25 Nov 2026), paras. 8 and 23 · closing on 10 November",
+        "url": "https://fullerllp.com/wp-content/uploads/2025/02/Responding-Motion-Record-of-the-Receiver-Sixth-Report-25-Nov-2026.pdf",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      },
+      {
+        "title": "Receiver’s Supplement to the Fifth Report (27 Oct 2026), para. 26 · 8 MW and 13 MW",
+        "url": "https://fullerllp.com/wp-content/uploads/2025/02/Reply-Motion-Record-of-the-Receiver-Supplement-to-Fifth-Report-27-OCT-2026.pdf",
+        "tier": 1,
+        "kind": "Government Filing / Notice"
+      },
+      {
+        "title": "Caring Brands 8-K (22 Dec 2026) · Forge Power investment",
+        "url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/form8-k.htm",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "RENX · hybrid office and data centre for sale (8 Apr 2026)",
+        "url": "https://renx.ca/hybrid-office-and-data-centre-for-sale-in-waterloo-ont",
+        "tier": 4,
+        "kind": "News / Market Report"
+      }
+    ]
+  },
+  "status_history": [
+    {
+      "date": "2026-11-10",
+      "stage": "Proposed",
+      "summary": "Hyperion Compute Corp., a Launch Capital platform, closed its court-approved purchase of the company that owns 176 Columbia Street West. Launch plans AI infrastructure at the site (Tier 1 · Regulatory / Public Filing for the sale; Tier 3 for the plan).",
+      "source_url": "https://fullerllp.com/wp-content/uploads/2025/02/Responding-Motion-Record-of-the-Receiver-Sixth-Report-25-Nov-2026.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "stage": "Proposed",
+      "summary": "Added in the 30 December 2026 weekly update (Tier 1 · Regulatory / Public Filing · 8 MW Power).",
+      "source_url": "https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on"
+    }
+  ],
+  "notes": "Former BlackBerry building with a 28,000 sq ft data centre, 8 MW of power in place and an application to the local utility, Enova Power, for 13 MW. Launch Capital says it will expand the data centre for AI infrastructure and gives no schedule, tenant or equipment. In December, Caring Brands told the SEC it is investing in Forge Power & Infrastructure NA Inc., which is pursuing a former BlackBerry data centre in Waterloo with the same 8 MW live and 13 MW approved. That filing gives no address or seller, so any change of owner is unconfirmed. Separate from SPUR’s Waterloo campus. The pin marks the city, not the building.",
+  "sort_priority": 500
+}

@@ -93,11 +93,17 @@
         "id": "2026.MM43.75",
         "kind": "Municipal Council Motion",
         "url": "https://secure.toronto.ca/council/agenda-item.do?item=2026.MM43.75"
+      },
+      {
+        "authority": "City of Toronto",
+        "id": "By-law 61-2027",
+        "kind": "Municipal Interim Control By-law",
+        "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf"
       }
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "STACK · TOR01 specifications",
@@ -110,6 +116,18 @@
         "url": "https://secure.toronto.ca/council/agenda-item.do?item=2026.MM43.75",
         "tier": 1,
         "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "City of Toronto · By-law 61-2027, interim control by-law (ss. 1, 6 and 7)",
+        "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "City of Toronto · councillor’s motion on 3650 Danforth Avenue (site plan status)",
+        "url": "https://www.toronto.ca/legdocs/mmis/2026/mm/bgrd/backgroundfile-289827.pdf",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
       }
     ]
   },
@@ -119,8 +137,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 24 MW IT).",
       "source_url": "https://www.stackinfra.com/locations/americas/toronto/tor01/"
+    },
+    {
+      "date": "2026-12-10",
+      "stage": "Planning & permits",
+      "summary": "Toronto enacted a one-year interim control by-law barring data processing uses above 5,000 m² of interior floor area, including enlargements past that size, in listed employment zones. Its effect on this site plan application is not confirmed (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf"
     }
   ],
-  "notes": "One of two proposed 24 MW buildings. The city is reviewing the expansion. Total campus design is 56 MW including the original 8 MW. No AI tenant is confirmed.",
+  "notes": "One of two proposed 24 MW buildings at 3650 Danforth Avenue. The expansion is in delegated site plan review. On 10 December Toronto passed a one-year interim control by-law against data centres above 5,000 m² in listed employment zones, including enlargements; no source confirms whether it stops this application. Total campus design is 56 MW including the original 8 MW. No AI tenant is confirmed.",
   "sort_priority": 500
 }
