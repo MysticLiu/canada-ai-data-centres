@@ -96,7 +96,7 @@
       },
       {
         "authority": "City of Toronto",
-        "id": "By-law 61-2027",
+        "id": "Toronto-ICB-61-2027",
         "kind": "Municipal Interim Control By-law",
         "url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf"
       }
@@ -145,6 +145,6 @@
       "source_url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf"
     }
   ],
-  "notes": "One of two proposed 24 MW buildings at 3650 Danforth Avenue. The expansion is in delegated site plan review. On 10 December Toronto passed a one-year interim control by-law against data centres above 5,000 m² in listed employment zones, including enlargements; no source confirms whether it stops this application. Total campus design is 56 MW including the original 8 MW. No AI tenant is confirmed.",
+  "notes": "One of two proposed 24 MW buildings at 3650 Danforth Avenue. As of July the city was handling the expansion through delegated site plan review. On 10 December Toronto passed a one-year interim control by-law against data centres above 5,000 m² in listed employment zones, including enlargements; no source confirms whether it stops this application. Total campus design is 56 MW including the original 8 MW. No AI tenant is confirmed.",
   "sort_priority": 500
 }

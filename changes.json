@@ -9,6 +9,70 @@
   "registry_updated": "2026-12-30",
   "items": [
     {
+      "id": "chg-2026-12-30-ab19-jv-terminated",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab19",
+      "external_url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm",
+      "title": "GENIUSpark Hanna moves to Proposed after its joint venture ends",
+      "content_text": "BlueFlare and Genius Group terminated the GENIUSpark Alberta joint venture on 13 December. No replacement agreement, schedule or permit filing for the Hanna campus was found, so it moves from Planning & permits to Proposed and leaves the default view.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "stage_change",
+        "site:ab19"
+      ],
+      "_registry": {
+        "type": "stage_change",
+        "site_id": "ab19"
+      }
+    },
+    {
+      "id": "chg-2026-12-30-ab18-brooks-jv",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab18",
+      "external_url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm",
+      "title": "Brooks Campus No. 1 loses its Genius Group joint venture",
+      "content_text": "The Brooks Corridor joint venture, announced on 5 November for a programme of up to 100 MW, was terminated on 13 December. The campus permit and stage are unchanged.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:ab18"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "ab18"
+      }
+    },
+    {
+      "id": "chg-2026-12-30-ab12-county-permit",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab12",
+      "external_url": "https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/beacon-ai-hub-area-structure-plan",
+      "title": "Beacon Indus still needs a county development permit",
+      "content_text": "Rocky View County is reviewing the regulator’s November power plant decision and says a development permit is required before building starts. The federal impact assessment file (90121) is now linked.",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:ab12"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "ab12"
+      }
+    },
+    {
+      "id": "chg-2026-12-30-ab13-federal-decision",
+      "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=ab13",
+      "external_url": "https://acee.gc.ca/050/evaluations/document/165326",
+      "title": "Beacon Heartland linked to its federal assessment decision",
+      "content_text": "The Impact Assessment Agency decided on 9 March 2026 that no further federal assessment is required for the Heartland project (file 90123).",
+      "date_published": "2026-12-30T12:00:00Z",
+      "tags": [
+        "filing",
+        "site:ab13"
+      ],
+      "_registry": {
+        "type": "filing",
+        "site_id": "ab13"
+      }
+    },
+    {
       "id": "chg-2026-12-30-on27-new-waterloo",
       "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=on27",
       "external_url": "https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on",
@@ -44,7 +108,7 @@
       "id": "chg-2026-12-30-on22-toronto-icbl",
       "url": "https://mysticliu.github.io/canada-ai-data-centres/?site=on22",
       "external_url": "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf",
-      "title": "Toronto by-law pauses large data centres while STACK’s Scarborough expansion is under review",
+      "title": "Toronto by-law pauses large data centres while STACK’s Scarborough expansion awaits site plan approval",
       "content_text": "By-law 61-2027, enacted on 10 December, bars data centres above 5,000 m² in listed employment zones for one year. Whether it stops the site plan application for STACK’s two 24 MW buildings (on22 and on23) is not confirmed.",
       "date_published": "2026-12-30T12:00:00Z",
       "tags": [
