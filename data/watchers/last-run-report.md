@@ -1,3 +1,7 @@
-# Living Registry Watcher Run (2026-12-28)
+# Living Registry Watcher Run (2026-12-31)
 
-- **Source Link-Rot & Page-Change Monitor**: Source Link-Rot & Page-Change Monitor: scanned=301, matched=26, added=0, changed=5, removed=0, broken_links=34 (56.5s)
+- **Alberta Major Projects Registry**: Alberta Major Projects Registry: scanned=884, matched=18, added=0, changed=0, removed=2, untracked=2 (6.4s)
+- **AESO Connection Project List**: AESO Connection Project List: scanned=327, matched=67, added=0, changed=0, removed=0, untracked=46 (1.6s)
+- **IESO Connection Application Status**: IESO Connection Application Status: scanned=2100, matched=17, added=0, changed=0, removed=0, untracked=10 (0.3s)
+- **IAAC Impact Assessment Registry**: IAAC Impact Assessment Registry: scanned=54, matched=4, added=0, changed=0, removed=0 (1.5s)
+- **Federal & Provincial Lobbying Registries**: Federal & Provincial Lobbying Registries: scanned=212402, matched=6, added=0, changed=0, removed=0, untracked=6 (7.6s)

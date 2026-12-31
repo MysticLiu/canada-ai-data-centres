@@ -1,27 +1,10 @@
 {
   "watcher": "alberta-major-projects",
   "source_url": "https://majorprojects.alberta.ca/api/MajorProjects",
-  "fetched_at": "2026-12-24T19:35:34.950Z",
-  "total_scanned": 956,
-  "matched_count": 20,
+  "fetched_at": "2026-12-31T20:36:38.059Z",
+  "total_scanned": 884,
+  "matched_count": 18,
   "records": {
-    "AMP-11416": {
-      "key": "AMP-11416",
-      "amp_id": "11416",
-      "atlas_site_id": "ab4",
-      "name": "eStruxture CAL-3 Data Centre",
-      "stage": "Under Construction",
-      "stage_detail": "Under Construction",
-      "status": "Approved",
-      "cost_cad_m": 750,
-      "power_mw": null,
-      "schedule_start": "2024",
-      "schedule_end": "2026",
-      "developer": "eStruxture",
-      "municipalities": "Rocky View County",
-      "coords": null,
-      "url": "https://majorprojects.alberta.ca/details/eStruxture-CAL-3-Data-Centre/11416"
-    },
     "AMP-11477": {
       "key": "AMP-11477",
       "amp_id": "11477",
@@ -191,23 +174,6 @@
       "municipalities": "Calgary",
       "coords": null,
       "url": "https://majorprojects.alberta.ca/details/eStruxture-CAL-1-Data-Centre-Phase-4-Alterations/11866"
-    },
-    "AMP-11890": {
-      "key": "AMP-11890",
-      "amp_id": "11890",
-      "atlas_site_id": "ab5",
-      "name": "Blindman Industrial Park AI Data Centre",
-      "stage": "Under Construction",
-      "stage_detail": "Under Construction",
-      "status": "Approved",
-      "cost_cad_m": null,
-      "power_mw": null,
-      "schedule_start": "2026",
-      "schedule_end": "2026",
-      "developer": "Havenz Smart Communities",
-      "municipalities": "Red Deer County",
-      "coords": null,
-      "url": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890"
     },
     "AMP-11969": {
       "key": "AMP-11969",
