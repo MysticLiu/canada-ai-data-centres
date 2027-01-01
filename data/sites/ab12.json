@@ -111,11 +111,17 @@
         "id": "AESO-P2970",
         "kind": "Grid Interconnection Queue",
         "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "IAAC",
+        "id": "IAAC-90121",
+        "kind": "Federal Impact Assessment",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90121"
       }
     ],
     "recommended_primary_registry": null,
-    "review_month": "2026-11",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "Beacon",
@@ -134,6 +140,18 @@
         "url": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492",
         "tier": 1,
         "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "Rocky View County · Beacon AI Hub project page (approvals and next steps)",
+        "url": "https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/beacon-ai-hub-area-structure-plan",
+        "tier": 1,
+        "kind": "Municipal Permit / Council Filing"
+      },
+      {
+        "title": "Impact Assessment Agency · file 90121, proponent’s response to summary of issues (25 Feb 2026)",
+        "url": "https://aeic-iaac.gc.ca/050/documents/p90121/164993E.pdf",
+        "tier": 1,
+        "kind": "Federal Impact Assessment"
       }
     ]
   },
@@ -143,8 +161,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 1200 MW Facility).",
       "source_url": "https://beacondatacenters.com/indus-campus/"
+    },
+    {
+      "date": "2026-12-30",
+      "stage": "Planning & permits",
+      "summary": "Rocky View County says a development permit is still needed before building starts and that it is reviewing the utility regulator’s 17 November decision. Linked to federal registry file 90121 (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/beacon-ai-hub-area-structure-plan"
     }
   ],
-  "notes": "Normal data centre demand. The regulator approved a separate 1,494 MW power plant with conditions in November. Data hall construction is unverified.",
+  "notes": "Normal data centre demand. Rocky View County approved the area plan and data centre zoning in June 2025, and the utility regulator approved a separate 1,494 MW power plant with conditions on 17 November 2026. A county development permit is still required before construction, and the county is reviewing the decision. Data hall construction is unverified.",
   "sort_priority": 500
 }

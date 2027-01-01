@@ -82,15 +82,28 @@
     "compute_note_override": null
   },
   "evidence": {
-    "verification_tier": 2,
-    "verification_label": "Tier 2 · Audited Securities Filing",
-    "capacity_verification_tier": 2,
-    "primary_filing_basis": "Public Issuer Financial Filing",
+    "verification_tier": 1,
+    "verification_label": "Tier 1 · Regulatory / Public Filing",
+    "capacity_verification_tier": 1,
+    "primary_filing_basis": "Provincial Major Projects Registry",
     "has_secondary_estimate": false,
-    "regulatory_ids": [],
+    "regulatory_ids": [
+      {
+        "authority": "Alberta Major Projects",
+        "id": "AMP-11568",
+        "kind": "Provincial Registry",
+        "url": "https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568"
+      },
+      {
+        "authority": "AESO",
+        "id": "AESO-P3141",
+        "kind": "Grid Interconnection Queue",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      }
+    ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "Bitdeer Q3 filing",
@@ -103,6 +116,30 @@
         "url": "https://ir.bitdeer.com/static-files/3e46c1dd-17e2-4d18-809b-2f19299eeec1#page=1",
         "tier": 2,
         "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Alberta Major Projects · Bitdeer Crypto Mining Facility Fox Creek",
+        "url": "https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568",
+        "tier": 1,
+        "kind": "Provincial Major Projects Registry"
+      },
+      {
+        "title": "AESO · Connection Project List (Dec 2026), P3141 Opal Data Load",
+        "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/",
+        "tier": 1,
+        "kind": "Grid Operator Queue"
+      },
+      {
+        "title": "Bitdeer · Q3 2026 results (Fox Creek energization)",
+        "url": "https://finviz.com/news/419864/bitdeer-reports-unaudited-third-quarter-2026-results-record-revenue-of-us3207-million-adjusted-ebitda-up-173-to-us696-million",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "Kiwetinohk · sale of the 101 MW Opal project to Bitdeer (Feb 2025)",
+        "url": "https://boereport.com/2025/02/04/kiwetinohk-energy-announces-sale-of-101-mw-opal-gas-fired-power-project/",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -112,8 +149,14 @@
       "stage": "Construction",
       "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 101 MW Power).",
       "source_url": "https://bitdeer.gcs-web.com/static-files/7816da45-765a-4e28-aa9b-284b6a08c850#page=8"
+    },
+    {
+      "date": "2026-12-30",
+      "stage": "Construction",
+      "summary": "Linked to Alberta Major Projects file 11568 (under construction) and AESO file P3141 \"Opal Data Load\" (Fox Creek, in-service date 6 October 2027). Opal is the 101 MW project Bitdeer bought from Kiwetinohk in February 2025 (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568"
     }
   ],
-  "notes": "Construction of the approved 101 MW on-site gas plant began in June 2026, with a 99 MW grid interconnection. Energization is targeted for Q4 2027. Initial use is crypto mining. The design allows future AI conversion with no committed AI load, so it stays on the watchlist.",
+  "notes": "Construction of the approved 101 MW on-site gas plant began in June 2026, with a 99 MW grid interconnection. Bitdeer’s third-quarter results put energization in Q4 2027, which fits the October 2027 in-service date on AESO file P3141; the provincial register still shows Q2 2027. Bitdeer lists the site for crypto mining and says design work covers both AI and crypto use. No AI load is committed, so it stays on the watchlist.",
   "sort_priority": 500
 }

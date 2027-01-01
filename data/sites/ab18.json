@@ -97,7 +97,7 @@
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "BlueFlare company profile",
@@ -122,6 +122,18 @@
         "url": "https://finviz.com/news/426932/fingermotion-extends-exclusivity-period-for-alberta-data-centre-colocation-agreement",
         "tier": 3,
         "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "BlueFlare 8-K (17 Dec 2026), Item 8.01 · joint ventures terminated",
+        "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Genius Group, FingerMotion and BlueFlare · Brooks Corridor agreement (5 Nov 2026)",
+        "url": "https://finviz.com/news/416932/genius-group-fingermotion-and-blueflare-sign-second-binding-agreement-for-up-to-100-mw-brooks-corridor-hpc-campus-program-in-alberta",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -131,8 +143,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 7.2 MW IT).",
       "source_url": "https://ir.blueflareinc.com/company-information"
+    },
+    {
+      "date": "2026-12-13",
+      "stage": "Planning & permits",
+      "summary": "BlueFlare and Genius Group terminated the Brooks Corridor joint venture, which had made this campus the pilot of a programme of up to 100 MW. Stage unchanged (Tier 2 · Audited Securities Filing).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm"
     }
   ],
-  "notes": "The 9.6 MW generation design targets 7.2 MW of critical IT, and the site is permitted for up to 9.9 MW. In late November BlueFlare (then FingerMotion) reported completing design-basis work and extending exclusivity with Cascadia Power, which represents a prospective client negotiating for up to 7 MW. No binding agreement is signed. BlueFlare would operate the facility.",
+  "notes": "The 9.6 MW generation design targets 7.2 MW of critical IT, and the site is permitted for up to 9.9 MW. In late November BlueFlare (then FingerMotion) reported completing design-basis work and extending exclusivity with Cascadia Power, which represents a prospective client negotiating for up to 7 MW. No binding agreement is signed. BlueFlare would operate the facility. A joint venture with Genius Group for a Brooks Corridor programme of up to 100 MW, with this campus as its first site, was announced on 5 November and terminated on 13 December.",
   "sort_priority": 500
 }

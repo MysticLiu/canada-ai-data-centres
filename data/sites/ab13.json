@@ -111,11 +111,17 @@
         "id": "AESO-P3175",
         "kind": "Grid Interconnection Queue",
         "url": "https://www.aeso.ca/grid/transmission-projects/connection-project-reporting/"
+      },
+      {
+        "authority": "IAAC",
+        "id": "IAAC-90123",
+        "kind": "Federal Impact Assessment",
+        "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90123"
       }
     ],
     "recommended_primary_registry": null,
     "review_month": "2026-12",
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "Beacon",
@@ -140,6 +146,12 @@
         "url": "https://thelogic.co/briefing/power-plant-for-alberta-data-centre-campus-gets-green-light/",
         "tier": 4,
         "kind": "News / Market Report"
+      },
+      {
+        "title": "Impact Assessment Agency · notice of early decision, Heartland Project (10 Mar 2026)",
+        "url": "https://acee.gc.ca/050/evaluations/document/165326",
+        "tier": 1,
+        "kind": "Federal Impact Assessment"
       }
     ]
   },
@@ -149,8 +161,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 1 · Regulatory / Public Filing · 800 MW Facility).",
       "source_url": "https://beacondatacenters.com/heartland-campus/"
+    },
+    {
+      "date": "2026-12-30",
+      "stage": "Planning & permits",
+      "summary": "Linked to federal registry file 90123. On 9 March 2026 the Impact Assessment Agency decided that no further federal assessment is required (Tier 1 · Regulatory / Public Filing).",
+      "source_url": "https://acee.gc.ca/050/evaluations/document/165326"
     }
   ],
-  "notes": "Planned AI and HPC hall demand. The regulator conditionally approved a separate 920 MW power plant in October, and Sturgeon County has issued a master development permit. Plant construction was targeted to start in Q4 2026, with service by the end of 2027. This campus is distinct from Meta’s Sturgeon project.",
+  "notes": "Planned AI and HPC hall demand. The regulator conditionally approved a separate 920 MW power plant in October, and Sturgeon County has issued a master development permit. Plant construction was targeted to start in Q4 2026, with service by the end of 2027. This campus is distinct from Meta’s Sturgeon project. The federal agency decided in March that no further impact assessment is required.",
   "sort_priority": 500
 }

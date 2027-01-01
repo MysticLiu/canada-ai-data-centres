@@ -8,7 +8,7 @@
     "lon": -111.93,
     "precision": "municipality"
   },
-  "stage": "Planning & permits",
+  "stage": "Proposed",
   "scope": {
     "category": "Dedicated AI",
     "label": "Dedicated AI",
@@ -16,8 +16,8 @@
     "hosted": false,
     "region_only": false,
     "non_site": false,
-    "in_default_view": true,
-    "mapped_commercial_default": true
+    "in_default_view": false,
+    "mapped_commercial_default": false
   },
   "hierarchy": {
     "record_role": "campus",
@@ -37,20 +37,20 @@
     "gpu_estimated": false
   },
   "timeline": {
-    "target_cod_initial": "2027-Q2",
-    "target_cod_full": "2027-Q2",
-    "cod_year": 2027,
-    "cod_label": "Q2 2027 service",
-    "cod_status": "Targeted"
+    "target_cod_initial": null,
+    "target_cod_full": null,
+    "cod_year": null,
+    "cod_label": "Undisclosed",
+    "cod_status": "Undisclosed"
   },
   "ownership": {
-    "landlord_developer": "GENIUSpark Alberta JV (planned project company)",
-    "compute_provider_tenant": "GENIUSpark Alberta (planned)",
+    "landlord_developer": "Undisclosed · GENIUSpark Alberta joint venture terminated",
+    "compute_provider_tenant": "Undisclosed",
     "owner_operated": false
   },
   "economics": {
-    "site_financials_filter": true,
-    "notes": "The venture targets more than $24m/year of full-site revenue, currency unspecified. The release does not split compute sales from other revenue.",
+    "site_financials_filter": false,
+    "notes": "The terminated venture had targeted more than $24m/year of full-site revenue, currency unspecified. No current target is published.",
     "rent": {
       "cad_yearly": null,
       "evidence": "",
@@ -73,7 +73,7 @@
       "figure_type": "",
       "original_amount": null,
       "original_currency": "",
-      "fallback_label": "See site target"
+      "fallback_label": "Undisclosed"
     },
     "suppress_shell": true,
     "suppress_colo": true,
@@ -89,8 +89,8 @@
     "has_secondary_estimate": false,
     "regulatory_ids": [],
     "recommended_primary_registry": null,
-    "review_month": "2026-10",
-    "last_verified": "2026-12-11",
+    "review_month": "2026-12",
+    "last_verified": "2026-12-30",
     "sources": [
       {
         "title": "Genius Group agreement",
@@ -103,6 +103,18 @@
         "url": "https://www.globenewswire.com/news-release/2026/10/27/3388944/0/en/genius-group-fingermotion-and-blueflare-sign-binding-agreements-to-launch-geniuspark-alberta-with-first-high-performance-computing-campus-at-hanna-alberta.html",
         "tier": 3,
         "kind": "Proponent / Official Release"
+      },
+      {
+        "title": "BlueFlare 8-K (17 Dec 2026), Item 8.01 · joint ventures terminated",
+        "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm",
+        "tier": 2,
+        "kind": "Public Issuer Financial Filing"
+      },
+      {
+        "title": "Genius Group · restructuring release (14 Dec 2026), section 3",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420659/0/en/genius-group-focuses-on-profitable-growth-initiates-restructuring-plan-to-unlock-shareholder-value.html",
+        "tier": 3,
+        "kind": "Proponent / Official Release"
       }
     ]
   },
@@ -112,8 +124,14 @@
       "stage": "Planning & permits",
       "summary": "Verified in baseline registry (Tier 2 · Audited Securities Filing · 2.4 MW IT).",
       "source_url": "https://ir.geniusgroup.net/news-events/press-releases/detail/267/genius-group-fingermotion-and-blueflare-sign-binding"
+    },
+    {
+      "date": "2026-12-13",
+      "stage": "Proposed",
+      "summary": "BlueFlare and Genius Group terminated the GENIUSpark Alberta joint venture behind this campus and released each other from its financing commitments. Moved from Planning & permits to Proposed (Tier 2 · Audited Securities Filing).",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm"
     }
   ],
-  "notes": "The JV plans 432 GPU servers on 3 MW grid supply, targeting Q2 2027 service. Land closing, financing and regulatory conditions remain.",
+  "notes": "BlueFlare and Genius Group terminated the GENIUSpark Alberta joint venture on 13 December 2026, ending the agreement behind this campus. Genius Group has paused new long-term investment projects. No statement on the future of the Hanna site and no permit filing were found. The 2.4 MW rating is the venture’s original plan: 432 GPU servers on 3 MW of grid supply, with service in Q2 2027.",
   "sort_priority": 500
 }

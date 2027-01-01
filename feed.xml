@@ -8,6 +8,62 @@
     <language>en-ca</language>
     <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
     <item>
+      <title>GENIUSpark Hanna moves to Proposed after its joint venture ends</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab19</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab19-jv-terminated</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>stage_change</category>
+      <description>BlueFlare and Genius Group terminated the GENIUSpark Alberta joint venture on 13 December. No replacement agreement, schedule or permit filing for the Hanna campus was found, so it moves from Planning &amp; permits to Proposed and leaves the default view. (Source: https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm)</description>
+    </item>
+    <item>
+      <title>Brooks Campus No. 1 loses its Genius Group joint venture</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab18</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab18-brooks-jv</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>The Brooks Corridor joint venture, announced on 5 November for a programme of up to 100 MW, was terminated on 13 December. The campus permit and stage are unchanged. (Source: https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/form8-k.htm)</description>
+    </item>
+    <item>
+      <title>Beacon Indus still needs a county development permit</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab12</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab12-county-permit</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>Rocky View County is reviewing the regulator’s November power plant decision and says a development permit is required before building starts. The federal impact assessment file (90121) is now linked. (Source: https://www.rockyview.ca/build-plan-and-develop/planning/planning-projects-underway/beacon-ai-hub-area-structure-plan)</description>
+    </item>
+    <item>
+      <title>Beacon Heartland linked to its federal assessment decision</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab13</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab13-federal-decision</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>The Impact Assessment Agency decided on 9 March 2026 that no further federal assessment is required for the Heartland project (file 90123). (Source: https://acee.gc.ca/050/evaluations/document/165326)</description>
+    </item>
+    <item>
+      <title>New record: Hyperion Compute · 176 Columbia, Waterloo</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=on27</link>
+      <guid isPermaLink="false">chg-2026-12-30-on27-new-waterloo</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>registry</category>
+      <description>Court filings show Hyperion Compute Corp., a Launch Capital platform, bought the former BlackBerry data centre at 176 Columbia Street West on 10 November. Launch plans AI infrastructure there. 8 MW is in place and a 13 MW upgrade has been requested. Listed as Proposed. (Source: https://www.launchcapital.ca/newsroom/launch-capital-acquires-150000-sqft-data-center-waterloo-on)</description>
+    </item>
+    <item>
+      <title>Bitdeer Fox Creek linked to its provincial and AESO files</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=ab7</link>
+      <guid isPermaLink="false">chg-2026-12-30-ab7-opal-filings</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>Alberta Major Projects file 11568 shows the 101 MW site under construction, and AESO file P3141 &quot;Opal Data Load&quot; gives an October 2027 in-service date, in line with Bitdeer’s Q4 2027 target. (Source: https://majorprojects.alberta.ca/details/Bitdeer-Crypto-Mining-Facility-Fox-Creek/11568)</description>
+    </item>
+    <item>
+      <title>Toronto by-law pauses large data centres while STACK’s Scarborough expansion awaits site plan approval</title>
+      <link>https://mysticliu.github.io/canada-ai-data-centres/?site=on22</link>
+      <guid isPermaLink="false">chg-2026-12-30-on22-toronto-icbl</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>filing</category>
+      <description>By-law 61-2027, enacted on 10 December, bars data centres above 5,000 m² in listed employment zones for one year. Whether it stops the site plan application for STACK’s two 24 MW buildings (on22 and on23) is not confirmed. (Source: https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf)</description>
+    </item>
+    <item>
       <title>December 2026 registry review: six sites added and three stage changes</title>
       <link>https://github.com/MysticLiu/canada-ai-data-centres</link>
       <guid isPermaLink="false">chg-2026-12-23-registry-review</guid>

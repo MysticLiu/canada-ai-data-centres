@@ -2,7 +2,7 @@
 
 [Explore the interactive atlas](https://mysticliu.github.io/canada-ai-data-centres/) · [RSS 2.0 Feed](https://mysticliu.github.io/canada-ai-data-centres/feed.xml) · [JSON Feed](https://mysticliu.github.io/canada-ai-data-centres/changes.json) · [Full CSV (`dataset.csv`)](https://mysticliu.github.io/canada-ai-data-centres/dataset.csv)
 
-A primary-filing verified **Living Registry** tracking 158 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Powered by a **zero-cost GitHub Actions continuous pipeline** requiring zero external database or paid hosting.
+A primary-filing verified **Living Registry** tracking 159 Canadian AI data centre campuses, incremental phases, hosted deployments, research supercomputers, and watchlist entries. Powered by a **zero-cost GitHub Actions continuous pipeline** requiring zero external database or paid hosting.
 
 ## Core Architecture
 
